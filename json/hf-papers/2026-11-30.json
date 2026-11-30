@@ -1,0 +1,302 @@
+[
+  {
+    "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+    "authors": "Mingxiao Li, Zhijian Shu, Wei Yin, Jiawei Xu, Mingkai Jia...",
+    "summary": "World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon ",
+    "upvotes": 89,
+    "url": "https://huggingface.co/papers/2611.35081",
+    "paper_url": "https://arxiv.org/abs/2611.35081",
+    "published_at": "2026-11-25",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+    "authors": "Mingda Zhang, Yuanhao Dong, Qiang Huang, Rui Qian, Yanjin Li...",
+    "summary": "Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound ",
+    "upvotes": 68,
+    "url": "https://huggingface.co/papers/2611.24578",
+    "paper_url": "https://arxiv.org/abs/2611.24578",
+    "published_at": "2026-11-18",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+    "authors": "Jiaming Wang, Yufei Chen, Jiangtao Wu, Zhiqi Bai, Ziming Pan...",
+    "summary": "Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks wi",
+    "upvotes": 54,
+    "url": "https://huggingface.co/papers/2611.36088",
+    "paper_url": "https://arxiv.org/abs/2611.36088",
+    "published_at": "2026-11-26",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+    "authors": "Ming Ma, Wenhao Hu, Qichao Wang, Yuhao Wang, Junpeng Zhao...",
+    "summary": "MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset drawn from MediaStorm's day-to-day work. We release its first subset, MediaStormBench-CameraLo",
+    "upvotes": 43,
+    "url": "https://huggingface.co/papers/2611.32172",
+    "paper_url": "https://arxiv.org/abs/2611.32172",
+    "published_at": "2026-11-24",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+    "authors": "1 Team, Junhao Shen, Mingqi Gao, Zishan Xu, Enjun Du...",
+    "summary": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representat",
+    "upvotes": 34,
+    "url": "https://huggingface.co/papers/2611.37375",
+    "paper_url": "https://arxiv.org/abs/2611.37375",
+    "published_at": "2026-11-27",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+    "authors": "Jiacheng Zhang, Qixing Zhou, Haiyang Wang, Qipeng Gu, Shuzhe Wu...",
+    "summary": "Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually expand agent capabilities without training separate specialists or requiring an extra distillat",
+    "upvotes": 31,
+    "url": "https://huggingface.co/papers/2611.34703",
+    "paper_url": "https://arxiv.org/abs/2611.34703",
+    "published_at": "2026-11-26",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+    "authors": "Kwunhang Wong, Yang Bai, Qingyang Bao, Liudi Yang, Chenzhi Liu...",
+    "summary": "A robot learning from one human demonstration may rarely succeed on its own, leaving reinforcement learning (RL) with little reward feedback. We introduce WISER-RL ({W}ake--sleep policy improvement lo",
+    "upvotes": 25,
+    "url": "https://huggingface.co/papers/2611.34043",
+    "paper_url": "https://arxiv.org/abs/2611.34043",
+    "published_at": "2026-11-25",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+    "authors": "Weichen Fan, Kairui Hu, Haiwen Diao, Siyuan Hu, Ziyi Wang...",
+    "summary": "A manipulation task such as picking up a mug admits many valid actions: the mug can be grasped by its handle or its rim and lifted along countless paths. Yet vision-language-action models, Code-as-Pol",
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2611.36564",
+    "paper_url": "https://arxiv.org/abs/2611.36564",
+    "published_at": "2026-11-26",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+    "authors": "Jiarui Guo, Jinkai Zhang, Yuanhong Yu, Yongchen Zai, Futang Zhu...",
+    "summary": "This paper addresses the challenge of scene-level memory design for efficient navigation across sessions and successive object goals. Recent methods commonly represent a scene using scene graphs or im",
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2611.29912",
+    "paper_url": "https://arxiv.org/abs/2611.29912",
+    "published_at": "2026-11-24",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
+    "authors": "Shaoping Huang, Chenhui Hu, Zhuoran Jin, Jiachun Li, Chenhao Yuan...",
+    "summary": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with",
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2611.36826",
+    "paper_url": "https://arxiv.org/abs/2611.36826",
+    "published_at": "2026-11-27",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+    "authors": "Cao Zhuo, Zhang Yingsheng, Qi Zekun, Chen Xuchuan, Li Zekai...",
+    "summary": "Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonst",
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2611.37854",
+    "paper_url": "https://arxiv.org/abs/2611.37854",
+    "published_at": "2026-11-27",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Agent Learning from Single-Feedback Deployment Experience",
+    "authors": "Rong-Xi Tan, Yizhuo Li, Wenjie Wang, Xiaoye Qu, Qiwei Chen...",
+    "summary": "The success of LLM agents has attracted growing interest in deploying small-size, self-hosted models to serve as user assistants for everyday work. After deployment, users would like these assistants ",
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2611.35765",
+    "paper_url": "https://arxiv.org/abs/2611.35765",
+    "published_at": "2026-11-26",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "MemoRenderer: Code-Driven Generative World Rendering with Geometry-Aligned Memory",
+    "authors": "Ming Lin, Li Yin, Zehuan Huang, Yuzhen Wang, Yang-Tian Sun...",
+    "summary": "Code-driven world models use coding agents and engines to control world evolution, while video models synthesize appearance. However, persistent world state alone does not ensure consistent appearance",
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2611.37359",
+    "paper_url": "https://arxiv.org/abs/2611.37359",
+    "published_at": "2026-11-27",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "MeshAxiom: An Agent-Native 3D Foundation Stack for Programmable Worlds",
+    "authors": "Yonghao Yu, Ruihan Yu, Sho Kuno, Muyao Niu, Yu-Ju Tsai...",
+    "summary": "Agents that build 3D worlds need assets they can inspect, edit and reuse through code, yet dense generators such as TRELLIS.2 and Pixal3D produce hundreds of thousands to millions of triangles from on",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2611.36484",
+    "paper_url": "https://arxiv.org/abs/2611.36484",
+    "published_at": "2026-11-26",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+    "authors": "Liyang Li, Mingyu Liu, Xiaoman Li, Zhiyue Zhao, Jin-Chuan Shi...",
+    "summary": "Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2611.32016",
+    "paper_url": "https://arxiv.org/abs/2611.32016",
+    "published_at": "2026-11-24",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Intrinsic Layers: Unifying Amodal Layering and Intrinsic Decomposition for Object Editing and Cross-Scene Reinsertion",
+    "authors": "Rui Chen, Yue Gong, Xiang Li, Dongliang Shao, Le Zhang...",
+    "summary": "Extracting editable object assets from a single image requires completing occluded regions, disentangling intrinsic properties, and removing object-induced background effects. Existing layering method",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2611.37846",
+    "paper_url": "https://arxiv.org/abs/2611.37846",
+    "published_at": "2026-11-27",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Reconsolidatable Streaming 3D Reconstruction",
+    "authors": "Yihang Chen, Lin-Zhuo Chen, Jian Gao, Jiacheng Dong, Yao Yao...",
+    "summary": "In this work, we enhance LingBot-Map with a reconsolidation mechanism, yielding LingBot-Map 2.0. Underlying this design is the observation that popular streaming reconstruction systems process each fr",
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2611.36099",
+    "paper_url": "https://arxiv.org/abs/2611.36099",
+    "published_at": "2026-11-26",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "GUI-JEV: Grounded Action Selection for Fast GUI Automation",
+    "authors": "Shuai Dong, Ziyue Wang, Ji Zhao, Yongfu Zhu, Wenzheng Chang...",
+    "summary": "Everyday type-free workflows, such as organizing files and adjusting settings, require interface understanding, progress tracking, and constraint-aware decisions. Strong GUI agents often rely on expli",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2611.35786",
+    "paper_url": "https://arxiv.org/abs/2611.35786",
+    "published_at": "2026-11-26",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+    "authors": "Zhiyang Deng, Shushan Xu, Yeying Jin",
+    "summary": "Recent playable video generation systems use a simulator to update the game state and a video model to render it. These systems typically condition the video model on proxy footage, such as low-poly o",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2611.35782",
+    "paper_url": "https://arxiv.org/abs/2611.35782",
+    "published_at": "2026-11-26",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Endogenous and Exogenous Memory for World Action Models",
+    "authors": "Zerui Gong, Marina Barannikov, Zhonghua Wu, Shanshan Lu, Junjie Gao...",
+    "summary": "World action models (WAMs) are effective at short-horizon manipulation skills, but extending them to long-horizon tasks requires remembering earlier information that is no longer visible. Existing met",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2611.35690",
+    "paper_url": "https://arxiv.org/abs/2611.35690",
+    "published_at": "2026-11-26",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "μ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+    "authors": "Qihao Lin, Guanxu Chen, Shuhang Zheng, Xiaoya Lu, Jingyi Yang...",
+    "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when partic",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2611.34920",
+    "paper_url": "https://arxiv.org/abs/2611.34920",
+    "published_at": "2026-11-25",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning",
+    "authors": "Zhiyang Guo, Yanni Zhang, Hanlei Guo, Haolin Lu, Alan Zhao...",
+    "summary": "Video relighting enables creators to reshape the mood and visual emphasis of captured footage. However, existing methods lack real-time visual feedback, limit editing flexibility, and struggle with pr",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2611.35735",
+    "paper_url": "https://arxiv.org/abs/2611.35735",
+    "published_at": "2026-11-26",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+    "authors": "Shoubin Yu, Daeun Lee, Zun Wang, Han Lin, Yue Zhang...",
+    "summary": "Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion. We investigate whether and when representing this ",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2611.35375",
+    "paper_url": "https://arxiv.org/abs/2611.35375",
+    "published_at": "2026-11-26",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
+    "authors": "Huiran Duan, Weilun Feng, Yuqi Li, Yingli Tian",
+    "summary": "Few-step samplers make large text-to-image flow models fast, but from the same noise they no longer generate the image of the standard 50-step sampler. Subjects, attributes and layout change, not just",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2611.30728",
+    "paper_url": "https://arxiv.org/abs/2611.30728",
+    "published_at": "2026-11-23",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+    "authors": "Zeqi Zhou, Minghao Liu, Jiarui Liu, Qingcheng Zeng, Rui Yang...",
+    "summary": "Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Eva",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2611.34646",
+    "paper_url": "https://arxiv.org/abs/2611.34646",
+    "published_at": "2026-11-25",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "KVAE-3.0: Extending Tokenizers Capabilities with Latent Alignment",
+    "authors": "Ivan Kirillov, Denis Parkhomenko, Andrey Shutkin, Kirill Chernyshev, David Chikovani...",
+    "summary": "State-of-the-art results in multimodal generation are achieved by Latent Diffusion Models (LDM), which rely on continuous representations of source media. Such representations should carry features of",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2611.36545",
+    "paper_url": "https://arxiv.org/abs/2611.36545",
+    "published_at": "2026-11-26",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "DSArena: Evaluating LLMs as Data Science Agents through Human Preferences",
+    "authors": "Maojun Sun, Jian Huang, Ruijian Han, Yancheng Yuan",
+    "summary": "Large language model (LLM)-based data science agents show strong potential for automating end-to-end analytical workflows, yet evaluating their performance remains challenging because real-world probl",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2611.36888",
+    "paper_url": "https://arxiv.org/abs/2611.36888",
+    "published_at": "2026-11-27",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Measuring Answer-Gate Selection in Multimodal Self-Training: Held-Out Accuracy on Generated Counting Tasks",
+    "authors": "Mengzhe Geng, Guanqi Zhu, Yehui Tang, Xin Chen",
+    "summary": "Model-generated answers can expand multimodal training data but can also turn wrong answers into supervision. A gate is a complete rule for deciding which candidates enter an update; a checker is one ",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2611.35051",
+    "paper_url": "https://arxiv.org/abs/2611.35051",
+    "published_at": "2026-11-25",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+    "authors": "Fangxu Yu, Tao Feng, Xuying Ning, Haolin Yang, Jiaxuan You...",
+    "summary": "Scientific discovery requires revisiting the hypotheses in light of new evidence and identifying promising directions beyond those already explored. However, research agents often make claims that are",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2611.25214",
+    "paper_url": "https://arxiv.org/abs/2611.25214",
+    "published_at": "2026-11-22",
+    "date": "2026-11-30"
+  },
+  {
+    "title": "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
+    "authors": "Sicheng Yang, Song Fei, Tian Ye, Jianan Sun, Bin Chen...",
+    "summary": "Jointly performing motion deblurring and image signal processing on RAW measurements is challenging. Progress is limited by insufficient scene, motion, and camera diversity in paired datasets, while e",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2611.35700",
+    "paper_url": "https://arxiv.org/abs/2611.35700",
+    "published_at": "2026-11-26",
+    "date": "2026-11-30"
+  }
+]
