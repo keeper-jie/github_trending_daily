@@ -1,0 +1,302 @@
+[
+  {
+    "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+    "authors": "Chenchen Jing, Hongli Guo, Huarong Jia, Tianwei Bai, Che Sun...",
+    "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. ",
+    "categories": "cs.AI",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41910v1",
+    "abs_url": "https://arxiv.org/abs/2611.41910v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+    "authors": "Xu He, Runqi Wang, Hejia Chen, Jiaming Zhang, Haoxian Zhang...",
+    "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle",
+    "categories": "cs.CV",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41909v1",
+    "abs_url": "https://arxiv.org/abs/2611.41909v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+    "authors": "Xueyi Liu, Haozhe Cui, Xizhe Feng, He Wang, Li Yi",
+    "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. W",
+    "categories": "cs.RO, cs.AI, cs.CV",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41908v1",
+    "abs_url": "https://arxiv.org/abs/2611.41908v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
+    "authors": "Junyuan Xiao, Guangmo Yi, Jingqi Tian, Cheng Chen, Lionel Z. Wang...",
+    "summary": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or s",
+    "categories": "cs.CV",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41907v1",
+    "abs_url": "https://arxiv.org/abs/2611.41907v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+    "authors": "Hongyi Tao, Dingzhi Yu, Difan Zou, Lijun Zhang",
+    "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive.",
+    "categories": "cs.LG, cs.AI, cs.CL, math.OC, stat.ML",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41906v1",
+    "abs_url": "https://arxiv.org/abs/2611.41906v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+    "authors": "Frano Rajič, Yutong Chen, Haofei Xu, Zador Pataki, Marc Pollefeys...",
+    "summary": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) of",
+    "categories": "cs.CV",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41905v1",
+    "abs_url": "https://arxiv.org/abs/2611.41905v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image",
+    "authors": "I-Ting Tsai, Abe Davis, Bharath Hariharan",
+    "summary": "Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pr",
+    "categories": "cs.CV",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41904v1",
+    "abs_url": "https://arxiv.org/abs/2611.41904v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+    "authors": "Shu Han, Bohan Li, Shuaiwei Wang, Gen Li, Hangyu Li...",
+    "summary": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, servin",
+    "categories": "cs.CV, cs.RO",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41903v1",
+    "abs_url": "https://arxiv.org/abs/2611.41903v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "authors": "Zisu Huang, Zicong Zhang, Jingwen Xu, Rui Wang, Yifan Yang...",
+    "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more diffic",
+    "categories": "cs.AI",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41901v1",
+    "abs_url": "https://arxiv.org/abs/2611.41901v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+    "authors": "Iris Liao, Maximilian Krahn, Emre Ulusoy, Lennart Bastian, Tolga Birdal",
+    "summary": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that ",
+    "categories": "cs.LG",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41894v1",
+    "abs_url": "https://arxiv.org/abs/2611.41894v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+    "authors": "Guy Levy, Dana Cohen-Bar, Dor Verbin, Or Patashnik, Daniel Cohen-Or",
+    "summary": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to",
+    "categories": "cs.CV, cs.GR, cs.LG",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41893v1",
+    "abs_url": "https://arxiv.org/abs/2611.41893v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "The Emergence of Action Spaces in Reinforcement Learning",
+    "authors": "Dengzhe Hou, Fangzhou Lin, Xueying Zhan, Kazunori D Yamada",
+    "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces t",
+    "categories": "cs.LG, cs.AI",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41888v1",
+    "abs_url": "https://arxiv.org/abs/2611.41888v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+    "authors": "Dravyansh Sharma",
+    "summary": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer progr",
+    "categories": "cs.LG",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41887v1",
+    "abs_url": "https://arxiv.org/abs/2611.41887v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+    "authors": "Nasma Chaoui, Richard Khoury",
+    "summary": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluatin",
+    "categories": "cs.CL",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41884v1",
+    "abs_url": "https://arxiv.org/abs/2611.41884v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+    "authors": "Donghua Zhang",
+    "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an a",
+    "categories": "cs.CL",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41883v1",
+    "abs_url": "https://arxiv.org/abs/2611.41883v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+    "authors": "Dong Chen, Shuai Ge, Yu Fu, Xiangyu Ren, Zhihao Zhang...",
+    "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications",
+    "categories": "cs.CV",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41879v1",
+    "abs_url": "https://arxiv.org/abs/2611.41879v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+    "authors": "Ben Krause",
+    "summary": "Millie 2 runs a 177-billion-parameter language model with a million-token context on a phone with 12 GB of RAM. At that length, its compressed weights and attention data occupy 69.5 GB. On an iPhone 1",
+    "categories": "cs.CL, cs.LG",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41874v1",
+    "abs_url": "https://arxiv.org/abs/2611.41874v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models",
+    "authors": "Tobias Möltner, Peter Manzl, Sebastian Weyrer, Michael Pieber",
+    "summary": "Large language models (LLMs) can generate multibody simulation models from textual descriptions, but for complex mechanical systems these descriptions become lengthy and error-prone, whereas a sketch ",
+    "categories": "cs.AI",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41871v1",
+    "abs_url": "https://arxiv.org/abs/2611.41871v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
+    "authors": "Engin Deniz Alpman, Hüseyin Oktay Altun",
+    "summary": "Linear probes on large language model activations are cheap monitors for safety, truthfulness, and prompt injection, but normally require retraining when models change. We ask whether a read-only prob",
+    "categories": "cs.LG, cs.CL, cs.CR",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41870v1",
+    "abs_url": "https://arxiv.org/abs/2611.41870v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "MExAS: Measuring Exhaustive Agentic Search",
+    "authors": "Lyuxin David Zhang, Dan Roth, Tomer Wolfson",
+    "summary": "Language model-powered agents have become a popular approach to querying document corpora, providing users with easy access to vast amounts of data. However, prior work on agentic search has largely o",
+    "categories": "cs.AI, cs.IR",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41869v1",
+    "abs_url": "https://arxiv.org/abs/2611.41869v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "It's Not Too Late to Boost Your Latents: Semantic-Aware Decoding for Latent Generative Models",
+    "authors": "Giorgos Petsangourakis, Giorgos Sfikas, Ioannis Kakogeorgiou",
+    "summary": "Latent diffusion models increasingly exploit semantic representations from vision foundation models to improve image generation. Yet models that jointly generate these representations alongside VAE la",
+    "categories": "cs.CV",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41864v1",
+    "abs_url": "https://arxiv.org/abs/2611.41864v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+    "authors": "Milad Aghajohari, Kamran Chitsaz, Sarath Chandar, Alessandro Sordoni, Michael Noukhovitch...",
+    "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples ",
+    "categories": "cs.LG, cs.AI, cs.CL",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41862v1",
+    "abs_url": "https://arxiv.org/abs/2611.41862v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Security Fix Dynamics: the Case of the Linux Kernel",
+    "authors": "Nicholas CL Beale",
+    "summary": "If AI destabilises cybersecurity, it is important to understand the dynamics of the processes by which vulnerabilities are detected and fixed. Using the history of the Linux kernel, this paper measure",
+    "categories": "stat.ML, cs.CR, cs.LG, cs.SE",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41856v1",
+    "abs_url": "https://arxiv.org/abs/2611.41856v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Intrinsic timescale placement shapes temporal computation and learning in recurrent networks",
+    "authors": "Subati Abulikemu, John Suckling, Michail Mamalakis",
+    "summary": "Neural systems comprise units with varying intrinsic timescales, but how this heterogeneity contributes to temporal computation and interacts with recurrent dynamics is not fully resolved. We show tha",
+    "categories": "q-bio.NC, cs.LG",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41851v1",
+    "abs_url": "https://arxiv.org/abs/2611.41851v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "ABD-TDA:Attention-Based Deep and Topological Feature Fusion for Histopathological Cancer Classification",
+    "authors": "Faisal Ahmed",
+    "summary": "Accurate histopathological image classification remains challenging due to substantial morphological and structural variability across cancer types. While Vision Transformers (ViTs) capture global vis",
+    "categories": "cs.CV, cs.LG",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41840v1",
+    "abs_url": "https://arxiv.org/abs/2611.41840v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Direction-Aware Kinematics-Conditioned Graph Hypernetwork for Human Trajectory Prediction",
+    "authors": "Amirreza M. Shebly, Mohammad Sarhangzadeh, Doruk Oner",
+    "summary": "Accurate human trajectory prediction requires modeling not only where pedestrians are, but also how they are moving relative to one another. Existing graph-based methods often rely on geometric proxim",
+    "categories": "cs.CV",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41838v1",
+    "abs_url": "https://arxiv.org/abs/2611.41838v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+    "authors": "Stavros Anangou, Christoph Salge",
+    "summary": "As large language models (LLMs) and other AI systems are integrated into institutions, their individual behaviour no longer explains what they do collectively, whether political bots influence electio",
+    "categories": "cs.AI, cs.CY, cs.MA",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41836v1",
+    "abs_url": "https://arxiv.org/abs/2611.41836v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+    "authors": "Yifei Dong, Fengyi Wu, Yetong Sha, Lingdong Kong, Wei Chow...",
+    "summary": "World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds, pre",
+    "categories": "cs.AI, cs.CV",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41827v1",
+    "abs_url": "https://arxiv.org/abs/2611.41827v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "General-purpose Medical Dense Prediction via Visual In-context Learning",
+    "authors": "Yuntian Bo, Piotr Koniusz, Haofeng Zhang",
+    "summary": "We explore how to make medical vision models generalizable across diverse tasks and scenarios by introducing a General-purpose Medical Dense Prediction (GMDP) task. Inspired by recent advances in in-c",
+    "categories": "cs.CV",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41825v1",
+    "abs_url": "https://arxiv.org/abs/2611.41825v1",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Shrink by the Tail, Cap by the Mean: Per-Crop Dosing for Few-Shot Denoiser Adaptation",
+    "authors": "Mohammed Wattad, Tamir Shor, Alexander M. Bronstein",
+    "summary": "Adapting a pretrained denoiser to a new camera from four labeled pairs raises its mean PSNR but leaves many crops worse, and no label at deployment reveals which. Common controllers scale every correc",
+    "categories": "cs.AI",
+    "published": "2026-11-30",
+    "pdf_url": "https://arxiv.org/pdf/2611.41823v1",
+    "abs_url": "https://arxiv.org/abs/2611.41823v1",
+    "date": "2026-12-01"
+  }
+]

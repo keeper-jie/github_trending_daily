@@ -1,0 +1,302 @@
+[
+  {
+    "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
+    "authors": "Pengfei Zhou, Yixing Ma, Weidong Tang, Hexin Wang, Shuo Liang...",
+    "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnab",
+    "upvotes": 96,
+    "url": "https://huggingface.co/papers/2611.38800",
+    "paper_url": "https://arxiv.org/abs/2611.38800",
+    "published_at": "2026-11-28",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+    "authors": "Zichen Tian, Yudong Lu, Xuansheng Wu, Na Zou, Xia Hu...",
+    "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gain",
+    "upvotes": 88,
+    "url": "https://huggingface.co/papers/2611.34821",
+    "paper_url": "https://arxiv.org/abs/2611.34821",
+    "published_at": "2026-11-25",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+    "authors": "Yiyan Ji, Ziteng Feng, Jiayi Tian, Qianqian Xie, wang jingbo...",
+    "summary": "Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke tools over extended interactions. Evaluating this role calls for diverse tasks that connect ex",
+    "upvotes": 76,
+    "url": "https://huggingface.co/papers/2611.36464",
+    "paper_url": "https://arxiv.org/abs/2611.36464",
+    "published_at": "2026-11-26",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+    "authors": "Venus Team, Sunhao Dai, Changle Qu, Minghao Tang, Xiaofeng Wu...",
+    "summary": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing s",
+    "upvotes": 73,
+    "url": "https://huggingface.co/papers/2611.38132",
+    "paper_url": "https://arxiv.org/abs/2611.38132",
+    "published_at": "2026-11-27",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "When Does Temporal Grounding Help Video Reasoning?",
+    "authors": "Yan Shu, Thomas De Min, Moreno D'Incà, Massimiliano Mancini, Paolo Rota",
+    "summary": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, a",
+    "upvotes": 66,
+    "url": "https://huggingface.co/papers/2611.37452",
+    "paper_url": "https://arxiv.org/abs/2611.37452",
+    "published_at": "2026-11-27",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+    "authors": "Jiaqi Tang, Xiaogang Xu, Youyang Zhai, Yaoyu Yang, Jianmin Chen...",
+    "summary": "Multimodal agents increasingly do visual work, yet their vision is evaluated by answering questions about images or by computing results with operators and pretrained models, which credits a stated an",
+    "upvotes": 60,
+    "url": "https://huggingface.co/papers/2611.38006",
+    "paper_url": "https://arxiv.org/abs/2611.38006",
+    "published_at": "2026-11-22",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Eidetic Code World Model",
+    "authors": "Wenqing Tian, Zijian Zhang, Qiang Liu, Liang Wang",
+    "summary": "Executable code can preserve a world's structural layout, yet video renderers frequently alter the appearance of previously visited places once they leave the camera view. We present Paintress, a code",
+    "upvotes": 59,
+    "url": "https://huggingface.co/papers/2611.28878",
+    "paper_url": "https://arxiv.org/abs/2611.28878",
+    "published_at": "2026-11-21",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+    "authors": "Yi Wang, Xin Zhao, Tian Meng, Rui Dai, Chi Zhang...",
+    "summary": "Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing evaluations largely remain offline, focusing on perception and short-term reasoning over pre-reco",
+    "upvotes": 55,
+    "url": "https://huggingface.co/papers/2611.40972",
+    "paper_url": "https://arxiv.org/abs/2611.40972",
+    "published_at": "2026-11-30",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+    "authors": "Xu He, Runqi Wang, Hejia Chen, Jiaming Zhang, Haoxian Zhang...",
+    "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle",
+    "upvotes": 52,
+    "url": "https://huggingface.co/papers/2611.41909",
+    "paper_url": "https://arxiv.org/abs/2611.41909",
+    "published_at": "2026-11-30",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Mundo: Towards Customizable World Models",
+    "authors": "Yihang Luo, Zunnan Xu, Shangchen Zhou, Yushi Lan, Kang Liao...",
+    "summary": "World models simulate how environments evolve under actions and physical conditions. Existing video models capture rich appearance and motion priors, but implicit scene states limit direct control ove",
+    "upvotes": 43,
+    "url": "https://huggingface.co/papers/2611.37932",
+    "paper_url": "https://arxiv.org/abs/2611.37932",
+    "published_at": "2026-11-27",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Native Scalable Memory Models with Transformers",
+    "authors": "Ziyang Xu, Lucia Cascone, Aniello Castiglione, Michele Nappi, Wenyu Liu...",
+    "summary": "We introduce Memory Transformer (MeT), a novel method for native visual memory modeling that opens a new scaling dimension for vision Transformers. Its hierarchical memory maintains recurrent states u",
+    "upvotes": 38,
+    "url": "https://huggingface.co/papers/2611.37432",
+    "paper_url": "https://arxiv.org/abs/2611.37432",
+    "published_at": "2026-11-27",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant",
+    "authors": "Yuandong Yang, Xiangyu Zeng, Yuhan Zhu, Zhiqiu Zhang, Guowei Tang...",
+    "summary": "Streaming video assistants must follow ongoing user tasks and decide whether, when, and what to report as events unfold. These requirements differ from the query-driven generation paradigm of conventi",
+    "upvotes": 37,
+    "url": "https://huggingface.co/papers/2611.40933",
+    "paper_url": "https://arxiv.org/abs/2611.40933",
+    "published_at": "2026-11-30",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+    "authors": "Andrey Chugunov, Maksim Nakhodnov, Aibek Alanov",
+    "summary": "Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation m",
+    "upvotes": 30,
+    "url": "https://huggingface.co/papers/2611.41506",
+    "paper_url": "https://arxiv.org/abs/2611.41506",
+    "published_at": "2026-11-30",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+    "authors": "Hai-Long Sun, Chenglei Wang, Jingdong Chen, Han Peng",
+    "summary": "Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised",
+    "upvotes": 30,
+    "url": "https://huggingface.co/papers/2611.37943",
+    "paper_url": "https://arxiv.org/abs/2611.37943",
+    "published_at": "2026-11-27",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+    "authors": "Jiahao Lu, Shicheng Fang, Jiajun Chen, Chuanyuan Tan, Chunbiao Feng...",
+    "summary": "Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue compl",
+    "upvotes": 30,
+    "url": "https://huggingface.co/papers/2611.36517",
+    "paper_url": "https://arxiv.org/abs/2611.36517",
+    "published_at": "2026-11-26",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+    "authors": "Dong Chen, Shuai Ge, Yu Fu, Xiangyu Ren, Zhihao Zhang...",
+    "summary": "Large language model (LLM) agents have emerged as a paradigm for goal-directed problem solving, leveraging reasoning, planning, and tool use to accomplish complex tasks. Beyond text-based applications",
+    "upvotes": 25,
+    "url": "https://huggingface.co/papers/2611.41879",
+    "paper_url": "https://arxiv.org/abs/2611.41879",
+    "published_at": "2026-11-30",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
+    "authors": "Minjung Shin, Sooyeon Go, Dongseok Shim, Takashi Shibuya, Shusuke Takahashi...",
+    "summary": "Video motion editing aims to change object or camera motion in a source video while preserving its content. Sparse point trajectories are a convenient way to specify the target motion, yet existing me",
+    "upvotes": 25,
+    "url": "https://huggingface.co/papers/2611.40295",
+    "paper_url": "https://arxiv.org/abs/2611.40295",
+    "published_at": "2026-11-30",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+    "authors": "Qinglong Zhang, Yun Liu, Yunjia Xi, Junru Lu, Lingfeng Qiao...",
+    "summary": "We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared",
+    "upvotes": 25,
+    "url": "https://huggingface.co/papers/2611.40926",
+    "paper_url": "https://arxiv.org/abs/2611.40926",
+    "published_at": "2026-11-30",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
+    "authors": "Khalil Hennara, Muhammad Hreden, Sara Chrouf, Safwan AlModhayan",
+    "summary": "Weight-space programming (WSP) asks a frontier language model to improve another network by editing its weights directly, with no gradients and no training loop. Its headline demonstration raised a sm",
+    "upvotes": 25,
+    "url": "https://huggingface.co/papers/2611.39858",
+    "paper_url": "https://arxiv.org/abs/2611.39858",
+    "published_at": "2026-11-29",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Native Position Reindexing for Sparse Attention",
+    "authors": "Lei Zhu, Zexuan Qiu, Zhiwei Li, Zhongwei Wan, Tong Che...",
+    "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodi",
+    "upvotes": 24,
+    "url": "https://huggingface.co/papers/2611.37952",
+    "paper_url": "https://arxiv.org/abs/2611.37952",
+    "published_at": "2026-11-27",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
+    "authors": "Meng Yang, Rongxue Li, Shurui Li, Hao Zhou, Yongliang Tao...",
+    "summary": "Standard on-policy distillation (OPD) applies a uniform objective across student-visited states. In long-horizon multimodal tasks, however, local teacher alignment can become decoupled from realized s",
+    "upvotes": 23,
+    "url": "https://huggingface.co/papers/2611.40952",
+    "paper_url": "https://arxiv.org/abs/2611.40952",
+    "published_at": "2026-11-30",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
+    "authors": "Jingdi Lei, Di Zhang, Zhanqiu Zhang, Yiwen Guo, Soujanya Poria",
+    "summary": "As large language models increasingly serve as personal agents, they must adapt to diverse user needs and evolving environments. Continual learning seeks to enable this adaptation by allowing models t",
+    "upvotes": 23,
+    "url": "https://huggingface.co/papers/2611.41224",
+    "paper_url": "https://arxiv.org/abs/2611.41224",
+    "published_at": "2026-11-30",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
+    "authors": "Xinze Du, Haokai Zhang, Chi Zhang, Yunze Zhang, Zichong Shi...",
+    "summary": "What do embodied agents call for in a 3D visual harness? To unleash the capabilities of existing vision--language models (VLMs) for embodied decision-making, we present EmbodiedBrain, a 3D visual harn",
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2611.39655",
+    "paper_url": "https://arxiv.org/abs/2611.39655",
+    "published_at": "2026-11-29",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning",
+    "authors": "PAN Team, Jiuhai Chen, Mingkai Deng, Zeyu Feng, Yi Gu...",
+    "summary": "Physical intelligence, the understanding of the physical world necessary for acting within it, requires a model grounded in an \"Aristotelian\" world of observable consequences, rather than only a \"Plat",
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2611.38268",
+    "paper_url": "https://arxiv.org/abs/2611.38268",
+    "published_at": "2026-11-27",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
+    "authors": "FrontierVideo Bench Team",
+    "summary": "Coding agents are extending digital artifact creation from documents and websites to video. Professional video production requires precise control over appearance, layout, timing and motion, yet exist",
+    "upvotes": 18,
+    "url": "https://huggingface.co/papers/2611.39988",
+    "paper_url": "https://arxiv.org/abs/2611.39988",
+    "published_at": "2026-11-29",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization",
+    "authors": "Yushi Long, Juzhan Xu, Haibin Huang, Chi Zhang, Yin Chen...",
+    "summary": "Collecting diverse real-world manipulation demonstrations is costly, motivating the use of simulation to augment existing demonstrations for robot policy learning. When objects, layouts, or robots cha",
+    "upvotes": 16,
+    "url": "https://huggingface.co/papers/2611.32622",
+    "paper_url": "https://arxiv.org/abs/2611.32622",
+    "published_at": "2026-11-24",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
+    "authors": "Jinzhong Gu, Jiakai Chen, Xinyi Cao, Yan Shen, Hangke Sui...",
+    "summary": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy ",
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2611.31098",
+    "paper_url": "https://arxiv.org/abs/2611.31098",
+    "published_at": "2026-11-23",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+    "authors": "Zekai Li, Jiayi Yu, Jinlu Zhang, Leyao Wei, Xinze Liu...",
+    "summary": "Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2611.41846",
+    "paper_url": "https://arxiv.org/abs/2611.41846",
+    "published_at": "2026-11-30",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
+    "authors": "Daehyeon Choi, Sangwoo Youn, Chanho Park, Jaihoon Kim, Phillip Y. Lee...",
+    "summary": "Streaming video understanding requires multimodal large language models (MLLMs) to compress growing KV caches before future questions are known, risking the loss of relevant information. We introduce ",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2611.41446",
+    "paper_url": "https://arxiv.org/abs/2611.41446",
+    "published_at": "2026-11-30",
+    "date": "2026-12-01"
+  },
+  {
+    "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
+    "authors": "Anbang Wang, Jiahao Lu, Yongsen Mao, Hongli Xu, Weilong Yan...",
+    "summary": "Code world models, where coding agents or 3D programs construct a scene and explore it along a camera path, require specifying both how a world evolves across views and what each instance looks like. ",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2611.41277",
+    "paper_url": "https://arxiv.org/abs/2611.41277",
+    "published_at": "2026-11-30",
+    "date": "2026-12-01"
+  }
+]
