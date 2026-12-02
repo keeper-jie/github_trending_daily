@@ -1,0 +1,302 @@
+[
+  {
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai...",
+    "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne",
+    "upvotes": 139,
+    "url": "https://huggingface.co/papers/2612.02442",
+    "paper_url": "https://arxiv.org/abs/2612.02442",
+    "published_at": "2026-12-01",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "authors": "Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin...",
+    "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a vi",
+    "upvotes": 118,
+    "url": "https://huggingface.co/papers/2612.02428",
+    "paper_url": "https://arxiv.org/abs/2612.02428",
+    "published_at": "2026-12-01",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "authors": "Zisu Huang, Zicong Zhang, Jingwen Xu, Rui Wang, Yifan Yang...",
+    "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more diffic",
+    "upvotes": 86,
+    "url": "https://huggingface.co/papers/2611.41901",
+    "paper_url": "https://arxiv.org/abs/2611.41901",
+    "published_at": "2026-11-30",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+    "authors": "Muzhao Tian, Anzhe Cheng, Zezi Zeng, Yifan Yang, Yan Li...",
+    "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistent",
+    "upvotes": 62,
+    "url": "https://huggingface.co/papers/2612.02431",
+    "paper_url": "https://arxiv.org/abs/2612.02431",
+    "published_at": "2026-12-01",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+    "authors": "Luxin Xu, Zhiqiu Zhang, Song Dai, Futing Wang, Yingpeng Ma...",
+    "summary": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interac",
+    "upvotes": 56,
+    "url": "https://huggingface.co/papers/2612.02084",
+    "paper_url": "https://arxiv.org/abs/2612.02084",
+    "published_at": "2026-12-01",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+    "authors": "Jiashi Lin, Jianghan Shen, Chenyu Wang, Jie Huang, Yiling Zhou...",
+    "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by ma",
+    "upvotes": 49,
+    "url": "https://huggingface.co/papers/2612.02356",
+    "paper_url": "https://arxiv.org/abs/2612.02356",
+    "published_at": "2026-12-01",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+    "authors": "Cheng Chen, Yi Tan, Tianrun Chen, Qi Guo, Xinyao Liao...",
+    "summary": "Executable environments let coding agents improve themselves; the key is reliable program verification. In code-to-video generation, an LLM director writes a 3D scene program that a video model render",
+    "upvotes": 49,
+    "url": "https://huggingface.co/papers/2611.38151",
+    "paper_url": "https://arxiv.org/abs/2611.38151",
+    "published_at": "2026-11-27",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+    "authors": "Junyuan Xiao, Yawen Shao, Siyu Ren, Xin Zhou, Jingqi Tian...",
+    "summary": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training ",
+    "upvotes": 34,
+    "url": "https://huggingface.co/papers/2612.02452",
+    "paper_url": "https://arxiv.org/abs/2612.02452",
+    "published_at": "2026-12-01",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
+    "authors": "Hangui Lin, Yan Shu, Zequn Yang, Xuanming Shang, Yuhang Han...",
+    "summary": "Visual latent reasoning uses continuous hidden states as intermediate representations and has shown promising gains on multimodal tasks. However, existing systems rely on untested assumptions about wh",
+    "upvotes": 33,
+    "url": "https://huggingface.co/papers/2611.39353",
+    "paper_url": "https://arxiv.org/abs/2611.39353",
+    "published_at": "2026-11-29",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+    "authors": "Ruonan Yu, Junyi Hu, Zigeng Chen, Zhenxiong Tan, Heshuai Li...",
+    "summary": "World action models (WAMs) typically leverage pretrained video generation backbones to couple robot action prediction with future visual dynamics modeling, enabling policies to anticipate how the envi",
+    "upvotes": 28,
+    "url": "https://huggingface.co/papers/2612.02077",
+    "paper_url": "https://arxiv.org/abs/2612.02077",
+    "published_at": "2026-12-01",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory",
+    "authors": "Jangho Park, Beomsu Kim, Gihyun Kwon, Jong Chul Ye",
+    "summary": "History-dependent embodied tasks require robots to remember past observations when choosing the next subgoal and target object. Once such a decision is made, a pretrained action policy can execute it ",
+    "upvotes": 24,
+    "url": "https://huggingface.co/papers/2611.35688",
+    "paper_url": "https://arxiv.org/abs/2611.35688",
+    "published_at": "2026-11-26",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+    "authors": "Jinfa Huang, Yusheng Xie, Yipeng Gao, Junzhe Sun, Tianyi Xiong...",
+    "summary": "Physically grounded video generation aims to synthesize visually realistic videos that faithfully obey physical laws. While existing approaches offer effective control over appearance and coarse motio",
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2612.02403",
+    "paper_url": "https://arxiv.org/abs/2612.02403",
+    "published_at": "2026-12-01",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
+    "authors": "Jiashuo Sun, Xueqiang Xu, Hao Zhang, Chengsong Huang, Shaokun Zhang...",
+    "summary": "On-policy self-distillation (OPSD) pairs training problems with privileged information to supervise a model's own rollouts. The learning value of each pair depends on the current model, making effecti",
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2612.00577",
+    "paper_url": "https://arxiv.org/abs/2612.00577",
+    "published_at": "2026-11-30",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+    "authors": "Jeahun Sung, Seungho Choi, Taekyung Kim, Jihyong Oh",
+    "summary": "Instruction-guided image editors can perform requested edits while overlooking their physical consequences. In multi-turn editing, these consequences depend on states established by earlier edits, req",
+    "upvotes": 20,
+    "url": "https://huggingface.co/papers/2611.39488",
+    "paper_url": "https://arxiv.org/abs/2611.39488",
+    "published_at": "2026-11-29",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators",
+    "authors": "Jiayi Wu, Haoming Cai, Cornelia Fermuller, Yezhou Yang, Furong Huang...",
+    "summary": "Local video editing requires fine-grained subject control while harmonizing associated scene effects. These demands become more challenging when different edits involve multiple interacting subjects, ",
+    "upvotes": 19,
+    "url": "https://huggingface.co/papers/2611.35509",
+    "paper_url": "https://arxiv.org/abs/2611.35509",
+    "published_at": "2026-11-26",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
+    "authors": "Junyuan Xiao, Guangmo Yi, Jingqi Tian, Cheng Chen, Lionel Z. Wang...",
+    "summary": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or s",
+    "upvotes": 17,
+    "url": "https://huggingface.co/papers/2611.41907",
+    "paper_url": "https://arxiv.org/abs/2611.41907",
+    "published_at": "2026-11-30",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "LegoReview: Scaling Code Review Data with Verification from Pull Request Histories",
+    "authors": "Ruoyu Wang, Jierun Chen, Yuxin Jiang, Chaofan Tao, Shaowei Wang...",
+    "summary": "As coding agents write a growing share of software, automated code review becomes increasingly necessary. Training capable reviewers calls for scaling verifiable tasks and verified trajectories. Howev",
+    "upvotes": 16,
+    "url": "https://huggingface.co/papers/2612.00862",
+    "paper_url": "https://arxiv.org/abs/2612.00862",
+    "published_at": "2026-12-01",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+    "authors": "Heng-Zhuang Li, Zhen Xu, Hao-Run Cai, Si-Yang Liu, Jun-Peng Jiang...",
+    "summary": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for ",
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2612.01153",
+    "paper_url": "https://arxiv.org/abs/2612.01153",
+    "published_at": "2026-12-01",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training",
+    "authors": "Hanzhong Guo, Jie Wu, Shen Nie, Zilyu Ye, Jiahang Cao...",
+    "summary": "Group-wise post-training is widely used to align diffusion models, yet treating rewards purely as scalar weights without differentiating through the sampler makes optimization indirect and sample-inef",
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2611.40610",
+    "paper_url": "https://arxiv.org/abs/2611.40610",
+    "published_at": "2026-11-30",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+    "authors": "Hanzuo Liu, Kaicheng Yang, Junfeng Tian, Defeng Zhou, Zhihan Shan...",
+    "summary": "Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within or",
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2611.40962",
+    "paper_url": "https://arxiv.org/abs/2611.40962",
+    "published_at": "2026-11-30",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Steering What VLMs Should See Beyond the Limits of Prompting",
+    "authors": "Paul Gavrikov, Arnas Uselis, Jovita Lukasik, Simon Schrodi, Bernard Ghanem",
+    "summary": "Models inevitably pick up biases from their training, which may be misaligned with the task at hand at test time. Modern vision models are increasingly multi-modal and offer prompting potentially as a",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2611.39630",
+    "paper_url": "https://arxiv.org/abs/2611.39630",
+    "published_at": "2026-11-29",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Diff4Diff: Differential Activation Quantization for Diffusion Transformers",
+    "authors": "Philippe Bich, Chiara Boretti, Hyun-Min Chang, Lukas Cavigelli, Lorenz K Muller",
+    "summary": "Diffusion transformers require repeated, computationally intensive denoising evaluations, motivating low-bit weight and activation quantization. Yet low-bit activation quantization can degrade generat",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2611.36272",
+    "paper_url": "https://arxiv.org/abs/2611.36272",
+    "published_at": "2026-11-26",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
+    "authors": "Kaining Ying, Lihong Lin, Haonan Han, Zhiquan Wu, Junyan He...",
+    "summary": "Evaluating robot-use agents on long-horizon tasks requires diverse physical environments with verifiable solutions and outcomes. We introduce RoboEscape, a framework for generating verifiable escape r",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.02012",
+    "paper_url": "https://arxiv.org/abs/2612.02012",
+    "published_at": "2026-12-01",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "ProxyVerse-15K: Scaling Editable 3D Proxies for Real Video through Harness Distillation",
+    "authors": "Kehong Gong, Guanli Hou, Xiaoxu Zheng, Seunghun Lee, Mingxi Xu...",
+    "summary": "We introduce ProxyVerse-15K, which pairs 14,923 real-video clips (112.0 hours) across driving, outdoor walking and indoor egocentric domains with frame-aligned proxies, compact 4D scenes of typed prim",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2611.36315",
+    "paper_url": "https://arxiv.org/abs/2611.36315",
+    "published_at": "2026-11-26",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+    "authors": "Chengzhi Wang, Yuke Zhao, Zanyang Huang, Zeyu Zhang, Shiyuan Zhang...",
+    "summary": "Evaluating embodied world models requires assessing physical plausibility, 3D geometry, and instruction-aligned behavior across diverse simulators, embodiments, and rollout modes. Existing benchmarks ",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2611.41757",
+    "paper_url": "https://arxiv.org/abs/2611.41757",
+    "published_at": "2026-11-30",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+    "authors": "Sixue Xing, Kerui Wu, Haoyu He, Yipin Guo, Yiyu Shi",
+    "summary": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine c",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2612.00750",
+    "paper_url": "https://arxiv.org/abs/2612.00750",
+    "published_at": "2026-12-01",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
+    "authors": "Mingzhe Ye, Xiao Xia, Congsheng Xu, Zhongxi Chen, Jianbo Zhou...",
+    "summary": "Test-time training (TTT) equips vision-language-action (VLA) policies with episodic memory by adapting fast weights online. However, training one flat state end to end with the action loss can overwri",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2611.35793",
+    "paper_url": "https://arxiv.org/abs/2611.35793",
+    "published_at": "2026-11-30",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "SCENARIO: Physically Controllable Video Generation with Physical Scene Guidance",
+    "authors": "Conghan Yue, Yuanjie Chen, Songlin Fan, Yue Han, WeiYao Zhang...",
+    "summary": "Physically controllable video generation requires precise control over the motion and physical interactions of objects. Most existing methods are conditioned on motion and geometry and constrain only ",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2611.39719",
+    "paper_url": "https://arxiv.org/abs/2611.39719",
+    "published_at": "2026-11-29",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+    "authors": "Guian Fang, Mengsha Liu, Mike Zheng Shou",
+    "summary": "Automatically generating scientific method figures requires both content faithfulness and geometric correctness. Existing approaches fall into two families: one directly produces non-editable raster i",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.02439",
+    "paper_url": "https://arxiv.org/abs/2612.02439",
+    "published_at": "2026-12-01",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds",
+    "authors": "Chengxing Xie, Deyao Hong, Erle Zhu, Mingyu Su, Tongkai Yang...",
+    "summary": "Large language model (LLM) agents often work in stable workspaces that remain unchanged while they think. However, many real-world tasks require real-time perception and interaction with dynamic envir",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2611.40397",
+    "paper_url": "https://arxiv.org/abs/2611.40397",
+    "published_at": "2026-11-30",
+    "date": "2026-12-02"
+  }
+]

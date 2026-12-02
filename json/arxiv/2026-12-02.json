@@ -1,0 +1,302 @@
+[
+  {
+    "title": "MARS: Segment Anything via Correspondence Matching",
+    "authors": "Yufei Deng, Youmin Zhang, Junchao Yuan, Chenyang Fu, Yuchen Wan...",
+    "summary": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence ma",
+    "categories": "cs.CV",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02457v1",
+    "abs_url": "https://arxiv.org/abs/2612.02457v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+    "authors": "John Lau, Ziheng Tan, Chenyu Lu, Sing Wing Shu, Ben Fei...",
+    "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures aft",
+    "categories": "cs.AI",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02456v1",
+    "abs_url": "https://arxiv.org/abs/2612.02456v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+    "authors": "Runyi Yang, Mengjiao Ma, Letian Shi, Deheng Zhang, Kanzhi Wu...",
+    "summary": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framewor",
+    "categories": "cs.CV",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02454v1",
+    "abs_url": "https://arxiv.org/abs/2612.02454v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+    "authors": "Junyuan Xiao, Yawen Shao, Siyu Ren, Xin Zhou, Jingqi Tian...",
+    "summary": "Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training ",
+    "categories": "cs.CV",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02452v1",
+    "abs_url": "https://arxiv.org/abs/2612.02452v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers",
+    "authors": "Shangye Song, Yun Sing Koh, Xinyu Zhang",
+    "summary": "Larger diffusion transformers (DiTs) generate higher-quality images at the cost of many more parameters. Looped DiTs avoid this by running a shared group of blocks several times per sampling step. How",
+    "categories": "cs.CV",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02451v1",
+    "abs_url": "https://arxiv.org/abs/2612.02451v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
+    "authors": "Maksat Kengeskanov, Nina Konovalova, Ramazan Fazylov, Fabio Pizzati, Ivan Laptev",
+    "summary": "Animation of human characters and control of humanoid robots both require generative models of interaction. Generated interactions should adhere to input instructions, scene context, social norms and ",
+    "categories": "cs.CV",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02450v1",
+    "abs_url": "https://arxiv.org/abs/2612.02450v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+    "authors": "Ruixiang Zhang",
+    "summary": "Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level,",
+    "categories": "cs.LG",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02448v1",
+    "abs_url": "https://arxiv.org/abs/2612.02448v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "WASD: Writing Agents Steer Dreams",
+    "authors": "Xi Lin, Zhixu Li, Wenqian Zhang, Zhenghao Ni, Dayong Fang...",
+    "summary": "General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution st",
+    "categories": "cs.RO, cs.AI, cs.LG",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02446v1",
+    "abs_url": "https://arxiv.org/abs/2612.02446v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+    "authors": "Minkyeong Jeon, Seokju Cho, Eunju Yang, Donghwan Shin, Honggyu An...",
+    "summary": "Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02447v1",
+    "abs_url": "https://arxiv.org/abs/2612.02447v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "CoRest: Multi-View Image Restoration with Geometric Guidance",
+    "authors": "Yu-Ju Tsai, Lee Hsin-Ying, Ming-Hsuan Yang",
+    "summary": "Multi-view image collections often contain both sharp and degraded observations of the same scene. Restoring each image independently overlooks details visible in other views, while generative restora",
+    "categories": "cs.CV",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02445v1",
+    "abs_url": "https://arxiv.org/abs/2612.02445v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "What if ...? Interventional Resimulation of Physical Interactions from Video",
+    "authors": "Rui Zhang, Yuming Li, Yingbang Zang, Runwu Shi, Jiahang Cao...",
+    "summary": "Humans can mentally rewind a physical scene to envision altered outcomes or new viewpoints. Yet existing controllable video models typically steer motion from a static frame or with 2D cues that leave",
+    "categories": "cs.CV",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02444v1",
+    "abs_url": "https://arxiv.org/abs/2612.02444v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild",
+    "authors": "Nathalie Claire Chang, Yehonathan Litman, Xiaoxuan Ma, Nicolás Ugrinovic, Fernando De la Torre...",
+    "summary": "We present 4DAnything, a feed-forward generative model that reconstructs complete 4D object geometry, appearance, deformation, and camera-space transformation from casually captured monocular videos. ",
+    "categories": "cs.CV",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02443v1",
+    "abs_url": "https://arxiv.org/abs/2612.02443v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "authors": "Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai...",
+    "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harne",
+    "categories": "cs.AI, cs.CL, cs.SE",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02442v1",
+    "abs_url": "https://arxiv.org/abs/2612.02442v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning",
+    "authors": "Hanzhe Hu, Shubham Tulsiani",
+    "summary": "Multi-view visual geometry learning has made rapid progress, but its scalability remains limited by supervision. State-of-the-art reconstruction models typically rely on datasets with geometry and cam",
+    "categories": "cs.CV",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02440v1",
+    "abs_url": "https://arxiv.org/abs/2612.02440v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
+    "authors": "Guian Fang, Mengsha Liu, Mike Zheng Shou",
+    "summary": "Automatically generating scientific method figures requires both content faithfulness and geometric correctness. Existing approaches fall into two families: one directly produces non-editable raster i",
+    "categories": "cs.CV",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02439v1",
+    "abs_url": "https://arxiv.org/abs/2612.02439v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
+    "authors": "Like Liu, Shriram Damodaran, Soumyaratna Debnath, Jiayi Sun, Lin Wang",
+    "summary": "Smell often reveals what sight misses, such as fruit sealed in a bag, and electronic noses (e-noses) now let machines record odors. However, olfactory reasoning lacks benchmarks: existing olfaction da",
+    "categories": "cs.CV, cs.RO",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02438v1",
+    "abs_url": "https://arxiv.org/abs/2612.02438v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+    "authors": "Caroline Choi, Neil Band, Nick Rui, Sandra Yang, Zeyneb Kaya...",
+    "summary": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whos",
+    "categories": "cs.AI, cs.CL, cs.LG",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02437v1",
+    "abs_url": "https://arxiv.org/abs/2612.02437v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+    "authors": "Luis Leal",
+    "summary": "Budget forcing, introduced with s1, controls a reasoning model's thinking in two ways: it caps thinking at a token budget, and it extends thinking by suppressing the end-of-thinking delimiter and appe",
+    "categories": "cs.CL, cs.AI",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02436v1",
+    "abs_url": "https://arxiv.org/abs/2612.02436v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards",
+    "authors": "Nicole Wang, Zhanhao Liang, Xingjian Leng, Liang Zheng",
+    "summary": "Recent improvements in the coding ability of language models have made code an emerging paradigm for image generation: the model writes a program, and a renderer turns it into an image. We benchmark f",
+    "categories": "cs.CV",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02434v1",
+    "abs_url": "https://arxiv.org/abs/2612.02434v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+    "authors": "Yanqing Liu, Letian Zhang, Huaxiu Yao, Zeyu Zheng, Yuyin Zhou...",
+    "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-",
+    "categories": "cs.CV, cs.CL, cs.IR",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02432v1",
+    "abs_url": "https://arxiv.org/abs/2612.02432v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+    "authors": "Muzhao Tian, Anzhe Cheng, Zezi Zeng, Yifan Yang, Yan Li...",
+    "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistent",
+    "categories": "cs.AI",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02431v1",
+    "abs_url": "https://arxiv.org/abs/2612.02431v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "authors": "Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin...",
+    "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a vi",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02428v1",
+    "abs_url": "https://arxiv.org/abs/2612.02428v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Understanding how Island Connectivity Effects Lineage in Evolutionary Quantum Circuit Search",
+    "authors": "Devroop Kar, Ryan Vogt, Travis Desell",
+    "summary": "Island models distribute evolutionary search across subpopulations, and the connections between islands can affect diversity and convergence. How these connections shape the search for quantum circuit",
+    "categories": "cs.NE, cs.AI, cs.LG, quant-ph",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02426v1",
+    "abs_url": "https://arxiv.org/abs/2612.02426v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+    "authors": "Prateek Humane, Supriyo Chakraborty, Atharv Naphade, Sabmit Sahu, Irina Rish",
+    "summary": "Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve perform",
+    "categories": "cs.LG, cs.AI",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02425v1",
+    "abs_url": "https://arxiv.org/abs/2612.02425v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+    "authors": "Xiaobo Chen, Yan Mo, Sihong He",
+    "summary": "Coding agents are asked to make continuous integration (CI) pass, and many pipelines accept a repair once the static-analysis warning is gone and the build is green. We ask whether a green build means",
+    "categories": "cs.SE, cs.AI",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02421v1",
+    "abs_url": "https://arxiv.org/abs/2612.02421v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "TextPredOpt: A Testbed for LLM Predict-then-Optimize with Textual Information",
+    "authors": "Tinghan Ye, Pascal Van Hentenryck",
+    "summary": "Predict-then-optimize maps a forecast to a decision, and the lowest prediction loss does not always yield the lowest decision cost. Much decision-relevant context arrives as text, such as news, custom",
+    "categories": "cs.LG, cs.CL, math.OC",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02419v1",
+    "abs_url": "https://arxiv.org/abs/2612.02419v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Reason2Relight: Relighting Gaussian Scenes with VLM Priors",
+    "authors": "Jonathan Schmidt, Simon Giebenhain, Matthias Niessner",
+    "summary": "We introduce Reason2Relight, a method that converts any existing 3D Gaussian scene into a relightable representation by inferring materials through vision-language reasoning instead of inverse renderi",
+    "categories": "cs.CV",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02417v1",
+    "abs_url": "https://arxiv.org/abs/2612.02417v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+    "authors": "Maciej Besta, Robert Gerstenberger, Iris Zoder, Konrad Patyński, Tommaso Kilian Sciolla...",
+    "summary": "Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safety risk poorly captured by benchmarks focused on direct model-to-user manipulati",
+    "categories": "cs.AI, cs.CL, cs.CY, cs.LG",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02409v1",
+    "abs_url": "https://arxiv.org/abs/2612.02409v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+    "authors": "Jinfa Huang, Yusheng Xie, Yipeng Gao, Junzhe Sun, Tianyi Xiong...",
+    "summary": "Physically grounded video generation aims to synthesize visually realistic videos that faithfully obey physical laws. While existing approaches offer effective control over appearance and coarse motio",
+    "categories": "cs.CV",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02403v1",
+    "abs_url": "https://arxiv.org/abs/2612.02403v1",
+    "date": "2026-12-02"
+  },
+  {
+    "title": "Auditing Geometric Change in Grokking: Centroid Configuration versus Within-Class Geometry",
+    "authors": "Felix Baastad Berg, Ulrik Unneberg",
+    "summary": "Geometric statistics often change when networks grok, but a global measurement does not show whether the classes moved apart or the geometry within classes changed. We separate these effects by writin",
+    "categories": "cs.LG, stat.ML",
+    "published": "2026-12-01",
+    "pdf_url": "https://arxiv.org/pdf/2612.02402v1",
+    "abs_url": "https://arxiv.org/abs/2612.02402v1",
+    "date": "2026-12-02"
+  }
+]
