@@ -1,0 +1,302 @@
+[
+  {
+    "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+    "authors": "Qixin Xiao, Zhengjie Xu, Ye Li, Haochen Liu, Stella X. Yu",
+    "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking",
+    "categories": "cs.RO, cs.CV, cs.LG",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04361v1",
+    "abs_url": "https://arxiv.org/abs/2612.04361v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+    "authors": "Siyoon Jin, Dahyun Chung, Deokhwa Kim, Kwonyoung Kim, Seungryong Kim...",
+    "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with vie",
+    "categories": "cs.CV",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04359v1",
+    "abs_url": "https://arxiv.org/abs/2612.04359v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Grounded Policy Learning for Computer Use Agents",
+    "authors": "Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin",
+    "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently tak",
+    "categories": "cs.AI, cs.CL, cs.CV",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04357v1",
+    "abs_url": "https://arxiv.org/abs/2612.04357v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "LoP3R: Long Sequence Panoramic 3D Reconstruction",
+    "authors": "Mungyeom Kim, Jahyeok Koo, Jongmin Lee, Honggyu An, Minkyeong Jeon...",
+    "summary": "Panoramic cameras capture the full $360^\\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such seque",
+    "categories": "cs.CV",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04356v1",
+    "abs_url": "https://arxiv.org/abs/2612.04356v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Rover: Interaction-Preserving Video Reshooting",
+    "authors": "Chaoyue Song, Tianshi Cao, Kangxue Yin, Shengyu Huang, Tianchang Shen...",
+    "summary": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer ",
+    "categories": "cs.CV",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04354v1",
+    "abs_url": "https://arxiv.org/abs/2612.04354v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+    "authors": "Hongbo Chen, Zihao Ren",
+    "summary": "The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipsch",
+    "categories": "cs.LG, cs.AI, math.OC",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04353v1",
+    "abs_url": "https://arxiv.org/abs/2612.04353v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait",
+    "authors": "Liming Kuang, Yordanka Velikova, Luca Collorone, Arthur Moreau, Eduardo Pérez-Pellitero...",
+    "summary": "Active 3D reconstruction has advanced quickly, yet most methods are developed and compared under favorable assumptions about the environment, sensing, and the clock: scenes are static with known bound",
+    "categories": "cs.CV, cs.RO",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04350v1",
+    "abs_url": "https://arxiv.org/abs/2612.04350v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+    "authors": "Woojeong Jin, Ho-Deok Jang, Inwoong Lee, Taeoh Kim, Dongyoon Wee...",
+    "summary": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understandi",
+    "categories": "cs.CV",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04349v1",
+    "abs_url": "https://arxiv.org/abs/2612.04349v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+    "authors": "Adolfo Gonzalez, Victor Parada",
+    "summary": "Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditi",
+    "categories": "cs.LG, cs.AI, cs.CE",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04348v1",
+    "abs_url": "https://arxiv.org/abs/2612.04348v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+    "authors": "Duochao Shi, Weijie Wang, Donny Y. Chen, Huanyi Zheng, Jia-Wang Bian...",
+    "summary": "Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods oft",
+    "categories": "cs.CV",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04347v1",
+    "abs_url": "https://arxiv.org/abs/2612.04347v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+    "authors": "Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani",
+    "summary": "Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural,",
+    "categories": "cs.CV, cs.AI, cs.LG",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04338v1",
+    "abs_url": "https://arxiv.org/abs/2612.04338v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Inferring cognitive profiles with cognition-conditioned deep inverse planning",
+    "authors": "Sounak Banerjee, Deepak Edakkattil Gopinath, Bonnie Yang, Emily Sumner, Guy Rosman...",
+    "summary": "Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they ",
+    "categories": "cs.AI, cs.HC",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04336v1",
+    "abs_url": "https://arxiv.org/abs/2612.04336v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Native Autoregressive Few-step Video Diffusion Model",
+    "authors": "Haoyu Wu, Weiyang Jin, Sijin Chen, Jun-hao Zhuang, Yaowei Li...",
+    "summary": "We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice ",
+    "categories": "cs.CV",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04334v1",
+    "abs_url": "https://arxiv.org/abs/2612.04334v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "AfterMath: Predicting 3D World Motion from Human and Robot Actions",
+    "authors": "Suyu Ye, Yash Jangir, Tianmin Shu, Homanga Bharadhwaj",
+    "summary": "Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial i",
+    "categories": "cs.CV, cs.AI, cs.RO",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04328v1",
+    "abs_url": "https://arxiv.org/abs/2612.04328v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks",
+    "authors": "Shubham Sanjeev Kolhe, Jie Fu",
+    "summary": "Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear syst",
+    "categories": "cs.RO, cs.AI",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04327v1",
+    "abs_url": "https://arxiv.org/abs/2612.04327v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Rebalance to Retrieve: Closed-Loop Semantic Supplementation for Image-Text Matching",
+    "authors": "Guangyuan Dong, Xuanbo Su, Yufei Luo, Haodong Jing, Jiaye Lin...",
+    "summary": "Image-text matching compares two representations tacitly assumed to describe the same content at comparable granularity. They usually do not: a caption names a handful of concepts while its image affo",
+    "categories": "cs.MM, cs.AI, cs.IR",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04324v1",
+    "abs_url": "https://arxiv.org/abs/2612.04324v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "authors": "Teun van der Weij, Paul M. Schindler, Joschka Braun, Gabriel Wu, Richard Qi...",
+    "summary": "Why do some model traits become more common during RL training, and which training pressures drive these changes? Identifying the training pressures that make misaligned traits more common is crucial ",
+    "categories": "cs.LG",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04323v1",
+    "abs_url": "https://arxiv.org/abs/2612.04323v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+    "authors": "Jekaterina Novikova, Lovedeep Gondara, Sagarika Suresh, Jack Ji, Jithin Pradeep",
+    "summary": "LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet it is often unclear what these signals actually measure. We study this question using 19,269 financ",
+    "categories": "cs.CL, cs.AI",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04322v1",
+    "abs_url": "https://arxiv.org/abs/2612.04322v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+    "authors": "Yihao Qiao, Sihao Hu",
+    "summary": "Deleting a record read at inference time is important for language model assistants when a user has entered wrong or sensitive information. Softmax attention can drop the keys and values of the record",
+    "categories": "cs.LG, cs.CL",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04321v1",
+    "abs_url": "https://arxiv.org/abs/2612.04321v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Generative Curriculum Learning",
+    "authors": "Animesh Jha, Karthik Mohan, Haakon Mongstad, Maximilian Böther, Ties Robroek...",
+    "summary": "Curriculum learning, training on data in a defined order rather than at random, has been frustratingly inconsistent for LLM pretraining despite its intuitive appeal, success in reinforcement learning,",
+    "categories": "cs.LG, cs.CL",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04319v1",
+    "abs_url": "https://arxiv.org/abs/2612.04319v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "AeroPartBench: Error Dilution and Cancellation in the Evaluation of Neural Aerodynamics",
+    "authors": "Peiyu Zang, Chenheng Xu, Yixin Zhu",
+    "summary": "Neural aerodynamic predictors are ranked by whole-surface error. Surface averaging gives small components little weight (error dilution), and force integration cancels opposing local errors (error can",
+    "categories": "cs.LG",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04313v1",
+    "abs_url": "https://arxiv.org/abs/2612.04313v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
+    "authors": "Mauricio Manhaes, Christine Miller, Nicholas Schroeder",
+    "summary": "Generative artificial intelligence (AI) pairs superhuman fluency with inscrutable failures of common sense and context. Building on the Quasi-Creature and the Uncanny Valley of Agency, we extend Robin",
+    "categories": "cs.CY, cs.AI",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04312v1",
+    "abs_url": "https://arxiv.org/abs/2612.04312v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Grab, Drop, Glue: Formalizing Deep Learning's Data Flows",
+    "authors": "Vincent Abbott, Gioele Zardini",
+    "summary": "Deep learning models implement a mathematical function. Simple enough -- but these functions behave in a manner not found in other fields of mathematics, complicating a mathematical analysis. Function",
+    "categories": "cs.LG, math.CT",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04311v1",
+    "abs_url": "https://arxiv.org/abs/2612.04311v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+    "authors": "Md Touhidul Islam, Khan Thamid Hasan, Md Shah Imran Shovon, Alaena Jayden Flores, Mark Tehranipoor...",
+    "summary": "Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts th",
+    "categories": "cs.CR, cs.AI, cs.CL",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04309v1",
+    "abs_url": "https://arxiv.org/abs/2612.04309v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction",
+    "authors": "Saar Shoer, Etowah Adams, Robert Steele, Mohammed AlQuraishi",
+    "summary": "Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experim",
+    "categories": "cs.AI, cs.LG, q-bio.BM, q-bio.PE",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04304v1",
+    "abs_url": "https://arxiv.org/abs/2612.04304v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+    "authors": "Swapnil Gandhi, Christos Kozyrakis",
+    "summary": "Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a cost: every request in a ba",
+    "categories": "cs.DC, cs.AI, cs.CL",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04294v1",
+    "abs_url": "https://arxiv.org/abs/2612.04294v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Cost-Dependent Decision Thresholds for Blocking Suspicious Transactions with Machine Learning",
+    "authors": "Milton Alejandro Cuervo Ramirez, Oswald David Gutierrez Cortina, Diego Alejandro Rendon Suaza, Maria Bernarda Salazar Sanchez",
+    "summary": "The cost of approving a fraudulent transaction depends on its amount, whereas blocking and reviewing it entails an administrative expense that is also incurred for legitimate purchases. This asymmetry",
+    "categories": "cs.LG",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04292v1",
+    "abs_url": "https://arxiv.org/abs/2612.04292v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+    "authors": "Sebastian Dick, Peter Skopp, Alexander G. Donchev, Michael Bergdorf, Abhijit Raman...",
+    "summary": "Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding, has lo",
+    "categories": "physics.chem-ph, cs.LG",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04288v1",
+    "abs_url": "https://arxiv.org/abs/2612.04288v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Free energy of single-layer neural networks: General bounds beyond convexity and an exact Gaussian-mixture formula",
+    "authors": "Francesco Camilli, Pierluigi Contucci, Federica Gerace, Emanuele Mingione",
+    "summary": "We derive variational upper bounds on the free entropy of single-layer neural networks trained on Gaussian inputs, as the number of examples and weights grow in fixed proportion. The bounds cover boun",
+    "categories": "cs.LG, cond-mat.dis-nn, math.PR, stat.ML",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04281v1",
+    "abs_url": "https://arxiv.org/abs/2612.04281v1",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Catalytic P systems with one catalyst are computationally complete",
+    "authors": "Petr Sosík",
+    "summary": "We show that catalytic P systems with one membrane and a single catalyst, working in the maximally parallel mode and taking results from halting computations, generate every recursively enumerable set",
+    "categories": "cs.CL, cs.CC, cs.FL",
+    "published": "2026-12-02",
+    "pdf_url": "https://arxiv.org/pdf/2612.04280v1",
+    "abs_url": "https://arxiv.org/abs/2612.04280v1",
+    "date": "2026-12-04"
+  }
+]
