@@ -1,0 +1,302 @@
+[
+  {
+    "repo": "wrong-nebula/forma",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "language": "Rust",
+    "stars": 8277,
+    "forks": 673,
+    "created_at": "2026-12-02T18:09:07Z",
+    "url": "https://github.com/wrong-nebula/forma",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "nvdriver/nvdriver",
+    "description": "",
+    "language": "Rust",
+    "stars": 6737,
+    "forks": 878,
+    "created_at": "2026-11-27T20:42:34Z",
+    "url": "https://github.com/nvdriver/nvdriver",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "alesha-pro/llm.asm",
+    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "language": "Assembly",
+    "stars": 5912,
+    "forks": 876,
+    "created_at": "2026-11-25T07:28:51Z",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "nexu-io/opengame",
+    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "language": "TypeScript",
+    "stars": 5561,
+    "forks": 853,
+    "created_at": "2026-11-25T10:35:45Z",
+    "url": "https://github.com/nexu-io/opengame",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "Reukix/Reloc",
+    "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+    "language": "Swift",
+    "stars": 4880,
+    "forks": 1418,
+    "created_at": "2026-11-25T17:29:48Z",
+    "url": "https://github.com/Reukix/Reloc",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "gary23w/f-ck_data_brokers",
+    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "language": "Python",
+    "stars": 4610,
+    "forks": 429,
+    "created_at": "2026-11-26T17:53:07Z",
+    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "DeadInternetStudios/100x-engineer-skill",
+    "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+    "language": "JavaScript",
+    "stars": 4339,
+    "forks": 419,
+    "created_at": "2026-11-23T11:06:07Z",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "mxhm11cr/WSM",
+    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "language": "C++",
+    "stars": 3412,
+    "forks": 213,
+    "created_at": "2026-12-02T08:36:55Z",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "baidu/Unlimited-SVG",
+    "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+    "language": "Python",
+    "stars": 2875,
+    "forks": 230,
+    "created_at": "2026-11-25T03:33:15Z",
+    "url": "https://github.com/baidu/Unlimited-SVG",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "Nwflower/Reims-Go",
+    "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "language": "Go",
+    "stars": 2401,
+    "forks": 210,
+    "created_at": "2026-11-28T10:38:22Z",
+    "url": "https://github.com/Nwflower/Reims-Go",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "Avaneesh-Inamdar/Stream-Tube-Desktop",
+    "description": "Native YouTube client for Windows in Rust, with SponsorBlock, DeArrow and Return YouTube Dislike built in",
+    "language": "Rust",
+    "stars": 2253,
+    "forks": 237,
+    "created_at": "2026-11-22T18:50:17Z",
+    "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "os6/nospeaker",
+    "description": "make your macbook's trackpad talk using its haptic motor",
+    "language": "Swift",
+    "stars": 2217,
+    "forks": 142,
+    "created_at": "2026-11-22T12:05:54Z",
+    "url": "https://github.com/os6/nospeaker",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "lobomfz/VIctory-xmem",
+    "description": "",
+    "language": "Rust",
+    "stars": 2147,
+    "forks": 516,
+    "created_at": "2026-11-28T02:16:43Z",
+    "url": "https://github.com/lobomfz/VIctory-xmem",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "clipy-recorder/clipy",
+    "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+    "language": "Rust",
+    "stars": 1986,
+    "forks": 4294,
+    "created_at": "2026-11-22T16:08:49Z",
+    "url": "https://github.com/clipy-recorder/clipy",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "beautifulrem/tdl-next",
+    "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+    "language": "Rust",
+    "stars": 1984,
+    "forks": 45,
+    "created_at": "2026-11-26T17:00:03Z",
+    "url": "https://github.com/beautifulrem/tdl-next",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "sol1560/Captae",
+    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+    "language": "Rust",
+    "stars": 1981,
+    "forks": 248,
+    "created_at": "2026-11-26T17:28:47Z",
+    "url": "https://github.com/sol1560/Captae",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "isaac-btw/AmericasLauncher",
+    "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+    "language": "C#",
+    "stars": 1807,
+    "forks": 136,
+    "created_at": "2026-11-25T11:02:41Z",
+    "url": "https://github.com/isaac-btw/AmericasLauncher",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "deterministic-machines/deslop-please",
+    "description": "Bring (back) sanity to your code",
+    "language": "Rust",
+    "stars": 1720,
+    "forks": 101,
+    "created_at": "2026-11-22T05:36:03Z",
+    "url": "https://github.com/deterministic-machines/deslop-please",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "zortos293/XSEmu",
+    "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
+    "language": "Rust",
+    "stars": 1628,
+    "forks": 123,
+    "created_at": "2026-11-23T12:57:17Z",
+    "url": "https://github.com/zortos293/XSEmu",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "luka0x12/Lyra",
+    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "language": "Python",
+    "stars": 1516,
+    "forks": 157,
+    "created_at": "2026-12-02T20:52:39Z",
+    "url": "https://github.com/luka0x12/Lyra",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "ferloom/Wireless-Device-Battery-Monitor",
+    "description": "BatteryHub - Rewritten in Rust",
+    "language": "Rust",
+    "stars": 1449,
+    "forks": 133,
+    "created_at": "2026-11-22T16:20:58Z",
+    "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "tyr0nsur/Darner",
+    "description": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository.",
+    "language": "Rust",
+    "stars": 1383,
+    "forks": 180,
+    "created_at": "2026-11-25T00:06:55Z",
+    "url": "https://github.com/tyr0nsur/Darner",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "linjiejim/ohmwork",
+    "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+    "language": "TypeScript",
+    "stars": 1351,
+    "forks": 122,
+    "created_at": "2026-11-24T05:08:10Z",
+    "url": "https://github.com/linjiejim/ohmwork",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "lsernau/grh-lean",
+    "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
+    "language": "Lean",
+    "stars": 1298,
+    "forks": 160,
+    "created_at": "2026-11-25T20:42:55Z",
+    "url": "https://github.com/lsernau/grh-lean",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "paipiange/uncensored-nsfw-ai-zh",
+    "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "language": "HTML",
+    "stars": 1236,
+    "forks": 253,
+    "created_at": "2026-12-01T11:45:03Z",
+    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "rokartur/vsrustium",
+    "description": "Visual Studio Code, rebuilt in Rust",
+    "language": "Rust",
+    "stars": 1216,
+    "forks": 68,
+    "created_at": "2026-11-25T10:08:13Z",
+    "url": "https://github.com/rokartur/vsrustium",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "ZiZc3/VI-Patch",
+    "description": "VI patches for PS5",
+    "language": "C",
+    "stars": 1199,
+    "forks": 48,
+    "created_at": "2026-11-27T02:41:47Z",
+    "url": "https://github.com/ZiZc3/VI-Patch",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "gokayfem/glsl-studies",
+    "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+    "language": "GLSL",
+    "stars": 1194,
+    "forks": 117,
+    "created_at": "2026-11-27T09:15:43Z",
+    "url": "https://github.com/gokayfem/glsl-studies",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "wesmar/wsa-next",
+    "description": "WSA-Next: Android 15 for Windows Subsystem for Android (WSA) on Windows 11, built from AOSP with Google Play. One-click C++23 installer and updater, Bluetooth, Windows Hello as fingerprint, SIM, SMS and MMS from the PC's modem, root confirmed by Windows Hello (no Magisk), ARM64 apps via ndk_translation. Free, open source (MIT), signed releases.",
+    "language": "C++",
+    "stars": 1181,
+    "forks": 62,
+    "created_at": "2026-11-22T22:34:40Z",
+    "url": "https://github.com/wesmar/wsa-next",
+    "date": "2026-12-05"
+  },
+  {
+    "repo": "Wangdev0/ebti",
+    "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+    "language": "TypeScript",
+    "stars": 1163,
+    "forks": 132,
+    "created_at": "2026-11-30T16:12:36Z",
+    "url": "https://github.com/Wangdev0/ebti",
+    "date": "2026-12-05"
+  }
+]

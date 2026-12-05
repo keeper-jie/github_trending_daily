@@ -1,0 +1,302 @@
+[
+  {
+    "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+    "authors": "Chenhao Dang, Jiahe Song, Tonghan Wang, Xiaoce Wang, Li Meng...",
+    "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pu",
+    "upvotes": 267,
+    "url": "https://huggingface.co/papers/2611.41659",
+    "paper_url": "https://arxiv.org/abs/2611.41659",
+    "published_at": "2026-11-30",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+    "authors": "Ran Chen, Haodong Wang, Haojian Huang",
+    "summary": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize sc",
+    "upvotes": 233,
+    "url": "https://huggingface.co/papers/2612.00725",
+    "paper_url": "https://arxiv.org/abs/2612.00725",
+    "published_at": "2026-12-01",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+    "authors": "Wenjun Feng, Yifei Shen, Hao Liu, Jinbo Sun, Haoxiang Guan...",
+    "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data r",
+    "upvotes": 116,
+    "url": "https://huggingface.co/papers/2612.03907",
+    "paper_url": "https://arxiv.org/abs/2612.03907",
+    "published_at": "2026-12-02",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+    "authors": "Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo, Minkyung Kwon...",
+    "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood ",
+    "upvotes": 88,
+    "url": "https://huggingface.co/papers/2612.05086",
+    "paper_url": "https://arxiv.org/abs/2612.05086",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Agentic Geometric Perception",
+    "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen Wen...",
+    "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore",
+    "upvotes": 72,
+    "url": "https://huggingface.co/papers/2612.06322",
+    "paper_url": "https://arxiv.org/abs/2612.06322",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+    "authors": "Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen...",
+    "summary": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation met",
+    "upvotes": 44,
+    "url": "https://huggingface.co/papers/2612.05524",
+    "paper_url": "https://arxiv.org/abs/2612.05524",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+    "authors": "Chuanrui Zhang, Duomin Wang, Zaijia Yang, Lu Shi, Daquan Zhou...",
+    "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part",
+    "upvotes": 40,
+    "url": "https://huggingface.co/papers/2612.03411",
+    "paper_url": "https://arxiv.org/abs/2612.03411",
+    "published_at": "2026-12-02",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+    "authors": "Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu, Chunyu Sun...",
+    "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when t",
+    "upvotes": 38,
+    "url": "https://huggingface.co/papers/2612.05163",
+    "paper_url": "https://arxiv.org/abs/2612.05163",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Grounded Policy Learning for Computer Use Agents",
+    "authors": "Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin",
+    "summary": "Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently tak",
+    "upvotes": 34,
+    "url": "https://huggingface.co/papers/2612.04357",
+    "paper_url": "https://arxiv.org/abs/2612.04357",
+    "published_at": "2026-12-02",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+    "authors": "Tiancheng Zhu, Mingjie Chen, Mingxue Zhang, Tian Gao, Rui Yang...",
+    "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints",
+    "upvotes": 32,
+    "url": "https://huggingface.co/papers/2612.06137",
+    "paper_url": "https://arxiv.org/abs/2612.06137",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+    "authors": "Kaining Ying, Hengrui Hu, Siyu Ren, Fengjiao Chen, Xuezhi Cao...",
+    "summary": "Interactive world models must follow navigation commands and preserve spatial memory over long interactions. Existing benchmarks rarely evaluate interactions beyond several minutes. We introduce WBenc",
+    "upvotes": 31,
+    "url": "https://huggingface.co/papers/2612.05396",
+    "paper_url": "https://arxiv.org/abs/2612.05396",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+    "authors": "Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor",
+    "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source ",
+    "upvotes": 28,
+    "url": "https://huggingface.co/papers/2612.06310",
+    "paper_url": "https://arxiv.org/abs/2612.06310",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Rethinking Active Perception with Passive VLMs",
+    "authors": "Sangoh Lee, Sangwoo Mo, Wook-Shin Han",
+    "summary": "Vision-language models (VLMs) excel at interpreting what they see, but the evidence a question needs is often out of view, e.g., inside a closed container or behind an occluding object. Active percept",
+    "upvotes": 27,
+    "url": "https://huggingface.co/papers/2612.03306",
+    "paper_url": "https://arxiv.org/abs/2612.03306",
+    "published_at": "2026-12-02",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+    "authors": "Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta...",
+    "summary": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyon",
+    "upvotes": 25,
+    "url": "https://huggingface.co/papers/2612.02821",
+    "paper_url": "https://arxiv.org/abs/2612.02821",
+    "published_at": "2026-12-01",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+    "authors": "Tong Zheng, Yanshuo Chen, Xidong Wu, Zheng Zhang, Ruoqiao Wei...",
+    "summary": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging ",
+    "upvotes": 23,
+    "url": "https://huggingface.co/papers/2612.05675",
+    "paper_url": "https://arxiv.org/abs/2612.05675",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+    "authors": "Lan Luo, Haojia Wei, Jue Chen, Ziqi Ye, Xue Jiang...",
+    "summary": "Fine-grained vehicle recognition has largely been studied from ground-level views, while vision systems for future three-dimensional traffic will need to recognize vehicles from a wider range of viewp",
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2612.05439",
+    "paper_url": "https://arxiv.org/abs/2612.05439",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+    "authors": "Fan Jiang, Zhaoxu Sun, Mengchao Wang, Ziyu Zhu, Chiyu Wang...",
+    "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action",
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2612.05986",
+    "paper_url": "https://arxiv.org/abs/2612.05986",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+    "authors": "Yuye Li, Liulei Li, Ruoyu Qi, Guanghui Ren, Wei-Shi Zheng...",
+    "summary": "In world action models (WAMs) with cached video features, an action expert still generates each action chunk with ten sequential denoising steps, which dominate the inference time. Speculative decodin",
+    "upvotes": 17,
+    "url": "https://huggingface.co/papers/2612.05210",
+    "paper_url": "https://arxiv.org/abs/2612.05210",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+    "authors": "Duochao Shi, Weijie Wang, Donny Y. Chen, Huanyi Zheng, Jia-Wang Bian...",
+    "summary": "Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods oft",
+    "upvotes": 17,
+    "url": "https://huggingface.co/papers/2612.04347",
+    "paper_url": "https://arxiv.org/abs/2612.04347",
+    "published_at": "2026-12-02",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+    "authors": "Marco Garosi, Niccolò Biondi, Tatiana Tommasi, Massimiliano Mancini, Elisa Ricci",
+    "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without ori",
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2612.05233",
+    "paper_url": "https://arxiv.org/abs/2612.05233",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+    "authors": "Qize Yu, Hanzhen Zhang, Yue Chen, Jiarui Lu, Tianxing Chen...",
+    "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing im",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2611.40817",
+    "paper_url": "https://arxiv.org/abs/2611.40817",
+    "published_at": "2026-11-30",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+    "authors": "Merav Keidar, Tzofi Klinghoffer, Tomer Borreda, Or Litany",
+    "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar g",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2612.05501",
+    "paper_url": "https://arxiv.org/abs/2612.05501",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "PixelProof: Visual Question Generation through Forward-Inverse Agreement",
+    "authors": "Mohammad Reza Taesiri, Brandon Collins, Logan Bolton, JP Lewis, Anh Totti Nguyen",
+    "summary": "From pre-training on human-written tokens to reinforcement learning on verifiable rewards (RLVR), obtaining cheaply verifiable data is the fuel for current large language models. RLVR often works in m",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2612.04657",
+    "paper_url": "https://arxiv.org/abs/2612.04657",
+    "published_at": "2026-12-02",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+    "authors": "Xuanming Shang, Yuhang Han, Yan Shu, Dingning Liu, Li Ding...",
+    "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at wri",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2611.41408",
+    "paper_url": "https://arxiv.org/abs/2611.41408",
+    "published_at": "2026-11-30",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+    "authors": "Geewook Kim",
+    "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its toke",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2611.38866",
+    "paper_url": "https://arxiv.org/abs/2611.38866",
+    "published_at": "2026-11-28",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Native Autoregressive Few-step Video Diffusion Model",
+    "authors": "Haoyu Wu, Weiyang Jin, Sijin Chen, Jun-hao Zhuang, Yaowei Li...",
+    "summary": "We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice ",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.04334",
+    "paper_url": "https://arxiv.org/abs/2612.04334",
+    "published_at": "2026-12-02",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "authors": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin, Yu-Chee Tseng...",
+    "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2612.06318",
+    "paper_url": "https://arxiv.org/abs/2612.06318",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "Probabilistic Transformers for Generative Models",
+    "authors": "Hyunsoo Lee, Jihwan Kim, Sanghyeok Chu, Jin Young Choi, Sungsu Hur...",
+    "summary": "Transformers process information through deterministic token representations, leaving their associated uncertainty implicit. We introduce Probabilistic Transformers (ProbFormer), which explicitly repr",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2612.05810",
+    "paper_url": "https://arxiv.org/abs/2612.05810",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "TensorLean: Formal Verification of Production GPU Kernels",
+    "authors": "Wei Qiang, Ganxiang Yang, Yi Rong, Ronghui Gu",
+    "summary": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification pr",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2612.05654",
+    "paper_url": "https://arxiv.org/abs/2612.05654",
+    "published_at": "2026-12-03",
+    "date": "2026-12-04"
+  },
+  {
+    "title": "ZoomLynx: Learning to Zoom In on What Matters",
+    "authors": "Wei Wei, Dongzi Shi, Qize Yu, Xini Ding, Hongming Chen...",
+    "summary": "Active reasoning matters. High-resolution visual tasks require models to seek local evidence and adapt their next move to what they observe. Yet base vision-language models may repeat uninformative zo",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2611.40816",
+    "paper_url": "https://arxiv.org/abs/2611.40816",
+    "published_at": "2026-11-30",
+    "date": "2026-12-04"
+  }
+]

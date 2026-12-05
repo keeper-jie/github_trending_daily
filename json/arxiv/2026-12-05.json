@@ -1,0 +1,302 @@
+[
+  {
+    "title": "Agentic Geometric Perception",
+    "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki, Hang Su, Bowen Wen...",
+    "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06322v1",
+    "abs_url": "https://arxiv.org/abs/2612.06322v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Linear? Representation? Hypothesis?",
+    "authors": "Benjamin Heinzerling, Kentaro Inui",
+    "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil",
+    "categories": "cs.CL",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06321v1",
+    "abs_url": "https://arxiv.org/abs/2612.06321v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
+    "authors": "Wataru Ikeda, Ryosuke Hori, Mariko Isogawa, Vladislav Golyanik",
+    "summary": "Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light con",
+    "categories": "cs.CV",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06320v1",
+    "abs_url": "https://arxiv.org/abs/2612.06320v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Learning to Learn Experiential Knowledge",
+    "authors": "Tong Chen, Teng Xiao, Mohan Cao, Chuanyang Jin, Faeze Brahman...",
+    "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl",
+    "categories": "cs.CL, cs.LG",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06319v1",
+    "abs_url": "https://arxiv.org/abs/2612.06319v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+    "authors": "Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin, Yu-Chee Tseng...",
+    "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06318v1",
+    "abs_url": "https://arxiv.org/abs/2612.06318v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+    "authors": "Haodi Weng, Bohan Li, Tong Zhao, Dongcheng Luo, Zhenxin Diao...",
+    "summary": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whet",
+    "categories": "cs.CV, cs.RO",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06316v1",
+    "abs_url": "https://arxiv.org/abs/2612.06316v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
+    "authors": "Ziqi Ye, Zepeng Xin, Zhen Zou, Danfeng Li, Ziyang Gong...",
+    "summary": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synt",
+    "categories": "cs.CV",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06315v1",
+    "abs_url": "https://arxiv.org/abs/2612.06315v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
+    "authors": "Yusuf Dalva, Arpit Bansal, Ashwini Pokle, Peyman Milanfar, Mauricio Delbracio",
+    "summary": "Training generative vision models natively across multiple resolutions and aspect ratios is costly with standard patch-based tokenizers. The visual token count grows linearly with image area, while th",
+    "categories": "cs.CV",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06314v1",
+    "abs_url": "https://arxiv.org/abs/2612.06314v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+    "authors": "Jerry Xiong, Ying Shen, Ismini Lourentzou",
+    "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06312v1",
+    "abs_url": "https://arxiv.org/abs/2612.06312v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Sphere Encoders for One-Step Text-to-Image Generation",
+    "authors": "Ruchit Rawal, Menglin Jia, Kaiyu Yue, Tom Goldstein",
+    "summary": "One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging ",
+    "categories": "cs.CV, cs.LG",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06311v1",
+    "abs_url": "https://arxiv.org/abs/2612.06311v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+    "authors": "Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor",
+    "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source ",
+    "categories": "cs.CV",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06310v1",
+    "abs_url": "https://arxiv.org/abs/2612.06310v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+    "authors": "Ziyao Shangguan, Ann Song, Tesca Fitzgerald",
+    "summary": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of",
+    "categories": "cs.RO, cs.AI, cs.LG",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06308v1",
+    "abs_url": "https://arxiv.org/abs/2612.06308v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+    "authors": "Ryo Sakai, Kohei Suzuki",
+    "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoi",
+    "categories": "quant-ph, cs.LG",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06309v1",
+    "abs_url": "https://arxiv.org/abs/2612.06309v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+    "authors": "Zuhao Liu, Tolga Birdal",
+    "summary": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric ne",
+    "categories": "cs.RO, cs.CV, stat.ML",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06306v1",
+    "abs_url": "https://arxiv.org/abs/2612.06306v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+    "authors": "Ryo Sakai, Yu Yamashiro",
+    "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves su",
+    "categories": "quant-ph, cs.LG",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06305v1",
+    "abs_url": "https://arxiv.org/abs/2612.06305v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+    "authors": "Florent Chiaroni, Ola Ahmad",
+    "summary": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual ",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06304v1",
+    "abs_url": "https://arxiv.org/abs/2612.06304v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
+    "authors": "Jaume Ivars Grimalt",
+    "summary": "Residual blocks compute x + f(x), the form of one explicit Euler step, but whether trained residual networks behave as integrators of an ordinary differential equation (ODE) is still debated. We probe",
+    "categories": "cs.LG",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06303v1",
+    "abs_url": "https://arxiv.org/abs/2612.06303v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+    "authors": "Maya Vishnevsky, Shelly Golan, Guy Ohayon, Daniel Cohen-Or, Or Patashnik",
+    "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training da",
+    "categories": "cs.CV, cs.AI, cs.GR, cs.LG",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06302v1",
+    "abs_url": "https://arxiv.org/abs/2612.06302v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+    "authors": "Jinbin Bai, Yuanzhi Zhu, Zheng Lu, Aosong Feng, Zijian Zhou...",
+    "summary": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video",
+    "categories": "cs.LG, cs.CV",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06298v1",
+    "abs_url": "https://arxiv.org/abs/2612.06298v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "authors": "Mingfei Chen, Amrita Mazumdar, Elie Aljalbout, Alperen Degirmenci, Shengze Wang...",
+    "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interac",
+    "categories": "cs.RO, cs.AI, cs.CV, cs.HC",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06297v1",
+    "abs_url": "https://arxiv.org/abs/2612.06297v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+    "authors": "Saman Motamed, Minghao Chen, Luc Van Gool, Iro Laina",
+    "summary": "Many visual question answering (VQA) tasks on video depend on how specific objects move, change and interact, such as which one moved, what hit it, how many landed in a basket, or whether what happene",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06293v1",
+    "abs_url": "https://arxiv.org/abs/2612.06293v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "RulerEdit: Quantitative Image Editing via 3D Rulers",
+    "authors": "Jinglin Chen, Shiyi Zhang, Zetong Zhao, Shilin Ma, Yansong Tang",
+    "summary": "Current image editing models follow the semantics of instructions but cannot change an object by a user-specified 3D length. We attribute this to a lack of spatial intelligence: 2D editing models lear",
+    "categories": "cs.CV",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06292v1",
+    "abs_url": "https://arxiv.org/abs/2612.06292v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
+    "authors": "Aditya Dutt, Rong Xue, Benjamin J Kolligs, Junjie Ye, Yuliang Guo",
+    "summary": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision ",
+    "categories": "cs.RO, cs.LG",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06289v1",
+    "abs_url": "https://arxiv.org/abs/2612.06289v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "FireAnt: Efficient on-device agentic phone control",
+    "authors": "Amir Jalalirad, Tribhuvanesh Orekondy, Aleix Torres-Camps, Alex Batlle Casellas, Aleksandr Ermolov...",
+    "summary": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first ap",
+    "categories": "cs.AI",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06285v1",
+    "abs_url": "https://arxiv.org/abs/2612.06285v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+    "authors": "Dimitra Maoutsa",
+    "summary": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is gove",
+    "categories": "q-bio.NC, cond-mat.dis-nn, cond-mat.stat-mech, cs.LG, math.DS",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06281v1",
+    "abs_url": "https://arxiv.org/abs/2612.06281v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "IPE: Inverse Physics Engine for Video",
+    "authors": "Nuo Chen, Bangya Liu, Jian Zhang, Guandao Yang, Wuyang Chen...",
+    "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to ",
+    "categories": "cs.CV",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06280v1",
+    "abs_url": "https://arxiv.org/abs/2612.06280v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "HeSIV: Heterogeneous System Identification from Videos",
+    "authors": "Zhewen Zheng, Yuner Zhang, Chujun Tang, Koichiro Niinuma, Laszlo A. Jeni...",
+    "summary": "Visual system identification fits a physical model to motion observed in video, but real scenes contain spatially varying materials, while learned constitutive models are fitted with one set of weight",
+    "categories": "cs.CV",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06279v1",
+    "abs_url": "https://arxiv.org/abs/2612.06279v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Not Every Token Deserves Softmax",
+    "authors": "Aviv Bick, Arshia Afzal, Roger Waleffe, Aakash Lahoti, Mostofa Patwary...",
+    "summary": "Softmax and linear attention sit at opposite ends of a memory tradeoff because they compare tokens with different kernels. The former uses an exponential kernel and caches every token, growing memory ",
+    "categories": "cs.LG",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06276v1",
+    "abs_url": "https://arxiv.org/abs/2612.06276v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay",
+    "authors": "Zhewen Zheng, Simon Minami, Jyun-Ting Song, Nicolás Ugrinovic, Dina El-Zanfaly...",
+    "summary": "Reconstructing pottery making requires tracking the potter's whole-body and hand movements alongside the changing shape of the clay. This is challenging because the hands occlude the very regions of c",
+    "categories": "cs.CV",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06274v1",
+    "abs_url": "https://arxiv.org/abs/2612.06274v1",
+    "date": "2026-12-05"
+  },
+  {
+    "title": "Freedom to Group: Gaussian Object Representations for Volumetric Instance Segmentation",
+    "authors": "Paul Büschl, Julia Wolleb, Ezequiel de la Rosa, Julian McGinnis, Murong Xu...",
+    "summary": "Recovering irregular nuclei as complete, separate objects is essential for quantitative 3D microscopy, where fragmentation distorts object counts and measured shapes. We introduce Freedom to Group, a ",
+    "categories": "cs.CV",
+    "published": "2026-12-03",
+    "pdf_url": "https://arxiv.org/pdf/2612.06273v1",
+    "abs_url": "https://arxiv.org/abs/2612.06273v1",
+    "date": "2026-12-05"
+  }
+]
