@@ -1,0 +1,142 @@
+[
+  {
+    "repo": "Infisical/infisical",
+    "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+    "language": "TypeScript",
+    "stars": 32175,
+    "forks": 2736,
+    "today_stars": 499,
+    "url": "https://github.com/Infisical/infisical",
+    "date": "2026-12-06"
+  },
+  {
+    "repo": "jundot/omlx",
+    "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+    "language": "Python",
+    "stars": 24570,
+    "forks": 2364,
+    "today_stars": 81,
+    "url": "https://github.com/jundot/omlx",
+    "date": "2026-12-06"
+  },
+  {
+    "repo": "unslothai/unsloth",
+    "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+    "language": "Python",
+    "stars": 81359,
+    "forks": 7684,
+    "today_stars": 181,
+    "url": "https://github.com/unslothai/unsloth",
+    "date": "2026-12-06"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 340761,
+    "forks": 28914,
+    "today_stars": 1125,
+    "url": "https://github.com/mattpocock/skills",
+    "date": "2026-12-06"
+  },
+  {
+    "repo": "bitcoin/bitcoin",
+    "description": "Bitcoin Core integration/staging tree",
+    "language": "C++",
+    "stars": 91380,
+    "forks": 39668,
+    "today_stars": 307,
+    "url": "https://github.com/bitcoin/bitcoin",
+    "date": "2026-12-06"
+  },
+  {
+    "repo": "Niko1221/Strata",
+    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+    "language": "C++",
+    "stars": 52382,
+    "forks": 6064,
+    "today_stars": 804,
+    "url": "https://github.com/Niko1221/Strata",
+    "date": "2026-12-06"
+  },
+  {
+    "repo": "ggml-org/llama.cpp",
+    "description": "LLM inference in C/C++",
+    "language": "C++",
+    "stars": 137762,
+    "forks": 26695,
+    "today_stars": 173,
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "date": "2026-12-06"
+  },
+  {
+    "repo": "cursor/plugins",
+    "description": "Cursor plugin specification and official plugins",
+    "language": "TypeScript",
+    "stars": 21987,
+    "forks": 2768,
+    "today_stars": 274,
+    "url": "https://github.com/cursor/plugins",
+    "date": "2026-12-06"
+  },
+  {
+    "repo": "thesysdev/openui",
+    "description": "The Open Standard for Generative UI",
+    "language": "TypeScript",
+    "stars": 18554,
+    "forks": 1353,
+    "today_stars": 964,
+    "url": "https://github.com/thesysdev/openui",
+    "date": "2026-12-06"
+  },
+  {
+    "repo": "Alishahryar1/free-claude-code",
+    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+    "language": "Python",
+    "stars": 77544,
+    "forks": 12115,
+    "today_stars": 397,
+    "url": "https://github.com/Alishahryar1/free-claude-code",
+    "date": "2026-12-06"
+  },
+  {
+    "repo": "figma/mcp-server-guide",
+    "description": "A guide on how to use the Figma MCP server",
+    "language": "Python",
+    "stars": 2455,
+    "forks": 309,
+    "today_stars": 14,
+    "url": "https://github.com/figma/mcp-server-guide",
+    "date": "2026-12-06"
+  },
+  {
+    "repo": "ChromeDevTools/chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "language": "TypeScript",
+    "stars": 61110,
+    "forks": 5053,
+    "today_stars": 345,
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "date": "2026-12-06"
+  },
+  {
+    "repo": "VoltAgent/awesome-design-md",
+    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "language": "",
+    "stars": 135217,
+    "forks": 14854,
+    "today_stars": 1600,
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "date": "2026-12-06"
+  },
+  {
+    "repo": "ArnasDon/wacrm",
+    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+    "language": "TypeScript",
+    "stars": 3358,
+    "forks": 7376,
+    "today_stars": 167,
+    "url": "https://github.com/ArnasDon/wacrm",
+    "date": "2026-12-06"
+  }
+]
