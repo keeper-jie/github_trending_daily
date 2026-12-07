@@ -1,0 +1,302 @@
+[
+  {
+    "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+    "authors": "Dingxi Zhang, Alexey Gavryushin, Bernt Schiele, Marc Pollefeys, Haofei Xu",
+    "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a",
+    "categories": "cs.CV",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07985v1",
+    "abs_url": "https://arxiv.org/abs/2612.07985v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+    "authors": "George Stoica, Yashas Samaga, Ali Farhadi, Ranjay Krishna, Judy Hoffman",
+    "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l",
+    "categories": "cs.LG, cs.CV",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07984v1",
+    "abs_url": "https://arxiv.org/abs/2612.07984v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+    "authors": "Jaehyeok Kim, Dan Xu",
+    "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geom",
+    "categories": "cs.CV, cs.GR",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07983v1",
+    "abs_url": "https://arxiv.org/abs/2612.07983v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+    "authors": "Qiushi Lyu, Qianlan Yang, Ziqi Pang, Dongxu Li, Wentao Wu...",
+    "summary": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming lon",
+    "categories": "cs.CV",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07981v1",
+    "abs_url": "https://arxiv.org/abs/2612.07981v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "authors": "Jaden Park, Yiqun Mei, Yong Jae Lee, Shraman Pramanick",
+    "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from",
+    "categories": "cs.RO, cs.AI",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07980v1",
+    "abs_url": "https://arxiv.org/abs/2612.07980v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+    "authors": "Alican Karaomer, Yordanka Velikova, Liming Kuang, Luca Collorone, Sarah Parisot...",
+    "summary": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can ob",
+    "categories": "cs.CV",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07976v1",
+    "abs_url": "https://arxiv.org/abs/2612.07976v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation",
+    "authors": "Feng Yuan, Dingdu Hu, Xi Xuan, Menglei Hua, Lanfeng Wang...",
+    "summary": "An available source can degrade a multimodal generator rather than help it, yet prior work mostly treats reliability via soft weighting or input scoring rather than a counterfactual question: does phy",
+    "categories": "cs.CV",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07968v1",
+    "abs_url": "https://arxiv.org/abs/2612.07968v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "A Simple World Action Model",
+    "authors": "Haodong Li, Shaoteng Liu, Wei Huang, Tianyu Wang, Chongjian Ge...",
+    "summary": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs o",
+    "categories": "cs.RO, cs.CV",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07966v1",
+    "abs_url": "https://arxiv.org/abs/2612.07966v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Manifold-Weighted Neural Networks",
+    "authors": "Junyu Ren, Lek-Heng Lim",
+    "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group ac",
+    "categories": "cs.LG, cs.NE",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07950v1",
+    "abs_url": "https://arxiv.org/abs/2612.07950v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+    "authors": "Heyuan Li, Xiaoning Huang, Shujian Yu, Fan Yang, Xiao Cao...",
+    "summary": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximatel",
+    "categories": "cs.CV, cs.GR",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07945v1",
+    "abs_url": "https://arxiv.org/abs/2612.07945v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "authors": "Raphaël Couronné, Nicolas Berkouk, Benoît Marion, Javier Rojas Balderrama, Aurélien Bellet...",
+    "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppor",
+    "categories": "cs.CR, cs.AI, cs.LG",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07943v1",
+    "abs_url": "https://arxiv.org/abs/2612.07943v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+    "authors": "Dongwon Kim, Yeho Gwon, Gawon Seo, Ying Wang, Gaoyue Zhou...",
+    "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce",
+    "categories": "cs.CV, cs.AI, cs.RO",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07941v1",
+    "abs_url": "https://arxiv.org/abs/2612.07941v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
+    "authors": "Han Liu, Bogdan Georgescu, Pranjal Sahu, Michael Baumgartner, Ramona Muecke...",
+    "summary": "Routine radiology reports offer abundant supervision for medical foundation models (FMs). However, free-text reports vary in wording and structure, while alignment between images and full reports leav",
+    "categories": "cs.CV",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07933v1",
+    "abs_url": "https://arxiv.org/abs/2612.07933v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout",
+    "authors": "Al Bashir, Razia Sultana Rimi, Partho Ghose, Robert G. Hardin, Joshua Peeples...",
+    "summary": "Robotic fruit harvesting requires accurate fruit pose estimation to support target selection and detachment. Existing detector-based approaches rely on predefined fruit regions, while general-purpose ",
+    "categories": "cs.CV",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07931v1",
+    "abs_url": "https://arxiv.org/abs/2612.07931v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
+    "authors": "Leandro Di Bella, Joseph Mimassi, Leon Denis, Adrian Munteanu",
+    "summary": "Perception in harsh robotics domains, including low-altitude aerial, underwater, and space, relies increasingly on multi-band sensors, yet the spectral signal is routinely discarded at the tracking st",
+    "categories": "cs.CV, cs.RO",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07930v1",
+    "abs_url": "https://arxiv.org/abs/2612.07930v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+    "authors": "Jinrui Fang, Mingke Tian, Zijie Liu, Zihao Zhu, Zhiwen Fan...",
+    "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable ",
+    "categories": "cs.CV, cs.LG",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07929v1",
+    "abs_url": "https://arxiv.org/abs/2612.07929v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+    "authors": "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell, Yongxin Chen",
+    "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budg",
+    "categories": "cs.AI",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07926v1",
+    "abs_url": "https://arxiv.org/abs/2612.07926v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+    "authors": "Amartya Hatua",
+    "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own interna",
+    "categories": "cs.CL, cs.AI",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07921v1",
+    "abs_url": "https://arxiv.org/abs/2612.07921v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Tracking-by-text: Supplementing Appearance-based Object Trackers with Textual Memory",
+    "authors": "Aarush Umap, Bharath Hariharan",
+    "summary": "Tracking objects in egocentric video provides rich information for downstream tasks like studying human behavior and training autonomous agents, however, the setting proves difficult for current appea",
+    "categories": "cs.CV",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07918v1",
+    "abs_url": "https://arxiv.org/abs/2612.07918v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "SDFer: A Feed Forward Signed Distance Function Model",
+    "authors": "Vikram Anantha, Seth Isaacson, Ram Vasudevan",
+    "summary": "Recovering accurate 3D geometry in real-time is essential for scene understanding in computer vision and robotics. A Signed Distance Function (SDF) represents a surface implicitly by mapping each poin",
+    "categories": "cs.CV",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07916v1",
+    "abs_url": "https://arxiv.org/abs/2612.07916v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "AI Agents Can Self-Govern",
+    "authors": "Davide Paglieri, Dmitry Nikulin, Michael Dennis, Atoosa Kasirzadeh, Logan Cross...",
+    "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents ",
+    "categories": "cs.AI",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07908v1",
+    "abs_url": "https://arxiv.org/abs/2612.07908v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Hit or Miss? Synthetic In-Context Demonstrations for Spatial Reasoning in Vision-Language Models",
+    "authors": "Davide Fiorentini, Saptarshi Neil Sinha, Subhankar Roy",
+    "summary": "Vision-language models (VLMs) recognize objects well but remain unreliable at spatial reasoning, and whether synthetic exemplars improve reasoning on real images remains unclear. We introduce SCoRE (S",
+    "categories": "cs.CV",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07901v1",
+    "abs_url": "https://arxiv.org/abs/2612.07901v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+    "authors": "Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost",
+    "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study en",
+    "categories": "cs.LG, cs.AI, cs.CL, q-bio.BM, q-bio.QM",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07896v1",
+    "abs_url": "https://arxiv.org/abs/2612.07896v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+    "authors": "Jungwon Choi, Juho Lee",
+    "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on s",
+    "categories": "cs.LG, cs.AI",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07894v1",
+    "abs_url": "https://arxiv.org/abs/2612.07894v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+    "authors": "Duong The Do, Duong Tung Nguyen",
+    "summary": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot m",
+    "categories": "cs.LG, cs.CV, quant-ph",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07891v1",
+    "abs_url": "https://arxiv.org/abs/2612.07891v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "CodeV: Taming Video Generation via Agentic Coding",
+    "authors": "Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang, Jiaqi Xu...",
+    "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, composi",
+    "categories": "cs.CV",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07890v1",
+    "abs_url": "https://arxiv.org/abs/2612.07890v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+    "authors": "Yi-Chia Chen, Simon Frieder",
+    "summary": "We present a coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on the open-source LLM Qwen3.8-Flash-Next and run without internet access on limited hardware an",
+    "categories": "cs.AI",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07885v1",
+    "abs_url": "https://arxiv.org/abs/2612.07885v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "EIDORA: The Embedding Space Explorer for Collection Data",
+    "authors": "Tillmann Ohm",
+    "summary": "EIDORA is a desktop application for the exploratory visual analysis of collection data and their vector representations. Interactive 2D projections, combined with navigation, filtering, and visual enc",
+    "categories": "cs.HC, cs.DL, cs.LG",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07877v1",
+    "abs_url": "https://arxiv.org/abs/2612.07877v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "General-purpose language models predict variant effects across molecular systems",
+    "authors": "Yanjie Huang, Mengyan Chen, Yunpeng Xia, Antonia Panescu, Yueyang Tang...",
+    "summary": "General-purpose language models are emerging as promising tools for predicting mutational effects. Here, we benchmarked their performance across diverse molecular systems under zero-shot and few-shot ",
+    "categories": "cs.AI, q-bio.QM",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07874v1",
+    "abs_url": "https://arxiv.org/abs/2612.07874v1",
+    "date": "2026-12-07"
+  },
+  {
+    "title": "PathoVERA: Learning and Using Visual Evidence for Generalizable Pathology Reasoning",
+    "authors": "Sameer Ambekar, Gexin Huang, Myeongkyun Kang, Beidi Zhao, Zu-hua Gao...",
+    "summary": "Pathology vision-language models (VLMs) can answer diagnostic questions accurately while failing to recognize the visual evidence needed to support their predictions. We study this gap through two com",
+    "categories": "cs.CV, cs.AI, cs.LG",
+    "published": "2026-12-04",
+    "pdf_url": "https://arxiv.org/pdf/2612.07869v1",
+    "abs_url": "https://arxiv.org/abs/2612.07869v1",
+    "date": "2026-12-07"
+  }
+]

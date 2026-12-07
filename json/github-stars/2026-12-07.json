@@ -1,0 +1,302 @@
+[
+  {
+    "repo": "wrong-nebula/forma",
+    "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "language": "Rust",
+    "stars": 11883,
+    "forks": 968,
+    "created_at": "2026-12-02T18:09:07Z",
+    "url": "https://github.com/wrong-nebula/forma",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "nvdriver/nvdriver",
+    "description": "",
+    "language": "Rust",
+    "stars": 7422,
+    "forks": 945,
+    "created_at": "2026-11-27T20:42:34Z",
+    "url": "https://github.com/nvdriver/nvdriver",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "larpcity/larp",
+    "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "language": "HLSL",
+    "stars": 7171,
+    "forks": 1299,
+    "created_at": "2026-12-05T11:09:19Z",
+    "url": "https://github.com/larpcity/larp",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "alesha-pro/llm.asm",
+    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "language": "Assembly",
+    "stars": 6480,
+    "forks": 951,
+    "created_at": "2026-11-25T07:28:51Z",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "nexu-io/opengame",
+    "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+    "language": "TypeScript",
+    "stars": 5947,
+    "forks": 908,
+    "created_at": "2026-11-25T10:35:45Z",
+    "url": "https://github.com/nexu-io/opengame",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "Reukix/Reloc",
+    "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+    "language": "Swift",
+    "stars": 5019,
+    "forks": 1476,
+    "created_at": "2026-11-25T17:29:48Z",
+    "url": "https://github.com/Reukix/Reloc",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "gary23w/f-ck_data_brokers",
+    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "language": "Python",
+    "stars": 4870,
+    "forks": 450,
+    "created_at": "2026-11-26T17:53:07Z",
+    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "mxhm11cr/WSM",
+    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "language": "C++",
+    "stars": 4697,
+    "forks": 298,
+    "created_at": "2026-12-02T08:36:55Z",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "baidu/Unlimited-SVG",
+    "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+    "language": "Python",
+    "stars": 3625,
+    "forks": 276,
+    "created_at": "2026-11-25T03:33:15Z",
+    "url": "https://github.com/baidu/Unlimited-SVG",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "Nwflower/Reims-Go",
+    "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "language": "Go",
+    "stars": 2858,
+    "forks": 242,
+    "created_at": "2026-11-28T10:38:22Z",
+    "url": "https://github.com/Nwflower/Reims-Go",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "openai/mcpfs",
+    "description": "MCP Filesystem Tools",
+    "language": "Rust",
+    "stars": 2750,
+    "forks": 152,
+    "created_at": "2026-12-01T22:52:12Z",
+    "url": "https://github.com/openai/mcpfs",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "beautifulrem/tdl-next",
+    "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+    "language": "Rust",
+    "stars": 2487,
+    "forks": 54,
+    "created_at": "2026-11-26T17:00:03Z",
+    "url": "https://github.com/beautifulrem/tdl-next",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "isaac-btw/AmericasLauncher",
+    "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+    "language": "C#",
+    "stars": 2336,
+    "forks": 174,
+    "created_at": "2026-11-25T11:02:41Z",
+    "url": "https://github.com/isaac-btw/AmericasLauncher",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "lobomfz/VIctory-xmem",
+    "description": "",
+    "language": "Rust",
+    "stars": 2244,
+    "forks": 535,
+    "created_at": "2026-11-28T02:16:43Z",
+    "url": "https://github.com/lobomfz/VIctory-xmem",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "ibelick/skills",
+    "description": "Making things with agents.",
+    "language": "Markdown",
+    "stars": 2120,
+    "forks": 82,
+    "created_at": "2026-11-30T08:15:42Z",
+    "url": "https://github.com/ibelick/skills",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "sol1560/Captae",
+    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+    "language": "Rust",
+    "stars": 2111,
+    "forks": 265,
+    "created_at": "2026-11-26T17:28:47Z",
+    "url": "https://github.com/sol1560/Captae",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "tyr0nsur/Darner",
+    "description": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Mirror synced every minute. Please report issues and submit PRs to the official repository.",
+    "language": "HLSL",
+    "stars": 2000,
+    "forks": 247,
+    "created_at": "2026-11-25T00:06:55Z",
+    "url": "https://github.com/tyr0nsur/Darner",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "luka0x12/Lyra",
+    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "language": "Python",
+    "stars": 1756,
+    "forks": 202,
+    "created_at": "2026-12-02T20:52:39Z",
+    "url": "https://github.com/luka0x12/Lyra",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "okimesem1983/blender-ai-mcp-addon",
+    "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+    "language": "",
+    "stars": 1581,
+    "forks": 5,
+    "created_at": "2026-12-04T15:18:15Z",
+    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "DEEIX-AI/cpui",
+    "description": "Native desktop apps in Rust, rendered on the CPU.",
+    "language": "Rust",
+    "stars": 1516,
+    "forks": 87,
+    "created_at": "2026-11-28T09:44:59Z",
+    "url": "https://github.com/DEEIX-AI/cpui",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "linjiejim/ohmwork",
+    "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+    "language": "TypeScript",
+    "stars": 1515,
+    "forks": 147,
+    "created_at": "2026-11-24T05:08:10Z",
+    "url": "https://github.com/linjiejim/ohmwork",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "language": "JavaScript",
+    "stars": 1387,
+    "forks": 144,
+    "created_at": "2026-12-06T05:12:35Z",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "rokartur/vsrustium",
+    "description": "Visual Studio Code, rebuilt in Rust",
+    "language": "Rust",
+    "stars": 1383,
+    "forks": 79,
+    "created_at": "2026-11-25T10:08:13Z",
+    "url": "https://github.com/rokartur/vsrustium",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "Futureppo/fuck_baidunetdisk",
+    "description": "去你妈的限速，百度网盘不限速下载！",
+    "language": "Go",
+    "stars": 1334,
+    "forks": 339,
+    "created_at": "2026-11-30T11:52:19Z",
+    "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "gokayfem/glsl-studies",
+    "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+    "language": "GLSL",
+    "stars": 1330,
+    "forks": 134,
+    "created_at": "2026-11-27T09:15:43Z",
+    "url": "https://github.com/gokayfem/glsl-studies",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "paipiange/uncensored-nsfw-ai-zh",
+    "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "language": "HTML",
+    "stars": 1320,
+    "forks": 268,
+    "created_at": "2026-12-01T11:45:03Z",
+    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "lsernau/grh-lean",
+    "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
+    "language": "Lean",
+    "stars": 1311,
+    "forks": 165,
+    "created_at": "2026-11-25T20:42:55Z",
+    "url": "https://github.com/lsernau/grh-lean",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "ZiZc3/VI-Patch",
+    "description": "VI patches for PS5",
+    "language": "C",
+    "stars": 1260,
+    "forks": 50,
+    "created_at": "2026-11-27T02:41:47Z",
+    "url": "https://github.com/ZiZc3/VI-Patch",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "seeARMS/keystone",
+    "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+    "language": "Python",
+    "stars": 1233,
+    "forks": 137,
+    "created_at": "2026-12-01T19:40:17Z",
+    "url": "https://github.com/seeARMS/keystone",
+    "date": "2026-12-07"
+  },
+  {
+    "repo": "EchoStretch/kstuff-ng",
+    "description": "",
+    "language": "C",
+    "stars": 1230,
+    "forks": 45,
+    "created_at": "2026-11-30T01:52:39Z",
+    "url": "https://github.com/EchoStretch/kstuff-ng",
+    "date": "2026-12-07"
+  }
+]
