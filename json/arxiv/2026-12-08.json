@@ -1,0 +1,302 @@
+[
+  {
+    "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+    "authors": "Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik, Kaede Shiohara",
+    "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this ",
+    "categories": "cs.CV, cs.AI, cs.LG",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11716v1",
+    "abs_url": "https://arxiv.org/abs/2612.11716v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+    "authors": "Yujie Guo, Lingteng Qiu, Yihui Yang, Yudong Jin, Rui Peng...",
+    "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11717v1",
+    "abs_url": "https://arxiv.org/abs/2612.11717v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "LoopViM: Looped Visual Memory Transformer",
+    "authors": "Xingyu Chen, Yue Chen, Huachen Gao, Baorui Ma, Andreas Geiger...",
+    "summary": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory",
+    "categories": "cs.CV",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11715v1",
+    "abs_url": "https://arxiv.org/abs/2612.11715v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "authors": "Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei...",
+    "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable com",
+    "categories": "cs.CV",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11712v1",
+    "abs_url": "https://arxiv.org/abs/2612.11712v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Action Decision Models for Computer Use",
+    "authors": "Zixian Ma, Piotr Teterwak, David An, Jiayuan Yan, Qijia He...",
+    "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and a",
+    "categories": "cs.AI",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11711v1",
+    "abs_url": "https://arxiv.org/abs/2612.11711v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+    "authors": "Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj, Zheyang Qin, Amir Zadeh...",
+    "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, co",
+    "categories": "cs.CV, cs.AI, cs.LG, cs.RO",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11710v1",
+    "abs_url": "https://arxiv.org/abs/2612.11710v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+    "authors": "Shihao Wang, Zhiyuan Qi, Xinyu Wei, Yanjun Guo, Pengfei Wang...",
+    "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category na",
+    "categories": "cs.CV, cs.RO",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11709v1",
+    "abs_url": "https://arxiv.org/abs/2612.11709v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+    "authors": "Zixiang Zhao, Yanfei Gong, Hyojun Go, Ping Liu, Konrad Schindler",
+    "summary": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully gener",
+    "categories": "cs.CV",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11706v1",
+    "abs_url": "https://arxiv.org/abs/2612.11706v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Data-Aware Inductive Miner (Extended Version)",
+    "authors": "Margarida Ferreira, Inês Lynce, Ruben Martins, Alessandro Gianola",
+    "summary": "Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task",
+    "categories": "cs.AI",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11704v1",
+    "abs_url": "https://arxiv.org/abs/2612.11704v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+    "authors": "Chaofan Luo, Zihao Yang, Wangbo Yu, Wenbo Hu, Xiao-Lei Li...",
+    "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world mode",
+    "categories": "cs.CV",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11702v1",
+    "abs_url": "https://arxiv.org/abs/2612.11702v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Parallel Instance Decoding for Language-Guided Localization in Aerial Images",
+    "authors": "Shubham Patle, Muhammad Zaigham Zaheer, Mustansar Fiaz, Hanoona Abdul Rasheed, Fahad Shahbaz Khan...",
+    "summary": "Earth observation (EO) localization is challenging due to large scene sizes, complex backgrounds, large variations in object scale and varying numbers of target objects. Existing remote-sensing vision",
+    "categories": "cs.CV",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11701v1",
+    "abs_url": "https://arxiv.org/abs/2612.11701v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+    "authors": "Chih-Hao Lin, Jin Huang, Haoxiang Li, Shenlong Wang",
+    "summary": "Image and video editors regenerate every token, even for a local edit, so unedited content drifts and every edit pays the cost of a whole new image. We find that a local edit lives in a few latent tok",
+    "categories": "cs.CV",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11698v1",
+    "abs_url": "https://arxiv.org/abs/2612.11698v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+    "authors": "Liang Yue, Lekai Chen, Alvaro Velasquez, Eric A. Vance, Ashutosh Trivedi",
+    "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a trace",
+    "categories": "cs.LG, cs.AI, cs.CL",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11691v1",
+    "abs_url": "https://arxiv.org/abs/2612.11691v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+    "authors": "Arjun Rao, Nishant Gopinath",
+    "summary": "Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overe",
+    "categories": "cs.IR, cs.AI, cs.DB",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11688v1",
+    "abs_url": "https://arxiv.org/abs/2612.11688v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+    "authors": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh",
+    "summary": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interac",
+    "categories": "cs.CL, cs.AI",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11687v1",
+    "abs_url": "https://arxiv.org/abs/2612.11687v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
+    "authors": "Jiahan Zhang, Shaoteng Liu, Tianyu Wang, Chongjian Ge, Soo Ye Kim...",
+    "summary": "4D composition places subjects from image and video references in a shared scene and controls their motion and the camera. Existing methods address these tasks with separate models. We observe that a ",
+    "categories": "cs.CV",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11686v1",
+    "abs_url": "https://arxiv.org/abs/2612.11686v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack",
+    "authors": "Md Nabi Newaz Khan, Yu Bi",
+    "summary": "Graph neural networks (GNNs) are widely deployed in high-stakes applications yet remain vulnerable to backdoor attacks that induce misclassification when a trigger is present. Early graph backdoor met",
+    "categories": "cs.LG, cs.CR",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11681v1",
+    "abs_url": "https://arxiv.org/abs/2612.11681v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+    "authors": "Surbhi Goel, Meena Jagadeesan, Michael Kearns, Sophia Pi, Aaron Roth",
+    "summary": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by t",
+    "categories": "cs.AI, cs.LG, econ.TH",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11677v1",
+    "abs_url": "https://arxiv.org/abs/2612.11677v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Learning One Decision Tree Across Survival Prediction Horizons",
+    "authors": "Pedro Chumpitaz-Flores, Oscar Miranda",
+    "summary": "Survival predictions are often reported at several future times, raising a practical question: can separate decision trees fitted at each prediction horizon be replaced by one small tree that uses the",
+    "categories": "cs.LG",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11676v1",
+    "abs_url": "https://arxiv.org/abs/2612.11676v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+    "authors": "Omer Haq",
+    "summary": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically commun",
+    "categories": "cs.LG, cs.AI, cs.CL, stat.ML",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11675v1",
+    "abs_url": "https://arxiv.org/abs/2612.11675v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "MYCELIUM: Communication-Aware Rollout for GPS-Denied Drone Search Under the Canopy",
+    "authors": "Liam Kenji Bray, Paxton Tran",
+    "summary": "Drones that fly under dense canopy to see a lost person lose satellite navigation, and foliage absorbs their radio, so searching and communicating become one decision. MYCELIUM (Mobile-relaYed Coordin",
+    "categories": "cs.LG",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11671v1",
+    "abs_url": "https://arxiv.org/abs/2612.11671v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution",
+    "authors": "Yueyang Li, Lingyu Lyu, Deyi Ji, Tianrun Chen, Qi Zhu...",
+    "summary": "Reasoning segmentation requires models to infer targets from implicit user intent and generate pixel-level masks, but the scarcity of high-quality annotations limits model improvement and domain trans",
+    "categories": "cs.CV",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11670v1",
+    "abs_url": "https://arxiv.org/abs/2612.11670v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+    "authors": "Olivier Gandouet, Paul Kelendji, Armelle Jezequel, Philip Gendreau, Yuriy Bodjov...",
+    "summary": "Quantitative equity research increasingly requires company characteristics defined by complex semantic conditions, for example material adoption of generative AI tied to business strategy. Because the",
+    "categories": "cs.AI",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11667v1",
+    "abs_url": "https://arxiv.org/abs/2612.11667v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection",
+    "authors": "Jayanth Shreekumar, Sabine Brunswicker",
+    "summary": "Sparse, noisy, and unlabeled data make anomaly detection in complex physics systems a challenge. Furthermore, black-box time-series models struggle to distinguish true anomalies from expected disconti",
+    "categories": "cs.LG",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11664v1",
+    "abs_url": "https://arxiv.org/abs/2612.11664v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Absence and Presence of Noise-Robust Quantum Learning Advantage",
+    "authors": "Weikang Li, Qi Ye, Dong-Ling Deng",
+    "summary": "Quantum memory allows a learner to store copies of an unknown state and measure them jointly, offering exponential sample advantages over single-copy strategies, yet shallow depth and decoherence thre",
+    "categories": "quant-ph, cs.AI, cs.IT",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11662v1",
+    "abs_url": "https://arxiv.org/abs/2612.11662v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Customizing Agents from Past Trajectories: An Interaction Design Space and Self-Grounded Probe",
+    "authors": "Ningzhi Tang, Runxiang Cheng, Alan Ross, Andrew Macvean, Tao Dong",
+    "summary": "Developers increasingly customize their AI coding agents by mining past session trajectories to generate rules in agent context files (e.g., AGENTS.md) and skills. While the technical pipeline for thi",
+    "categories": "cs.SE, cs.AI, cs.HC",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11660v1",
+    "abs_url": "https://arxiv.org/abs/2612.11660v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Towards a new topological stopping criterion for Neural Networks using Ricci Flow: The Gap Rule",
+    "authors": "Alexandre Caro, Spiros Georgakopoulos, Sotiris Tasoulis, Vassilis Plagianakos",
+    "summary": "Knowing when to stop the training of a neural network is an important problem in deep learning. Most early stopping methods use only loss-related metrics for the optimal stopping of a neural network. ",
+    "categories": "cs.LG",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11657v1",
+    "abs_url": "https://arxiv.org/abs/2612.11657v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+    "authors": "Yikun Miao, Hongrui Yin, Zhiming Liu, Teng Xi, Xiaoyi Pang...",
+    "summary": "World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation ",
+    "categories": "cs.RO, cs.CV",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11656v1",
+    "abs_url": "https://arxiv.org/abs/2612.11656v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "RaSTAR: Joint Multi-Person Tracking and Interaction-Aware Activity Recognition in Motion with mmWave Radar",
+    "authors": "Zichao Shen, Shuai Yang, Atar Babgei, Gregory Davis, Michael Crisp...",
+    "summary": "Multi-person activity recognition requires separating simultaneous activities, maintaining individual trajectories, and identifying participants' roles during interactions. We propose an end-to-end mi",
+    "categories": "cs.CV, cs.HC, eess.SP",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11655v1",
+    "abs_url": "https://arxiv.org/abs/2612.11655v1",
+    "date": "2026-12-08"
+  },
+  {
+    "title": "Beyond Terminal Objectives: Bayesian Experimental Design with Multistep Actions & Losses",
+    "authors": "Tom Rossa, Sahel Iqbal, Tom Rainforth",
+    "summary": "Existing loss-driven Bayesian experimental design (BED) methods learn policies that target a terminal loss evaluated at a fixed end point. We argue that this terminal formulation is ill-suited to case",
+    "categories": "stat.ML, cs.LG",
+    "published": "2026-12-07",
+    "pdf_url": "https://arxiv.org/pdf/2612.11654v1",
+    "abs_url": "https://arxiv.org/abs/2612.11654v1",
+    "date": "2026-12-08"
+  }
+]
