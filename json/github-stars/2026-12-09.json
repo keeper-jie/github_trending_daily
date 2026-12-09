@@ -1,0 +1,302 @@
+[
+  {
+    "repo": "wrong-nebula/sculta",
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "language": "Rust",
+    "stars": 14760,
+    "forks": 1215,
+    "created_at": "2026-12-02T18:09:07Z",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "larpcity/larp",
+    "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+    "language": "HLSL",
+    "stars": 13191,
+    "forks": 2126,
+    "created_at": "2026-12-05T11:09:19Z",
+    "url": "https://github.com/larpcity/larp",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "nvdriver/nvdriver",
+    "description": "",
+    "language": "Rust",
+    "stars": 7791,
+    "forks": 986,
+    "created_at": "2026-11-27T20:42:34Z",
+    "url": "https://github.com/nvdriver/nvdriver",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "mxhm11cr/WSM",
+    "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "language": "C++",
+    "stars": 6228,
+    "forks": 405,
+    "created_at": "2026-12-02T08:36:55Z",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "gary23w/f-ck_data_brokers",
+    "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+    "language": "Python",
+    "stars": 5099,
+    "forks": 466,
+    "created_at": "2026-11-26T17:53:07Z",
+    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "language": "JavaScript",
+    "stars": 3973,
+    "forks": 413,
+    "created_at": "2026-12-06T05:12:35Z",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "openai/mcpfs",
+    "description": "MCP Filesystem Tools",
+    "language": "Rust",
+    "stars": 3479,
+    "forks": 191,
+    "created_at": "2026-12-01T22:52:12Z",
+    "url": "https://github.com/openai/mcpfs",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "Nwflower/Reims-Go",
+    "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+    "language": "Go",
+    "stars": 3351,
+    "forks": 282,
+    "created_at": "2026-11-28T10:38:22Z",
+    "url": "https://github.com/Nwflower/Reims-Go",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "beautifulrem/tdl-next",
+    "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+    "language": "Rust",
+    "stars": 2946,
+    "forks": 58,
+    "created_at": "2026-11-26T17:00:03Z",
+    "url": "https://github.com/beautifulrem/tdl-next",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "ibelick/skills",
+    "description": "Making things with agents.",
+    "language": "Markdown",
+    "stars": 2853,
+    "forks": 113,
+    "created_at": "2026-11-30T08:15:42Z",
+    "url": "https://github.com/ibelick/skills",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "MiniMax-AI/MFlashKV",
+    "description": "",
+    "language": "C++",
+    "stars": 2540,
+    "forks": 233,
+    "created_at": "2026-12-05T06:13:39Z",
+    "url": "https://github.com/MiniMax-AI/MFlashKV",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "RitOnchain/awesome-claude-trading",
+    "description": "Curated list of awesome Claude trading resources.",
+    "language": "Python",
+    "stars": 2445,
+    "forks": 359,
+    "created_at": "2026-12-08T10:52:45Z",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "sol1560/Captae",
+    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+    "language": "Rust",
+    "stars": 2298,
+    "forks": 284,
+    "created_at": "2026-11-26T17:28:47Z",
+    "url": "https://github.com/sol1560/Captae",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "lobomfz/VIctory-xmem",
+    "description": "",
+    "language": "Rust",
+    "stars": 2268,
+    "forks": 535,
+    "created_at": "2026-11-28T02:16:43Z",
+    "url": "https://github.com/lobomfz/VIctory-xmem",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "xikhar/pixelcore",
+    "description": "An Agent Skill for making pixel art games and animations",
+    "language": "JavaScript",
+    "stars": 2154,
+    "forks": 181,
+    "created_at": "2026-12-04T00:52:37Z",
+    "url": "https://github.com/xikhar/pixelcore",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "luka0x12/Lyra",
+    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "language": "Python",
+    "stars": 1904,
+    "forks": 228,
+    "created_at": "2026-12-02T20:52:39Z",
+    "url": "https://github.com/luka0x12/Lyra",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "LumineResearch/Lumine2",
+    "description": "",
+    "language": "Python",
+    "stars": 1825,
+    "forks": 225,
+    "created_at": "2026-11-30T13:16:58Z",
+    "url": "https://github.com/LumineResearch/Lumine2",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "DEEIX-AI/cpui",
+    "description": "Native desktop apps in Rust, rendered on the CPU.",
+    "language": "Rust",
+    "stars": 1692,
+    "forks": 93,
+    "created_at": "2026-11-28T09:44:59Z",
+    "url": "https://github.com/DEEIX-AI/cpui",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "sai2fast/zword",
+    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "language": "Rust",
+    "stars": 1645,
+    "forks": 197,
+    "created_at": "2026-12-07T06:58:03Z",
+    "url": "https://github.com/sai2fast/zword",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "zhojyu/nedo",
+    "description": "Implementation for Neural Deformable Optimizer (NeDO), a generic neural solver.",
+    "language": "Python",
+    "stars": 1635,
+    "forks": 169,
+    "created_at": "2026-11-27T10:40:59Z",
+    "url": "https://github.com/zhojyu/nedo",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "Futureppo/fuck_baidunetdisk",
+    "description": "去你妈的限速，百度网盘不限速下载！",
+    "language": "Go",
+    "stars": 1514,
+    "forks": 365,
+    "created_at": "2026-11-30T11:52:19Z",
+    "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "sfumato-ai/tela",
+    "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 3 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
+    "language": "C++",
+    "stars": 1467,
+    "forks": 173,
+    "created_at": "2026-11-29T20:33:26Z",
+    "url": "https://github.com/sfumato-ai/tela",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "atomsprout/vphone-windows",
+    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+    "language": "PowerShell",
+    "stars": 1445,
+    "forks": 150,
+    "created_at": "2026-12-06T02:37:02Z",
+    "url": "https://github.com/atomsprout/vphone-windows",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "google-deepmind/formal-papers",
+    "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+    "language": "Lean",
+    "stars": 1432,
+    "forks": 167,
+    "created_at": "2026-12-04T17:14:54Z",
+    "url": "https://github.com/google-deepmind/formal-papers",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "paipiange/uncensored-nsfw-ai-zh",
+    "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "language": "HTML",
+    "stars": 1430,
+    "forks": 299,
+    "created_at": "2026-12-01T11:45:03Z",
+    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "gokayfem/glsl-studies",
+    "description": "547 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+    "language": "GLSL",
+    "stars": 1412,
+    "forks": 145,
+    "created_at": "2026-11-27T09:15:43Z",
+    "url": "https://github.com/gokayfem/glsl-studies",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "seeARMS/keystone",
+    "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models. By Colin Armstrong.",
+    "language": "Python",
+    "stars": 1401,
+    "forks": 151,
+    "created_at": "2026-12-01T19:40:17Z",
+    "url": "https://github.com/seeARMS/keystone",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "EchoStretch/kstuff-ng",
+    "description": "",
+    "language": "C",
+    "stars": 1305,
+    "forks": 50,
+    "created_at": "2026-11-30T01:52:39Z",
+    "url": "https://github.com/EchoStretch/kstuff-ng",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "datawhalechina/how-agentic",
+    "description": "📚 《从零开始设计智能体》",
+    "language": "Python",
+    "stars": 1300,
+    "forks": 122,
+    "created_at": "2026-12-04T11:00:47Z",
+    "url": "https://github.com/datawhalechina/how-agentic",
+    "date": "2026-12-09"
+  },
+  {
+    "repo": "ZiZc3/VI-Patch",
+    "description": "VI patches for PS5",
+    "language": "C",
+    "stars": 1294,
+    "forks": 56,
+    "created_at": "2026-11-27T02:41:47Z",
+    "url": "https://github.com/ZiZc3/VI-Patch",
+    "date": "2026-12-09"
+  }
+]

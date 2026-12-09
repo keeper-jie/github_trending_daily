@@ -1,0 +1,302 @@
+[
+  {
+    "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+    "authors": "ZGCM Team, Haoxiang Guan, Jiyan He, Yifei Shen, Xiaoqing Zhang...",
+    "summary": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination. We introduce ZGCM-1.5-27B, a fully o",
+    "upvotes": 67,
+    "url": "https://huggingface.co/papers/2612.09708",
+    "paper_url": "https://arxiv.org/abs/2612.09708",
+    "published_at": "2026-12-06",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "ECOS: Exploration-Calibrated On-Policy Self-Distillation",
+    "authors": "Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu...",
+    "summary": "On-policy self-distillation (OPSD) provides dense token-level supervision on a student's own trajectories. Reward extrapolation strengthens this supervision by amplifying teacher--student log-probabil",
+    "upvotes": 57,
+    "url": "https://huggingface.co/papers/2612.09310",
+    "paper_url": "https://arxiv.org/abs/2612.09310",
+    "published_at": "2026-12-06",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+    "authors": "Jie Jin, Ziyin Ma, Min Yin, Jinyu Chen, Haigang Song...",
+    "summary": "A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead",
+    "upvotes": 49,
+    "url": "https://huggingface.co/papers/2612.12517",
+    "paper_url": "https://arxiv.org/abs/2612.12517",
+    "published_at": "2026-12-08",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+    "authors": "Xingyu Yi, Chen Zhao, Yunshen Zhou, Xin Guo",
+    "summary": "Large language models can now optimize the kernels and runtimes that execute them, enabling an optimizer to accelerate its own infrastructure across rounds. Yet when a model runs on and inherits its o",
+    "upvotes": 46,
+    "url": "https://huggingface.co/papers/2612.11567",
+    "paper_url": "https://arxiv.org/abs/2612.11567",
+    "published_at": "2026-12-07",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+    "authors": "Xinyu Ye, Kaiwen Xiong, Haoqin Tu, Siwei Han, Haonian Ji...",
+    "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that r",
+    "upvotes": 44,
+    "url": "https://huggingface.co/papers/2612.12838",
+    "paper_url": "https://arxiv.org/abs/2612.12838",
+    "published_at": "2026-12-08",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+    "authors": "Zehan Zheng, Wei Cao, Chenlong Wang, Xingrui Wang, Esther Xu Fei...",
+    "summary": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable com",
+    "upvotes": 43,
+    "url": "https://huggingface.co/papers/2612.11712",
+    "paper_url": "https://arxiv.org/abs/2612.11712",
+    "published_at": "2026-12-07",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "MetroMesh: City Mesh Generation from Sparse Aerial Views via Geometry-Anchored Masked Voxel Completion",
+    "authors": "Minkyung Kwon, Youngjin Shin, Jooho Son, Sangoh Kim, Seungryong Kim...",
+    "summary": "Reconstructing city meshes from aerial images typically relies on per-scene optimization, which requires dense observations and is repeated for every new city. 3D generative models learn a prior that ",
+    "upvotes": 39,
+    "url": "https://huggingface.co/papers/2612.13005",
+    "paper_url": "https://arxiv.org/abs/2612.13005",
+    "published_at": "2026-12-08",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+    "authors": "Zehuan Huang, Tian-Xing Xu, Chunli Peng, Cheng Zhang, Zeyi Zheng...",
+    "summary": "We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of d",
+    "upvotes": 28,
+    "url": "https://huggingface.co/papers/2612.11880",
+    "paper_url": "https://arxiv.org/abs/2612.11880",
+    "published_at": "2026-12-07",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Quantization Everywhere with Rotated Fourier Surrogate",
+    "authors": "Tianyi Chen, Sihan Chen, Xiaoyi Qu, Dan Zhao, Ruomei Yan...",
+    "summary": "Quantization is essential for efficient neural network deployment, whereas its optimization overwhelmingly relies on the Straight-Through Estimator (STE). However, STE discards the structure of the qu",
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2612.00568",
+    "paper_url": "https://arxiv.org/abs/2612.00568",
+    "published_at": "2026-12-05",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+    "authors": "Ruowen Zhao, Rongxu Cui, Jingrui Pang, Zuyan Liu, Jiangfeng Liu...",
+    "summary": "Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult. In contrast, egocentric human de",
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2612.09718",
+    "paper_url": "https://arxiv.org/abs/2612.09718",
+    "published_at": "2026-12-06",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+    "authors": "Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian Wang...",
+    "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how ",
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2612.13700",
+    "paper_url": "https://arxiv.org/abs/2612.13700",
+    "published_at": "2026-12-08",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+    "authors": "Haoxiang Rao, Kailai Feng, Yuxiang Wei, Bo Chen, Yang Pan...",
+    "summary": "Despite recent progress in on-device image generation, supporting diverse generation and editing tasks while maintaining high visual quality remains challenging. We introduce DreamLite2, a compact Dif",
+    "upvotes": 17,
+    "url": "https://huggingface.co/papers/2612.12225",
+    "paper_url": "https://arxiv.org/abs/2612.12225",
+    "published_at": "2026-12-08",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "authors": "Yaoyin Zhang, Chongjun Tu, Zhibo Wang, Wei Cheng, Shuang Li...",
+    "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL",
+    "upvotes": 17,
+    "url": "https://huggingface.co/papers/2612.13675",
+    "paper_url": "https://arxiv.org/abs/2612.13675",
+    "published_at": "2026-12-08",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+    "authors": "Jiahao Zhang, Shiyu Jiang, Xinyue Xu, Jiayuan Ding, Hao Wang...",
+    "summary": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains ",
+    "upvotes": 16,
+    "url": "https://huggingface.co/papers/2612.12434",
+    "paper_url": "https://arxiv.org/abs/2612.12434",
+    "published_at": "2026-12-08",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "FireAnt: Frugal Inference and Resource-Efficient Agent for On-device Phone Control",
+    "authors": "Amir Jalalirad, Tribhuvanesh Orekondy, Aleix Torres-Camps, Alex Batlle Casellas, Aleksandr Ermolov...",
+    "summary": "Most work on autonomous phone control treats efficiency as a question of agent design alone: shrink or speed up the policy while leaving the environment it acts in - almost always a real, GUI-first ap",
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2612.06285",
+    "paper_url": "https://arxiv.org/abs/2612.06285",
+    "published_at": "2026-12-07",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "What Memory Do World Models Need?",
+    "authors": "Mingxuan Cui, Shihua Zhang, Haiquan Lu, Xinchao Wang",
+    "summary": "Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history is increasingly costly. To",
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2612.13504",
+    "paper_url": "https://arxiv.org/abs/2612.13504",
+    "published_at": "2026-12-08",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+    "authors": "Yujie Guo, Lingteng Qiu, Yihui Yang, Yudong Jin, Rui Peng...",
+    "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward met",
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2612.11717",
+    "paper_url": "https://arxiv.org/abs/2612.11717",
+    "published_at": "2026-12-07",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+    "authors": "Bo Zhan, Junhao Tan, Rouru Ruan, Heshuai Li, Dongxu Zhou...",
+    "summary": "Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler",
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2612.07734",
+    "paper_url": "https://arxiv.org/abs/2612.07734",
+    "published_at": "2026-12-04",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement",
+    "authors": "Xiaoya Lu, Zhichao Wu, Sukai Wang, Zeren Chen, Wenyuan Xie...",
+    "summary": "To adapt pretrained vision-language-action (VLA) policies to new environments, self-improvement methods train on rollouts collected by the policies themselves. Successful rollouts tend to come from ca",
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2612.01887",
+    "paper_url": "https://arxiv.org/abs/2612.01887",
+    "published_at": "2026-12-01",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
+    "authors": "Mohan Jing, Yue Yang, Kaili Zhang, Bo Tang, Tao Liu...",
+    "summary": "On-policy distillation (OPD) offers a compute-efficient method for transferring capabilities from reinforcement learning (RL) teachers. However, it remains unclear whether a student can represent its ",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2612.11322",
+    "paper_url": "https://arxiv.org/abs/2612.11322",
+    "published_at": "2026-12-07",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps",
+    "authors": "Chih-Hao Lin, Jin Huang, Haoxiang Li, Shenlong Wang",
+    "summary": "Image and video editors regenerate every token, even for a local edit, so unedited content drifts and every edit pays the cost of a whole new image. We find that a local edit lives in a few latent tok",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2612.11698",
+    "paper_url": "https://arxiv.org/abs/2612.11698",
+    "published_at": "2026-12-07",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
+    "authors": "Yatai Ji, Shanlin Sun, Tian Xie, Shoufa Chen, Tan Wang...",
+    "summary": "Unified multimodal models aim to understand, generate, and edit visual content within a single network, so that the same visual knowledge can support perception, reasoning, and synthesis. In practice,",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2612.09674",
+    "paper_url": "https://arxiv.org/abs/2612.09674",
+    "published_at": "2026-12-06",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "authors": "Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu...",
+    "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.13684",
+    "paper_url": "https://arxiv.org/abs/2612.13684",
+    "published_at": "2026-12-08",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+    "authors": "Hongbo Liu, Peixian Chen, Kai Zou, Dian Zheng, Xiaozhe Li...",
+    "summary": "Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streami",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.11333",
+    "paper_url": "https://arxiv.org/abs/2612.11333",
+    "published_at": "2026-12-07",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "MiniMax-H3 on Ascend NPUs: Comprehensive Optimization for Efficient Deployment",
+    "authors": "Yunfeng Wu, Liwei Xu, Zihao He, Songhua Liu",
+    "summary": "We propose Ascend-H3, a full-stack acceleration framework for MiniMax-H3 on NPU, involving sparse kernel designs, generation pipelines, parallelism strategies, etc. First, Video Sparse Attention (VSA)",
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.09934",
+    "paper_url": "https://arxiv.org/abs/2612.09934",
+    "published_at": "2026-12-06",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+    "authors": "Donggang Li, Yifan Zhou, Peiyuan Zhang, Mingxin Liu, Xuanyi Zhou...",
+    "summary": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.13637",
+    "paper_url": "https://arxiv.org/abs/2612.13637",
+    "published_at": "2026-12-08",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Be Precise: Enriching Pretrained Generators with Structured Attribute Control",
+    "authors": "Hao Phung, Fengbei Liu, Ilan Richter, Deborah Estrin, Mert R. Sabuncu...",
+    "summary": "Modern generative models increasingly emphasize open-ended control through natural language. Yet, many real-world applications demand a different capability: the ability to precisely generate content ",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.08204",
+    "paper_url": "https://arxiv.org/abs/2612.08204",
+    "published_at": "2026-12-04",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "JanusWorld: Your World Generator is Also a World Memorizer",
+    "authors": "Zhengxuan Wei, Hanzhuo Huang, Xinghui Li, Xu Guo, Xunzhi Xiang...",
+    "summary": "Video world models must preserve scene content throughout camera exploration and revisits. Existing methods retain selected historical frames or compress history with a separate encoder. Frame selecti",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.13205",
+    "paper_url": "https://arxiv.org/abs/2612.13205",
+    "published_at": "2026-12-08",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
+    "authors": "Hen Davidov, Bat-Sheva Einbinder, Yarin Gal, Yaniv Romano, Yee Whye Teh...",
+    "summary": "LLMs are highly capable, yet they may still be imperfect with respect to a variety of success criteria, such as safety, contextual faithfulness, or reasoning. Given such a criterion, we seek to take a",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.11172",
+    "paper_url": "https://arxiv.org/abs/2612.11172",
+    "published_at": "2026-12-07",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
+    "authors": "Liuzhou Zhang, Disen Lan, Harold Haodong Chen, Yuanlei Wang, Jingwen Wu...",
+    "summary": "Hybrid attention bounds the growing key-value cache in autoregressive video generation, yet adapting pretrained models without training from scratch hinges on two challenges: (i) aligning compact memo",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.13428",
+    "paper_url": "https://arxiv.org/abs/2612.13428",
+    "published_at": "2026-12-08",
+    "date": "2026-12-09"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+    "authors": "Byungjun Kim, Hyunsoo Cha, Shengze Wang, Alex Trevithick, Shalini De Mello...",
+    "summary": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions",
+    "categories": "cs.CV",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13701v1",
+    "abs_url": "https://arxiv.org/abs/2612.13701v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+    "authors": "Mengting Chen, Zuan Gao, Taihang Hu, Yefeng Shen, Xingjian Wang...",
+    "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how ",
+    "categories": "cs.CV",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13700v1",
+    "abs_url": "https://arxiv.org/abs/2612.13700v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
+    "authors": "Xiaoyu Liu, Yongdong Luo, Yuhao Chen, YiFan Zhang, Minghua Wu...",
+    "summary": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, e",
+    "categories": "cs.CV",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13699v1",
+    "abs_url": "https://arxiv.org/abs/2612.13699v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
+    "authors": "Yunshan Li, Runyi Yang, Qiaoyu Zhu, Zihao Yan, Zhongang Qi...",
+    "summary": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provid",
+    "categories": "cs.CV",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13697v1",
+    "abs_url": "https://arxiv.org/abs/2612.13697v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "authors": "Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu...",
+    "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ",
+    "categories": "cs.CL, cs.AI, cs.SD",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13684v1",
+    "abs_url": "https://arxiv.org/abs/2612.13684v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+    "authors": "Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser",
+    "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3",
+    "categories": "cs.CV, cs.AI, cs.GR",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13678v1",
+    "abs_url": "https://arxiv.org/abs/2612.13678v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "authors": "Yaoyin Zhang, Chongjun Tu, Zhibo Wang, Wei Cheng, Shuang Li...",
+    "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL",
+    "categories": "cs.AI",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13675v1",
+    "abs_url": "https://arxiv.org/abs/2612.13675v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+    "authors": "Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis",
+    "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition f",
+    "categories": "cs.LG, cs.AI, cs.CL",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13673v1",
+    "abs_url": "https://arxiv.org/abs/2612.13673v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+    "authors": "Mina Mikhael",
+    "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode informatio",
+    "categories": "cs.LG, cs.CL",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13667v1",
+    "abs_url": "https://arxiv.org/abs/2612.13667v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Why Does Deep Learning Generalize? Coherent Fitting",
+    "authors": "Takuo Hamaguchi",
+    "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to pro",
+    "categories": "cs.LG",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13660v1",
+    "abs_url": "https://arxiv.org/abs/2612.13660v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+    "authors": "Stephen Kiilu, Kimberly L. Ray, Austin J. Leigh, Franco Pestilli",
+    "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and",
+    "categories": "q-bio.NC, cs.CL, q-bio.QM",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13658v1",
+    "abs_url": "https://arxiv.org/abs/2612.13658v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
+    "authors": "Yong Sheng Koay, Thorsten Glüsenkamp, Stefano Moretti, Prashant Singh",
+    "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines w",
+    "categories": "hep-ph, cs.LG",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13657v1",
+    "abs_url": "https://arxiv.org/abs/2612.13657v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "When Early Offline Evaluation Rejects Better Conversion Models",
+    "authors": "Zhe Dong",
+    "summary": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Crite",
+    "categories": "cs.LG, cs.IR",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13650v1",
+    "abs_url": "https://arxiv.org/abs/2612.13650v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+    "authors": "Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli, Likhit Bhogadi, Ronit Jalihal...",
+    "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequenc",
+    "categories": "cs.AI, cs.LG, cs.RO",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13645v1",
+    "abs_url": "https://arxiv.org/abs/2612.13645v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "The $G$--Equivariant Gromov--Wasserstein distance",
+    "authors": "Facundo Mémoli, Tom Needham, Trung Nghia Nguyen",
+    "summary": "For $p\\in[1,\\infty]$, we introduce the $G$--Equivariant Gromov--Wasserstein distance on metric measure spaces with a continuous $G$--action of a fixed topological group $G$ and a $G$--invariant probab",
+    "categories": "math.MG, cs.CG, cs.LG, stat.ML",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13644v1",
+    "abs_url": "https://arxiv.org/abs/2612.13644v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+    "authors": "Donggang Li, Yifan Zhou, Peiyuan Zhang, Mingxin Liu, Xuanyi Zhou...",
+    "summary": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13637v1",
+    "abs_url": "https://arxiv.org/abs/2612.13637v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Noise Schedule Tuning for Flow Matching",
+    "authors": "Maria-Florina Balcan, Nicholas M. Boffi, Andreas Kalavas, Weina Wang",
+    "summary": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generates d",
+    "categories": "cs.LG, cs.AI",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13634v1",
+    "abs_url": "https://arxiv.org/abs/2612.13634v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Safe Deployment-Time Learning from Untrusted Users",
+    "authors": "Derda Kaymak, Bing Liu",
+    "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classi",
+    "categories": "cs.LG, cs.AI",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13633v1",
+    "abs_url": "https://arxiv.org/abs/2612.13633v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts",
+    "authors": "Cumhur Erkut, Daniel Zielasko",
+    "summary": "Interactive decision-support systems in safety-critical domains such as Emergency Department (ED) triage are usually evaluated through aggregate throughput metrics. In this paper, we formulate a gener",
+    "categories": "cs.HC, cs.LG, stat.ML",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13629v1",
+    "abs_url": "https://arxiv.org/abs/2612.13629v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Blaze: Portable ML Compilation From Plain Loops for Humans and Agents",
+    "authors": "Manjeet Singh",
+    "summary": "Machine learning operators are simple mathematical loops, yet fast execution depends on hardware-specific memory hierarchies, matrix instructions, and thread synchronization. Existing kernel languages",
+    "categories": "cs.PL, cs.AR, cs.DC, cs.LG",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13627v1",
+    "abs_url": "https://arxiv.org/abs/2612.13627v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
+    "authors": "Yunqi Zhou, Chengjie Jiang, Haowen Zheng, Xitian Wang, Shouzheng Xu...",
+    "summary": "Ultra-high-resolution remote sensing reasoning poses a distinctive challenge for foundation models: critical evidence is often small, sparse, and spatially distributed across a broad visual field. Ans",
+    "categories": "cs.CV",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13625v1",
+    "abs_url": "https://arxiv.org/abs/2612.13625v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+    "authors": "David Hartmann, Anna Ricarda Luther, LK Seiling, Dimitri Staufer, Manuel Tonneau...",
+    "summary": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech",
+    "categories": "cs.CL, cs.CY",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13623v1",
+    "abs_url": "https://arxiv.org/abs/2612.13623v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "SimNet++: From Real Captures to Physically Interactive Worlds",
+    "authors": "Quan Meng, Snehal Jauhri, Angela Dai",
+    "summary": "Real scenes capture how people use space through small objects, movable parts, and cluttered arrangements shaped by their interactions. Reconstructing these scenes requires recovering the detailed geo",
+    "categories": "cs.CV, cs.GR, cs.LG, cs.RO",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13621v1",
+    "abs_url": "https://arxiv.org/abs/2612.13621v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+    "authors": "Umair Mehmood Imam",
+    "summary": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party be",
+    "categories": "cs.CL, cs.CR",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13614v1",
+    "abs_url": "https://arxiv.org/abs/2612.13614v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+    "authors": "Zijing Hu, Fengda Zhang, Kesen Zhao, Jiachun Pan, Mingze Zhou...",
+    "summary": "Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, m",
+    "categories": "cs.RO, cs.CV",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13611v1",
+    "abs_url": "https://arxiv.org/abs/2612.13611v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification",
+    "authors": "Etienne Le Naour, Tahar Nabil, Nicolas Vautier",
+    "summary": "Time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, including imputing missin",
+    "categories": "cs.LG",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13610v1",
+    "abs_url": "https://arxiv.org/abs/2612.13610v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings",
+    "authors": "Jimin Hwang, Hunsoo Song",
+    "summary": "Widely available global elevation products such as Copernicus DEM GLO-30 provide broad coverage, but often retain digital surface model (DSM)-like biases over vegetation and built structures, limiting",
+    "categories": "cs.CV",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13604v1",
+    "abs_url": "https://arxiv.org/abs/2612.13604v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning",
+    "authors": "Dongyue Lu, Guian Fang, Ao Liang, Wei Chow, Lingdong Kong...",
+    "summary": "Driving decisions are governed by how agents and the ego vehicle move and how the scene evolves. Event cameras capture these dynamics with microsecond latency and high dynamic range, even at night and",
+    "categories": "cs.CV",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13599v1",
+    "abs_url": "https://arxiv.org/abs/2612.13599v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "A Temporal Geometric-Information Coordination Framework for Smile Authenticity Recognition: Toward Socially Aware Robotics",
+    "authors": "Seyed Ali Eshtehardian, Jason Moore, Christoph Adami",
+    "summary": "Distinguishing genuine from posed smiles is a challenging aspect of facial behavior recognition in socially aware robotics. We propose Temporal Geometric Information Coordination (T-GIC), a compact fe",
+    "categories": "cs.CV, cs.LG, cs.RO",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13598v1",
+    "abs_url": "https://arxiv.org/abs/2612.13598v1",
+    "date": "2026-12-09"
+  },
+  {
+    "title": "TimeH2O: A Foundation Model for Time Series Forecasting",
+    "authors": "Branden Murray, Brendan Artley, Fatih Ozturk, Laura Fink, Mark Landry...",
+    "summary": "We present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. Each draw from this p",
+    "categories": "cs.LG",
+    "published": "2026-12-08",
+    "pdf_url": "https://arxiv.org/pdf/2612.13597v1",
+    "abs_url": "https://arxiv.org/abs/2612.13597v1",
+    "date": "2026-12-09"
+  }
+]
