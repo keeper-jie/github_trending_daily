@@ -1,0 +1,302 @@
+[
+  {
+    "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+    "authors": "Yunjae Won, Hyeonbin Hwang, Minjoon Seo, Seong Joon Oh",
+    "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Dis",
+    "categories": "cs.LG, cs.AI, cs.CL",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15491v1",
+    "abs_url": "https://arxiv.org/abs/2612.15491v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+    "authors": "Xuyi Yang, Xiaohan Wang, Wenhao Zhang, Chenlong Wang, Ziyu Xu...",
+    "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-t",
+    "categories": "cs.CV",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15490v1",
+    "abs_url": "https://arxiv.org/abs/2612.15490v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+    "authors": "Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman, Alexei A. Efros...",
+    "summary": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent th",
+    "categories": "cs.CV",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15489v1",
+    "abs_url": "https://arxiv.org/abs/2612.15489v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "On the science of autonomous research and discovery I",
+    "authors": "Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada, Ethan Lake, Noam Levi...",
+    "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance o",
+    "categories": "cs.AI, cond-mat.dis-nn, cs.LG, cs.MA",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15488v1",
+    "abs_url": "https://arxiv.org/abs/2612.15488v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+    "authors": "Congrong Xu, Siyuan Bian, Jun Gao",
+    "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These a",
+    "categories": "cs.CV, cs.AI, cs.GR",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15487v1",
+    "abs_url": "https://arxiv.org/abs/2612.15487v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+    "authors": "Jisang Han, Pedro Vélez, Mehdi S. M. Sajjadi, Seungryong Kim, Thiemo Alldieck",
+    "summary": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ult",
+    "categories": "cs.CV",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15486v1",
+    "abs_url": "https://arxiv.org/abs/2612.15486v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+    "authors": "Yeji Choi, Paul Hyunbin Cho, Claire Kim, Jaewon Min, Jin Hyeon Kim...",
+    "summary": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, ei",
+    "categories": "cs.CV",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15485v1",
+    "abs_url": "https://arxiv.org/abs/2612.15485v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+    "authors": "Thao Nguyen, Viet Nguyen, Krishna Kumar Singh, Eli Shechtman, Alexei A. Efros...",
+    "summary": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights ",
+    "categories": "cs.CV",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15482v1",
+    "abs_url": "https://arxiv.org/abs/2612.15482v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+    "authors": "Nidhal Jegham, Chan Young Koh, Boris Gamazaychikov, Sasha Luccioni",
+    "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodo",
+    "categories": "cs.AI",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15475v1",
+    "abs_url": "https://arxiv.org/abs/2612.15475v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+    "authors": "Xvyuan Liu, Honglin Zhang, Zhiheng Zheng, Zhaolu Wang, Zhuohang Li...",
+    "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads",
+    "categories": "cs.RO, cs.LG",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15470v1",
+    "abs_url": "https://arxiv.org/abs/2612.15470v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+    "authors": "Yongjun He, Boran Han, Annan Yu, Yu Huang, Xiyuan Zhang...",
+    "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently",
+    "categories": "cs.LG, cs.DC",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15467v1",
+    "abs_url": "https://arxiv.org/abs/2612.15467v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+    "authors": "Hongzhou Lin, Mikhail Belkin",
+    "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recen",
+    "categories": "cs.AI, cs.LG",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15466v1",
+    "abs_url": "https://arxiv.org/abs/2612.15466v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+    "authors": "Haipeng Zhao, Shahira Abousamra, Meilong Xu, Aniruddha Ganguly, Michael L. Miller...",
+    "summary": "Deep learning has enabled large-scale cell segmentation and classification in hematoxylin and eosin (H&E) images. However, these models, particularly their cell classification performance, often degra",
+    "categories": "cs.CV",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15465v1",
+    "abs_url": "https://arxiv.org/abs/2612.15465v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+    "authors": "Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang, Jiaye Wu, Jun Myeong Choi...",
+    "summary": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators",
+    "categories": "cs.CV",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15464v1",
+    "abs_url": "https://arxiv.org/abs/2612.15464v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Performance Analysis of Deep Transfer Learning Model in Brain Tumor Classifications",
+    "authors": "Anannya Paul, Hajera Begum, Shafkat Kibria",
+    "summary": "Brain tumors cause many serious diseases nowadays. While implementation with convolutional neural networks and deep learning frameworks is a feasible approach for accurately managing the classificatio",
+    "categories": "cs.CV",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15460v1",
+    "abs_url": "https://arxiv.org/abs/2612.15460v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+    "authors": "Md Mizanur Rahaman Nayan, Azad J Naeemi",
+    "summary": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language mod",
+    "categories": "cs.LG, cs.AR",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15449v1",
+    "abs_url": "https://arxiv.org/abs/2612.15449v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+    "authors": "Weibo Gao, Xingyu Wu, Kay Chen Tan",
+    "summary": "Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems",
+    "categories": "cs.LG, cs.AI, cs.NE",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15448v1",
+    "abs_url": "https://arxiv.org/abs/2612.15448v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+    "authors": "Yuxiao Qu, David Acuna, Jan Kautz, Ruslan Salakhutdinov, Aviral Kumar",
+    "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an i",
+    "categories": "cs.AI, cs.CL, cs.LG",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15445v1",
+    "abs_url": "https://arxiv.org/abs/2612.15445v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Sketch First, Details Later: Reliability-Guided Self-Supervised Cross-View Geo-Localization",
+    "authors": "Hongrui Yin, Hongyang Zhang, Ziyi Wang, Man On Pun",
+    "summary": "Self-supervised cross-view geo-localization aims to learn cross-view representations without using paired training data. Existing synthesis-assisted methods leverage a synthetic view to initialize cro",
+    "categories": "cs.CV",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15437v1",
+    "abs_url": "https://arxiv.org/abs/2612.15437v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Can Language Models Learn from Failures Alone at Test Time?",
+    "authors": "Songtao Wang, Quang Hieu Pham, Xi Ye",
+    "summary": "Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-spe",
+    "categories": "cs.LG, cs.CL",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15433v1",
+    "abs_url": "https://arxiv.org/abs/2612.15433v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
+    "authors": "Yong-Hyun Park, Guande He, Jiatao Gu, Xun Huang",
+    "summary": "Few-step distillation of diffusion models is widely performed with distribution matching distillation (DMD), which achieves high visual quality at the cost of sample diversity. Recently, $π$-Flow has ",
+    "categories": "cs.CV, cs.LG",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15428v1",
+    "abs_url": "https://arxiv.org/abs/2612.15428v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+    "authors": "Melis Ocal, Alexander Timans, Putri A. van der Linden, Christian A. Naesseth, Eric Nalisnick...",
+    "summary": "3D reconstruction from images is a fundamentally ambiguous task. Ground-truth 3D representations are rarely available, and reconstructions are vulnerable to errors and uncertainties arising from multi",
+    "categories": "cs.CV, cs.LG, stat.ML",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15426v1",
+    "abs_url": "https://arxiv.org/abs/2612.15426v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "An Adaptive Multi-Agent Framework for Decentralized Bounding-Box Fusion in Object Detection",
+    "authors": "Alaa Daoud, Hiba Alqasir, Corentin Bunel, Maxime Gueriau",
+    "summary": "Object detection is a fundamental task in computer vision, with applications in autonomous driving, surveillance, and other perception-based systems. Object detectors generate numerous bounding box pr",
+    "categories": "cs.CV, cs.MA",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15425v1",
+    "abs_url": "https://arxiv.org/abs/2612.15425v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+    "authors": "Yuanhao Ban, Hengguang Zhou, Jiaqi Feng, Xiaohuan Pei, Justin Cui...",
+    "summary": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans,",
+    "categories": "cs.LG",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15424v1",
+    "abs_url": "https://arxiv.org/abs/2612.15424v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+    "authors": "Ethan Young, Guido Montúfar, Rishi Sonthalia",
+    "summary": "We analyze the feature matrix of a two-layer network in the proportional regime after one gradient step with weight decay, under both NTK and mean-field scaling, for Gaussian inputs whose covariance h",
+    "categories": "stat.ML, cs.AI, cs.LG",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15423v1",
+    "abs_url": "https://arxiv.org/abs/2612.15423v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "What Are Twenty Balanced Labels per Class Worth in Long-Tailed Recognition?",
+    "authors": "Thomas Gorges, Vincent Christlein",
+    "summary": "In long-tailed recognition, the benchmarks Places-LT and ImageNet-LT provide a class-balanced validation split of 20 images per class, 7,300 and 20,000 labels in total. The classifier-stage comparison",
+    "categories": "cs.CV",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15422v1",
+    "abs_url": "https://arxiv.org/abs/2612.15422v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "Geometry-Aware 3D Scene Graphs for Occlusion Reasoning in Agricultural Robotics",
+    "authors": "Aurora Rossi, Rohit Menon, Petra Mutzel, Maren Bennewitz",
+    "summary": "Robots that harvest or monitor fruits must consider the visibility of the fruits and occlusions caused by leaves. Although this problem has inherent geometric symmetries, existing learned models do no",
+    "categories": "cs.RO, cs.CV",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15420v1",
+    "abs_url": "https://arxiv.org/abs/2612.15420v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+    "authors": "Madhu Sudhan Rao Beesetty, Surbhi Sharma, Deepa Batlahalli Shivanna",
+    "summary": "Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames ",
+    "categories": "cs.CL, cs.AI",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15419v1",
+    "abs_url": "https://arxiv.org/abs/2612.15419v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning",
+    "authors": "Yixuan Wang, Yujie Tang, Guannan He",
+    "summary": "Numerical simulations represent physical quantities as spatial fields, whose analysis often requires retrieving values and comparing different locations or regions. Large language models (LLMs) offer ",
+    "categories": "cs.LG",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15417v1",
+    "abs_url": "https://arxiv.org/abs/2612.15417v1",
+    "date": "2026-12-10"
+  },
+  {
+    "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+    "authors": "Sourish Dey",
+    "summary": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questio",
+    "categories": "cs.LG, cs.AI",
+    "published": "2026-12-09",
+    "pdf_url": "https://arxiv.org/pdf/2612.15411v1",
+    "abs_url": "https://arxiv.org/abs/2612.15411v1",
+    "date": "2026-12-10"
+  }
+]
