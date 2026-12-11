@@ -1,0 +1,302 @@
+[
+  {
+    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "authors": "Junwei He, Hongbo Ma, Qinfeng Xiao, Jiakui Hu, Heyuan Li...",
+    "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead repr",
+    "upvotes": 95,
+    "url": "https://huggingface.co/papers/2612.17181",
+    "paper_url": "https://arxiv.org/abs/2612.17181",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "authors": "Liujia Ma, Yiming Hao, Jiewen Xiao, Yuantao Chen, Mutian Xu...",
+    "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, ge",
+    "upvotes": 84,
+    "url": "https://huggingface.co/papers/2612.14777",
+    "paper_url": "https://arxiv.org/abs/2612.14777",
+    "published_at": "2026-12-09",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "authors": "Fei Shen, Linrui Xu, Chuancheng Shi, Chenhang Cui, Yixin Xiang...",
+    "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual quest",
+    "upvotes": 80,
+    "url": "https://huggingface.co/papers/2612.17246",
+    "paper_url": "https://arxiv.org/abs/2612.17246",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "authors": "Ruiyang Si, Guodong Lv, Jiayu Huang, Haoqing Wang, Xiaoyi Zhang...",
+    "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-bas",
+    "upvotes": 47,
+    "url": "https://huggingface.co/papers/2612.17172",
+    "paper_url": "https://arxiv.org/abs/2612.17172",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+    "authors": "Zekai Zhang, Yanran Zhang, Shengming Yin, Kun Yan, Xiao Xu...",
+    "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit sema",
+    "upvotes": 39,
+    "url": "https://huggingface.co/papers/2612.15631",
+    "paper_url": "https://arxiv.org/abs/2612.15631",
+    "published_at": "2026-12-09",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+    "authors": "Weiyu Zhao, Haozhe Xie, Shuo Yang, Sizhe Zhao, Huan Wang...",
+    "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framew",
+    "upvotes": 33,
+    "url": "https://huggingface.co/papers/2612.16918",
+    "paper_url": "https://arxiv.org/abs/2612.16918",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+    "authors": "Sule Bai, Ximan Liu, Shi-Yu Tian, Guoqing Yang, Yong Liu...",
+    "summary": "Multimodal large language models are core infrastructure for online retail, powering visual search, shopping assistance, content moderation, and quality inspection. Real-world e-commerce requires both",
+    "upvotes": 30,
+    "url": "https://huggingface.co/papers/2612.16321",
+    "paper_url": "https://arxiv.org/abs/2612.16321",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+    "authors": "Xikai Liu, Chunyang Li, Yingxin Li, Kaiyu Jiang, Bin Wen...",
+    "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing metho",
+    "upvotes": 28,
+    "url": "https://huggingface.co/papers/2612.15230",
+    "paper_url": "https://arxiv.org/abs/2612.15230",
+    "published_at": "2026-12-09",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Can Coding Agents Build Search Engines?",
+    "authors": "Jianlyu Chen, Bingyu Yan, Haoran Jin, Niklas Muennighoff, Jianjin Zhang...",
+    "summary": "Can coding agents autonomously build effective and efficient search engines in real-world scenarios? To systematically investigate this question, we introduce Search-Engine Bench, the first benchmark ",
+    "upvotes": 28,
+    "url": "https://huggingface.co/papers/2612.16984",
+    "paper_url": "https://arxiv.org/abs/2612.16984",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+    "authors": "Hongyang Du, Yunfei Xie, Cheng Wan, Xiaoyan Cong, Shihang Gui...",
+    "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet",
+    "upvotes": 27,
+    "url": "https://huggingface.co/papers/2612.17346",
+    "paper_url": "https://arxiv.org/abs/2612.17346",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+    "authors": "Zetian Song, Yijin Wang, Qize Yu, Yue Chen, Minghua He...",
+    "summary": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained work",
+    "upvotes": 27,
+    "url": "https://huggingface.co/papers/2612.14377",
+    "paper_url": "https://arxiv.org/abs/2612.14377",
+    "published_at": "2026-12-09",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
+    "authors": "Honggyu An, Mungyeom Kim, Minkyeong Jeon, Jisang Han, Jaewoo Jung...",
+    "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existi",
+    "upvotes": 26,
+    "url": "https://huggingface.co/papers/2612.17335",
+    "paper_url": "https://arxiv.org/abs/2612.17335",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "H2-DETR: Hierarchical Hybrid Vision Transformer for Real-Time Object Detection",
+    "authors": "Longfei Liu, Yuting Li, Zhe Feng, Ke Ye, Shixiong Kai...",
+    "summary": "Distillation from large pretrained vision transformers (ViTs) has made compact ViT backbones competitive for real-time object detection. Yet among the real-time DETRs we compare, ViT-based models tend",
+    "upvotes": 23,
+    "url": "https://huggingface.co/papers/2612.14489",
+    "paper_url": "https://arxiv.org/abs/2612.14489",
+    "published_at": "2026-12-09",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+    "authors": "Daneul Kim, Masato Ishii, Akio Hayakawa, Takashi Shibuya, Jaesik Park...",
+    "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Edi",
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2612.16694",
+    "paper_url": "https://arxiv.org/abs/2612.16694",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "authors": "Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee, Kun-Ru Wu, Yu-Chee Tseng...",
+    "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events",
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2612.17336",
+    "paper_url": "https://arxiv.org/abs/2612.17336",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+    "authors": "Luchao Qi, Ishan Rajendrakumar Dave, Jui-Hsien Wang, Jiaye Wu, Jun Myeong Choi...",
+    "summary": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators",
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2612.15464",
+    "paper_url": "https://arxiv.org/abs/2612.15464",
+    "published_at": "2026-12-09",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "4K4World: Photorealistic Feed-Forward 3D Gaussian Splatting at 4K Resolution",
+    "authors": "Weiyi Xue, Jialiang Chen, Jiahao Lu, Yuanhao Su, Siqi Li...",
+    "summary": "Feed-forward 3D Gaussian Splatting enables fast novel view synthesis, but scaling to a high resolution, like 4K or 2K, remains costly in memory and computation. We present 4K4World, a framework that r",
+    "upvotes": 19,
+    "url": "https://huggingface.co/papers/2612.01299",
+    "paper_url": "https://arxiv.org/abs/2612.01299",
+    "published_at": "2026-12-01",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "StruC: Structured SVG Generation via Contour Latent Flow",
+    "authors": "Mingrui Zhao, Pengkai Zhu, Sunil Hadap, Seungbae Bang",
+    "summary": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned ",
+    "upvotes": 18,
+    "url": "https://huggingface.co/papers/2612.15910",
+    "paper_url": "https://arxiv.org/abs/2612.15910",
+    "published_at": "2026-12-09",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
+    "authors": "Xinyang Zhou, Zigeng Chen, Qi Li, Xinchao Wang",
+    "summary": "Continuous diffusion language models refine partially resolved token representations across denoising steps, but learning this generation mechanism typically requires substantial training. We present ",
+    "upvotes": 17,
+    "url": "https://huggingface.co/papers/2612.16310",
+    "paper_url": "https://arxiv.org/abs/2612.16310",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Real-Time VLAs with World Model Foresight",
+    "authors": "Kangye Ji, Lei Bai, Huanan Liu, Ye Li, Hanyun Cui...",
+    "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but e",
+    "upvotes": 16,
+    "url": "https://huggingface.co/papers/2612.17132",
+    "paper_url": "https://arxiv.org/abs/2612.17132",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "KTransformers-FineTune: Beyond Offload with Layout-Aware and Schedule-Optimized Heterogeneous MoE Fine-Tuning",
+    "authors": "Peilin Li, Xingxing Hao, Hongtao Chen, Weiyu Xie, Yaowei Zheng...",
+    "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and mem",
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2612.13730",
+    "paper_url": "https://arxiv.org/abs/2612.13730",
+    "published_at": "2026-08-11",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+    "authors": "Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless",
+    "summary": "Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint. This task becomes especially challenging when the recording cam",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2612.16424",
+    "paper_url": "https://arxiv.org/abs/2612.16424",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing",
+    "authors": "Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang, He Syu, Yi-Ruei Liu...",
+    "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit met",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.17345",
+    "paper_url": "https://arxiv.org/abs/2612.17345",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors",
+    "authors": "Woonho Ko, Minjun Kim, Hyun-kyu Ko, Younghyun Kim, Woojeong Baek...",
+    "summary": "Multi-agent video world models generate future observations for agents moving through a shared environment. A central challenge is maintaining scene consistency across agents, especially when generati",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.09618",
+    "paper_url": "https://arxiv.org/abs/2612.09618",
+    "published_at": "2026-12-06",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+    "authors": "Peiyuan Zhang, Qiuwei Ren, Xueying Li, Yibo Wang, Wenhui Jin...",
+    "summary": "Despite rapid progress in instruction-guided image editing, reliably executing complex edits remains challenging. Existing benchmarks offer only a fragmented view of editing complexity, failing to sys",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.16893",
+    "paper_url": "https://arxiv.org/abs/2612.16893",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Perdura: The Model Decides, the Runtime Keeps State",
+    "authors": "Haoyu Wang, Zhen Wang, Zhiyu Yang, Hanqing Wang, Kaichen Huang...",
+    "summary": "Language-model agents work inside a harness, the loop that builds the model's context and executes its actions. As models grow stronger, how much should the harness still do? Today it keeps a transcri",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.05288",
+    "paper_url": "https://arxiv.org/abs/2612.05288",
+    "published_at": "2026-12-03",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+    "authors": "Sangoh Kim, Jinhyeok Choi, Soojong Jeon, Youngjin Shin, Yoonchan Kim...",
+    "summary": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, rea",
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.16851",
+    "paper_url": "https://arxiv.org/abs/2612.16851",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "DONK: Multiplayer World Models with Generative World State",
+    "authors": "Guian Fang, Dongyue Lu, Shengju Qian, Xin Wang, Mike Zheng Shou",
+    "summary": "Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit i",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.17162",
+    "paper_url": "https://arxiv.org/abs/2612.17162",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "TokenBrush: Feed-Forward Gaussian Avatar Stylization via Token Modulation",
+    "authors": "Wangze Xu, Yifan Zhan, Yifei Liu, Junfeng Lyu, Xingye Hu...",
+    "summary": "As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence. Most existing 3D style transfer meth",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.13194",
+    "paper_url": "https://arxiv.org/abs/2612.13194",
+    "published_at": "2026-12-08",
+    "date": "2026-12-11"
+  },
+  {
+    "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+    "authors": "Jiaojiao Han, Zhenjie Wan, Xiujin Liu, Jinman Zhao, Minghao Guo...",
+    "summary": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a signifi",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.17119",
+    "paper_url": "https://arxiv.org/abs/2612.17119",
+    "published_at": "2026-12-10",
+    "date": "2026-12-11"
+  }
+]
