@@ -1,0 +1,302 @@
+[
+  {
+    "repo": "wrong-nebula/sculta",
+    "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+    "language": "Rust",
+    "stars": 22280,
+    "forks": 1731,
+    "created_at": "2026-12-02T18:09:07Z",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "larpcity/larp",
+    "description": "LarpCity main repository.",
+    "language": "HLSL",
+    "stars": 16622,
+    "forks": 2634,
+    "created_at": "2026-12-05T11:09:19Z",
+    "url": "https://github.com/larpcity/larp",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "tiann/iDroid",
+    "description": "Open an app. You're in iOS.",
+    "language": "C++",
+    "stars": 11015,
+    "forks": 1189,
+    "created_at": "2026-12-09T12:52:57Z",
+    "url": "https://github.com/tiann/iDroid",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "mxhm11cr/WSM",
+    "description": "Run macOS apps on Windows in their own windows. WSM manages the runtime, with Xcode, iOS Simulator, USB device forwarding and desktop integration. macOS 27 support is experimental.",
+    "language": "C++",
+    "stars": 7274,
+    "forks": 469,
+    "created_at": "2026-12-02T08:36:55Z",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "skuza-oss/vodka",
+    "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+    "language": "HLSL",
+    "stars": 7145,
+    "forks": 724,
+    "created_at": "2026-12-06T21:12:44Z",
+    "url": "https://github.com/skuza-oss/vodka",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "language": "JavaScript",
+    "stars": 6866,
+    "forks": 653,
+    "created_at": "2026-12-06T05:12:35Z",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "51bodila/all-uncensored-ai",
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "language": "Python",
+    "stars": 6079,
+    "forks": 619,
+    "created_at": "2026-12-10T16:25:28Z",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "RitOnchain/awesome-claude-trading",
+    "description": "Curated list of awesome Claude trading resources.",
+    "language": "Python",
+    "stars": 4495,
+    "forks": 665,
+    "created_at": "2026-12-08T10:52:45Z",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "openai/mcpfs",
+    "description": "MCP Filesystem Tools",
+    "language": "Rust",
+    "stars": 3886,
+    "forks": 218,
+    "created_at": "2026-12-01T22:52:12Z",
+    "url": "https://github.com/openai/mcpfs",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "51bodila/quant-trading-math",
+    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "language": "Python",
+    "stars": 3718,
+    "forks": 832,
+    "created_at": "2026-12-09T22:03:13Z",
+    "url": "https://github.com/51bodila/quant-trading-math",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "Covex-Code/covex-neuron",
+    "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+    "language": "Python",
+    "stars": 3473,
+    "forks": 1805,
+    "created_at": "2026-12-05T14:06:06Z",
+    "url": "https://github.com/Covex-Code/covex-neuron",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "ibelick/skills",
+    "description": "Making things with agents.",
+    "language": "Markdown",
+    "stars": 3121,
+    "forks": 130,
+    "created_at": "2026-11-30T08:15:42Z",
+    "url": "https://github.com/ibelick/skills",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "MiniMax-AI/MFlashKV",
+    "description": "",
+    "language": "C++",
+    "stars": 3120,
+    "forks": 316,
+    "created_at": "2026-12-05T06:13:39Z",
+    "url": "https://github.com/MiniMax-AI/MFlashKV",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "anshpay/simbox",
+    "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+    "language": "Python",
+    "stars": 3050,
+    "forks": 292,
+    "created_at": "2026-12-08T11:49:20Z",
+    "url": "https://github.com/anshpay/simbox",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "QwenLM/Qwen-SVG",
+    "description": "",
+    "language": "",
+    "stars": 3040,
+    "forks": 131,
+    "created_at": "2026-12-08T14:10:15Z",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "Misakago/langcore-live2d-studio",
+    "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+    "language": "TypeScript",
+    "stars": 3034,
+    "forks": 343,
+    "created_at": "2026-12-09T12:17:22Z",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "xikhar/pixelcore",
+    "description": "An Agent Skill for making pixel art games and animations",
+    "language": "JavaScript",
+    "stars": 2772,
+    "forks": 218,
+    "created_at": "2026-12-04T00:52:37Z",
+    "url": "https://github.com/xikhar/pixelcore",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "sai2fast/zword",
+    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "language": "Rust",
+    "stars": 2737,
+    "forks": 340,
+    "created_at": "2026-12-07T06:58:03Z",
+    "url": "https://github.com/sai2fast/zword",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "RitOnchain/awesome-free-ai-apis",
+    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+    "language": "Python",
+    "stars": 2668,
+    "forks": 324,
+    "created_at": "2026-12-10T15:21:20Z",
+    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "mrnote-ai/MRNote",
+    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+    "language": "TypeScript",
+    "stars": 2657,
+    "forks": 249,
+    "created_at": "2026-12-02T12:46:30Z",
+    "url": "https://github.com/mrnote-ai/MRNote",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "LumineResearch/Lumine2",
+    "description": "",
+    "language": "Python",
+    "stars": 2122,
+    "forks": 264,
+    "created_at": "2026-11-30T13:16:58Z",
+    "url": "https://github.com/LumineResearch/Lumine2",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "atomsprout/vphone-windows",
+    "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+    "language": "Swift",
+    "stars": 2107,
+    "forks": 241,
+    "created_at": "2026-12-06T02:37:02Z",
+    "url": "https://github.com/atomsprout/vphone-windows",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "QwinkleTee/fastsh",
+    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+    "language": "Rust",
+    "stars": 2103,
+    "forks": 135,
+    "created_at": "2026-12-06T10:15:16Z",
+    "url": "https://github.com/QwinkleTee/fastsh",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "luka0x12/Lyra",
+    "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+    "language": "Python",
+    "stars": 1974,
+    "forks": 248,
+    "created_at": "2026-12-02T20:52:39Z",
+    "url": "https://github.com/luka0x12/Lyra",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "paipiange/uncensored-nsfw-ai-zh",
+    "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "language": "HTML",
+    "stars": 1784,
+    "forks": 350,
+    "created_at": "2026-12-01T11:45:03Z",
+    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "ACE-Music/ACE-Music-V1-Flash",
+    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "language": "Python",
+    "stars": 1728,
+    "forks": 136,
+    "created_at": "2026-12-11T04:21:45Z",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "anomalyco/tear",
+    "description": "Deterministic simulation and model-based testing. Verify your code.",
+    "language": "TypeScript",
+    "stars": 1711,
+    "forks": 46,
+    "created_at": "2026-12-10T17:27:35Z",
+    "url": "https://github.com/anomalyco/tear",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "datawhalechina/how-agentic",
+    "description": "📚 《从零开始设计智能体》",
+    "language": "Python",
+    "stars": 1648,
+    "forks": 168,
+    "created_at": "2026-12-04T11:00:47Z",
+    "url": "https://github.com/datawhalechina/how-agentic",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "Futureppo/fuck_baidunetdisk",
+    "description": "去你妈的限速，百度网盘不限速下载！",
+    "language": "Go",
+    "stars": 1643,
+    "forks": 382,
+    "created_at": "2026-11-30T11:52:19Z",
+    "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+    "date": "2026-12-13"
+  },
+  {
+    "repo": "google-deepmind/formal-papers",
+    "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+    "language": "Lean",
+    "stars": 1605,
+    "forks": 188,
+    "created_at": "2026-12-04T17:14:54Z",
+    "url": "https://github.com/google-deepmind/formal-papers",
+    "date": "2026-12-13"
+  }
+]
