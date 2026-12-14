@@ -1,0 +1,302 @@
+[
+  {
+    "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+    "authors": "LingSante Team",
+    "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional j",
+    "upvotes": 109,
+    "url": "https://huggingface.co/papers/2612.16318",
+    "paper_url": "https://arxiv.org/abs/2612.16318",
+    "published_at": "2026-12-10",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "authors": "Peiyan Li, Tianyi Xia, Yunfan Lou, Yutao Wang, Xiyu Zhu...",
+    "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require ne",
+    "upvotes": 61,
+    "url": "https://huggingface.co/papers/2612.17072",
+    "paper_url": "https://arxiv.org/abs/2612.17072",
+    "published_at": "2026-12-11",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+    "authors": "Yixian Zhang, Yi Nie, Zuojun Li, Huanming Zhang, Jing Wei...",
+    "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose",
+    "upvotes": 50,
+    "url": "https://huggingface.co/papers/2612.18627",
+    "paper_url": "https://arxiv.org/abs/2612.18627",
+    "published_at": "2026-12-11",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+    "authors": "Hyeongmin Lee, Seonghu Jeon, Sunghwan Hong, Jaeyoon Jung, Suhwan Choi...",
+    "summary": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partn",
+    "upvotes": 38,
+    "url": "https://huggingface.co/papers/2612.17541",
+    "paper_url": "https://arxiv.org/abs/2612.17541",
+    "published_at": "2026-12-10",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+    "authors": "Weiyang Jin, Haoyu Wu, Songchun Zhang, Jun-hao Zhuang, Yaowei Li...",
+    "summary": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned vi",
+    "upvotes": 34,
+    "url": "https://huggingface.co/papers/2612.18985",
+    "paper_url": "https://arxiv.org/abs/2612.18985",
+    "published_at": "2026-12-11",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
+    "authors": "Daeun Lee, Minkyun Seo, Tiago Novello, Elisabetta Fedele, Jaesik Park...",
+    "summary": "Superquadric decomposition provides compact and interpretable representations of 3D objects. Recent works have explored superquadrics for jointly modeling the geometry and motion of articulated object",
+    "upvotes": 24,
+    "url": "https://huggingface.co/papers/2612.10413",
+    "paper_url": "https://arxiv.org/abs/2612.10413",
+    "published_at": "2026-12-07",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+    "authors": "Xuyi Yang, Xiaohan Wang, Wenhao Zhang, Chenlong Wang, Ziyu Xu...",
+    "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-t",
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2612.15490",
+    "paper_url": "https://arxiv.org/abs/2612.15490",
+    "published_at": "2026-12-09",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+    "authors": "Qing Zong, Yue Guo, Zecong Tang, Yisen Gao, Jiayu Liu...",
+    "summary": "World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions w",
+    "upvotes": 19,
+    "url": "https://huggingface.co/papers/2612.18226",
+    "paper_url": "https://arxiv.org/abs/2612.18226",
+    "published_at": "2026-12-11",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+    "authors": "Lucian Gu, Hugo Liu, Phoenix Yang, Qianjun Pan, Harold Liu...",
+    "summary": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open pr",
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2612.18769",
+    "paper_url": "https://arxiv.org/abs/2612.18769",
+    "published_at": "2026-12-11",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow",
+    "authors": "Hongcheng Gao, Yipeng Wei, Hongda Li, Xinyi Zhou, Jianwei Wen...",
+    "summary": "Large language models (LLMs) are adept at generating general-purpose code but struggle in semiconductor engineering, where programs must follow the interfaces and conventions of specific industrial so",
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2612.09384",
+    "paper_url": "https://arxiv.org/abs/2612.09384",
+    "published_at": "2026-12-06",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+    "authors": "Shengming Yin, Zhening Liu, Ningyuan Tang, Zekai Zhang, Yanran Zhang...",
+    "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capa",
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2612.18943",
+    "paper_url": "https://arxiv.org/abs/2612.18943",
+    "published_at": "2026-12-11",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+    "authors": "Tianle Liang, Chong Deng, Yifu Chen, Shengpeng Ji, Yijun Chen...",
+    "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speec",
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2612.18324",
+    "paper_url": "https://arxiv.org/abs/2612.18324",
+    "published_at": "2026-12-11",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation",
+    "authors": "Jiatong Si, Zhengyang Liang, Zhihan Zhang, Lizi Liao",
+    "summary": "Visual-token compression speeds up vision-language models, but the discarded tokens can hold evidence the model needs. Adapting the decoder to the retained tokens helps, yet supervised fine-tuning lea",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.16368",
+    "paper_url": "https://arxiv.org/abs/2612.16368",
+    "published_at": "2026-12-10",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+    "authors": "Yunze Liu, Jing Wang, Jin Cao, Haonan Ge, Wenkun He...",
+    "summary": "Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-tr",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.13193",
+    "paper_url": "https://arxiv.org/abs/2612.13193",
+    "published_at": "2026-12-08",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+    "authors": "Jusen Du, Yuyang Zhao, Yu Cheng, Song Han, Han Cai",
+    "summary": "Sparse attention accelerates video diffusion transformers by computing softmax attention on a small subset of key blocks, but the attention on the remaining blocks is either discarded or approximated ",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.16349",
+    "paper_url": "https://arxiv.org/abs/2612.16349",
+    "published_at": "2026-12-10",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+    "authors": "Yueming Pan, Xiaolong Sun, Tianci Bi, Yongjian Zhang, Jingwen Fu...",
+    "summary": "Discrete diffusion for visual generation offers a promising path toward unified multimodal modeling through its compatibility with language models and efficient parallel sampling. However, its image g",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.03282",
+    "paper_url": "https://arxiv.org/abs/2612.03282",
+    "published_at": "2026-12-02",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+    "authors": "Haowen Gao, Haoran Chen, Yuexiang Xie, Can Wang, Shasha Guo...",
+    "summary": "Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages. Existing evaluators focus lar",
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.12662",
+    "paper_url": "https://arxiv.org/abs/2612.12662",
+    "published_at": "2026-12-08",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems",
+    "authors": "Yicheng Tao, Yitian Wang, Haotian Liu, Hongteng Xu",
+    "summary": "While latent communication allows agents built on large language models to exchange hidden states or key-value caches instead of decoded text, its advantage over single-model inference and text commun",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.03355",
+    "paper_url": "https://arxiv.org/abs/2612.03355",
+    "published_at": "2026-12-02",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
+    "authors": "Hikari Otsuka, Daiki Chijiwa, Daichi Fujiki, Susumu Takeuchi, Masato Motomura",
+    "summary": "Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence length in autoregressive models. Since ",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.18631",
+    "paper_url": "https://arxiv.org/abs/2612.18631",
+    "published_at": "2026-12-11",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+    "authors": "Haowen Gao, Shasha Guo, Liang Pang, Haoran Chen, Zhaoyang Liu...",
+    "summary": "Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy's ability to generate successful tra",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.12533",
+    "paper_url": "https://arxiv.org/abs/2612.12533",
+    "published_at": "2026-12-08",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+    "authors": "Hengtao Wu, Zhanxun Liu, Ningkai Wu, Yifan Duan, Xie Chen",
+    "summary": "Real-time voice agents are evolving from pure conversation to performing tasks for users during interaction, making it essential to sustain natural dialogue while long-running tasks execute. Recent fr",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.14829",
+    "paper_url": "https://arxiv.org/abs/2612.14829",
+    "published_at": "2026-12-09",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+    "authors": "Sheng Yin, Rui Li, Jiabao Tang, Yingzhu Wang, Hanfang Liang...",
+    "summary": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing in",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.18396",
+    "paper_url": "https://arxiv.org/abs/2612.18396",
+    "published_at": "2026-12-11",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "MAGE: Metric Agentic Geometry Estimation using Accidental Rulers",
+    "authors": "Guangzhao He, Linyi Jin, Pratul P. Srinivasan, Hadar Averbuch-Elor, Wei-Chiu Ma...",
+    "summary": "Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.17342",
+    "paper_url": "https://arxiv.org/abs/2612.17342",
+    "published_at": "2026-12-10",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+    "authors": "Xi Fang, Chaozheng Huang",
+    "summary": "The growing use of AI agents in scientific literature analysis increases the need for optical chemical structure recognition (OCSR) that reliably converts molecular diagrams into machine-readable repr",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.18167",
+    "paper_url": "https://arxiv.org/abs/2612.18167",
+    "published_at": "2026-12-11",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+    "authors": "Haohan Yuan, Xi Niu, Zhen Tan, Depeng Xu, Haopeng Zhang",
+    "summary": "Two widely used approaches to automatic summarization evaluation are pre-trained language model (PLM)-based evaluators and prompted large language model (LLM) judges. The former are efficient but ofte",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.15773",
+    "paper_url": "https://arxiv.org/abs/2612.15773",
+    "published_at": "2026-12-09",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+    "authors": "Yichen Guo, Haowen Wang, Yixuan Zhang, Hengshen Chen, Lin William Cong...",
+    "summary": "We present ProbTraj for benchmarking and post-training probabilistic forecasters. ProbTraj-Bench pairs precisely defined events with forecast cutoffs, frozen evidence, and resolved outcomes, evaluatin",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.12443",
+    "paper_url": "https://arxiv.org/abs/2612.12443",
+    "published_at": "2026-12-08",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams",
+    "authors": "Dingcheng Zhen, Qian Qiao, Bo Hu, Tan Yu, Xinsheng Wang",
+    "summary": "We present Loxi-Edit, a 1.3B four-step autoregressive diffusion model that replaces a performer in live video with the character in a single reference image while preserving the motion and scene. A ke",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.12697",
+    "paper_url": "https://arxiv.org/abs/2612.12697",
+    "published_at": "2026-12-09",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "TRACER: Dual Evidence Modeling for Generalizable Image Forgery Detection",
+    "authors": "Shiyun Lang, Haisu Guan, Yuliang Liu",
+    "summary": "Recent advances in image generation and editing have led to increasingly diverse and realistic image forgeries, making reliable detection more challenging. However, existing forensic methods are typic",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.18922",
+    "paper_url": "https://arxiv.org/abs/2612.18922",
+    "published_at": "2026-12-11",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding",
+    "authors": "Deheng Zhang, Letian Shi, Sayan Deb Sarkar, Runyi Yang, Yuqian Fu...",
+    "summary": "Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the t",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.17323",
+    "paper_url": "https://arxiv.org/abs/2612.17323",
+    "published_at": "2026-12-10",
+    "date": "2026-12-14"
+  },
+  {
+    "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+    "authors": "William Watson, Nicole Cho, Chip Huyen, Brian Jabarian, Niloofar Mireshghallah",
+    "summary": "We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Secon",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.17741",
+    "paper_url": "https://arxiv.org/abs/2612.17741",
+    "published_at": "2026-12-10",
+    "date": "2026-12-14"
+  }
+]
