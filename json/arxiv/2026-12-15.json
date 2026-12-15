@@ -1,0 +1,302 @@
+[
+  {
+    "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+    "authors": "Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu, Qiayuan Liao, Koushil Sreenath",
+    "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid con",
+    "categories": "cs.RO, cs.LG, eess.SY",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22962v1",
+    "abs_url": "https://arxiv.org/abs/2612.22962v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+    "authors": "Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam",
+    "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), r",
+    "categories": "cs.LG, eess.SY, math.OC",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22960v1",
+    "abs_url": "https://arxiv.org/abs/2612.22960v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+    "authors": "Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang, Di Wu...",
+    "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-act",
+    "categories": "cs.RO, cs.AI, cs.CL",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22959v1",
+    "abs_url": "https://arxiv.org/abs/2612.22959v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+    "authors": "Bihe Zhao, Xun Wang, Franziska Boenisch, Adam Dziedzic",
+    "summary": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism ca",
+    "categories": "cs.LG",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22953v1",
+    "abs_url": "https://arxiv.org/abs/2612.22953v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+    "authors": "Arkan Kautsar, Shibo Jin",
+    "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-an",
+    "categories": "cs.CL, cs.AI",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22952v1",
+    "abs_url": "https://arxiv.org/abs/2612.22952v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "authors": "Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu...",
+    "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolvi",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22951v1",
+    "abs_url": "https://arxiv.org/abs/2612.22951v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+    "authors": "Jini Yang, Chenglin Cui, Seungryong Kim, Changjae Oh",
+    "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense ",
+    "categories": "cs.CV",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22942v1",
+    "abs_url": "https://arxiv.org/abs/2612.22942v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+    "authors": "Gabrielle Kaili-May Liu, Ben Bogin, Shawn Xu, Dror Marcus, Shruthi Prabhakara...",
+    "summary": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failur",
+    "categories": "cs.CL, cs.AI",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22939v1",
+    "abs_url": "https://arxiv.org/abs/2612.22939v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+    "authors": "Nengneng Yu, Peiqing Chen, Yuchen You, Sixian Xiong, Yibo Zhao...",
+    "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache o",
+    "categories": "cs.AI, cs.MA, cs.OS, cs.PF, cs.SE",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22935v1",
+    "abs_url": "https://arxiv.org/abs/2612.22935v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+    "authors": "Haoyan Yang, Sai Akhil Kogilathota, Xiang Li, Solha Park, Tianming Sha...",
+    "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-",
+    "categories": "cs.AI, cs.CL",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22933v1",
+    "abs_url": "https://arxiv.org/abs/2612.22933v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "The minimax regret of convex bandits on an interval",
+    "authors": "Andrew Gao, William Gao",
+    "summary": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret aga",
+    "categories": "cs.LG",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22929v1",
+    "abs_url": "https://arxiv.org/abs/2612.22929v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+    "authors": "Qi Wu, Tarasha Khurana, Deva Ramanan, Khiem Vuong",
+    "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for sca",
+    "categories": "cs.CV",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22925v1",
+    "abs_url": "https://arxiv.org/abs/2612.22925v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+    "authors": "Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni, Christian Richardt...",
+    "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction ",
+    "categories": "cs.CV",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22924v1",
+    "abs_url": "https://arxiv.org/abs/2612.22924v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+    "authors": "Kisung Shin, Chang-Hoon Jeong, Hanwool Sul, Byoung-Tak Zhang",
+    "summary": "Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight e",
+    "categories": "cs.LG, cs.AI",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22921v1",
+    "abs_url": "https://arxiv.org/abs/2612.22921v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+    "authors": "Wanying Dou, Linkai Peng, Zhixiang Wang, Ziliang Hong, Alexander Misharin...",
+    "summary": "Freezing a task-specific adapter does not guarantee unchanged predictions when shared parameters remain trainable. In shared-private parameter-efficient fine-tuning, later tasks can change shared LoRA",
+    "categories": "cs.LG",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22920v1",
+    "abs_url": "https://arxiv.org/abs/2612.22920v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "A System Identification Approach to Analyzing T-Wave Amplitude Heart Rate Adaptation: A Case Study in Myocardial Infarction Detection",
+    "authors": "Sajjad Karimi, Zuzana Koscova, Qiao Li, Gari D. Clifford, Viola Vaccarino...",
+    "summary": "Ventricular repolarization, reflected in the electrocardiogram (ECG) T wave, is sensitive to ischemia and arrhythmic risk, making T-wave amplitude (T-amp) and morphology potentially useful markers for",
+    "categories": "cs.LG, eess.SP",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22916v1",
+    "abs_url": "https://arxiv.org/abs/2612.22916v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "TorchTomo: Differentiable Scan Geometry for CT Self-Calibration and Motion Recovery",
+    "authors": "Mehmet Ozan Unal, Hasan Taşkın, Metin Ertas, Isa Yildirim",
+    "summary": "Computed tomography (CT) reconstruction assumes a known scan geometry, but a center-of-rotation offset or patient motion violates this assumption and produces double or blurred edges. Prior work deriv",
+    "categories": "eess.IV, cs.CV, cs.MS, physics.med-ph",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22915v1",
+    "abs_url": "https://arxiv.org/abs/2612.22915v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Automated discovery of quantum-enhanced telescopes",
+    "authors": "Sören Arlt, Mario Krenn, Xuemei Gu",
+    "summary": "Long-baseline interferometry collects light from spatially separated telescopes to achieve higher resolution than possible with a single telescope. At optical wavelengths, however, transmission losses",
+    "categories": "quant-ph, cs.AI",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22914v1",
+    "abs_url": "https://arxiv.org/abs/2612.22914v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+    "authors": "Hamed Amini, Shohreh Kasaei",
+    "summary": "Matching a preoperative human bone model with incomplete and noisy intraoperative points is an important task in computer-assisted orthopedic surgery. However, the similar shapes of long bones can mak",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22913v1",
+    "abs_url": "https://arxiv.org/abs/2612.22913v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Unified Weakly Modular Function Guarantees",
+    "authors": "Rares-Mihail Neagu, Sriram Pemmaraju, Bijaya Adhikari",
+    "summary": "Given a pool of unlabeled examples, which ones should we label together to maximize the information gained by a learning model? Given a large training dataset, which examples should we select so that ",
+    "categories": "cs.LG, cs.DS",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22912v1",
+    "abs_url": "https://arxiv.org/abs/2612.22912v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Adaptive Skyrmion Transport Through Disordered Pinning Landscapes Using Reinforcement Learning",
+    "authors": "Finn Boyer, Philipp Gessler, Ross Knapman, Karin Everschor-Sitte, Atreya Majumdar",
+    "summary": "Reliable transport of magnetic solitons such as skyrmions is hindered by material inhomogeneities that can pin or deflect their motion. Here, we demonstrate that reinforcement learning exploits the sk",
+    "categories": "cond-mat.dis-nn, cs.LG, physics.app-ph",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22908v1",
+    "abs_url": "https://arxiv.org/abs/2612.22908v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Spotlight-WAM: Interaction Grounding for Few-Shot Robot Manipulation",
+    "authors": "Shin-Fang Chng, Hanwen Yang, Zirui Wang, Huangying Zhan, Yi Xu",
+    "summary": "World-action models (WAMs), which jointly predict robot actions and future visual observations, have emerged as a promising approach to robot manipulation. Adapting them to a new robot embodiment or t",
+    "categories": "cs.RO, cs.CV",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22905v1",
+    "abs_url": "https://arxiv.org/abs/2612.22905v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Code-Switching Ability Emerges From Bilingual Pre-Training",
+    "authors": "Dries Rooryck, Sara Kangaslahti, Nihal V. Nayak, Wilka Carvalho, David Alvarez-Melis",
+    "summary": "Bilingual speakers routinely code-switch, alternating between languages within one utterance. Multilingual language models also display the ability to code-switch, despite mixed-language text making u",
+    "categories": "cs.CL",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22901v1",
+    "abs_url": "https://arxiv.org/abs/2612.22901v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+    "authors": "Loren Ashfield, Daniel Rupawalla",
+    "summary": "DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where components are placed and how they are connected affect how signals propagate, h",
+    "categories": "cs.AI",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22897v1",
+    "abs_url": "https://arxiv.org/abs/2612.22897v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Where Zero Coverage Stops Binding: Single-Shot Routing from 0.27B to 4.3B",
+    "authors": "Tarun Kumar Sharma",
+    "summary": "Routing among small language models is often motivated by the oracle gap: the accuracy a perfect per-query selector would gain over the best single model in a fixed pool. We ask what bounds that gain ",
+    "categories": "cs.LG",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22896v1",
+    "abs_url": "https://arxiv.org/abs/2612.22896v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "SeeNN Visualizer: A Holistic Way to Interpret Convolutional Neural Networks",
+    "authors": "Amina Izbassar, Luis Vitor Zerkowski",
+    "summary": "While numerous interpretability pipelines exist to demystify Convolutional Neural Networks (CNNs), they primarily focus on static, post-hoc explanations or class-specific feature visualizations. Conse",
+    "categories": "cs.HC, cs.CV",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22894v1",
+    "abs_url": "https://arxiv.org/abs/2612.22894v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "AE3-TL: Faster and More Exact Page-Level Table Extraction with a Real-Time Detection Transformer",
+    "authors": "Usman Khan",
+    "summary": "Page-level table extraction recovers every table on a document page, together with its grid structure, cell text, caption and footer. On PubTables-v2, our re-run of the previous best model's released ",
+    "categories": "cs.CV",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22892v1",
+    "abs_url": "https://arxiv.org/abs/2612.22892v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors",
+    "authors": "Kunjian Wang",
+    "summary": "Whether transformer language models genuinely acquire substructural invariants -- unrestricted structural use, affine use-at-most-once ownership, and linear use-exactly-once quantum resource conservat",
+    "categories": "cs.LG, cs.CL",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22881v1",
+    "abs_url": "https://arxiv.org/abs/2612.22881v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
+    "authors": "Daniel C. Friedman, Eamon Duede",
+    "summary": "As LLMs become more capable, researchers have turned to ``under-the-hood'' methods, using mechanistic interpretability techniques to test whether LLMs learn and maintain internal representations that ",
+    "categories": "cs.AI",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22864v1",
+    "abs_url": "https://arxiv.org/abs/2612.22864v1",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Reins: Agentic Autonomous Driving",
+    "authors": "Ellington Kirby, Elias Ramzi, Éloi Zablocki, Monika Wysoczanska, Amaia Cardiel...",
+    "summary": "Agents autonomously write software and run experiments, yet struggle to drive, a skill most humans learn in hours. We show that with a simple harness and access to tools, they drive competitively from",
+    "categories": "cs.RO, cs.CV",
+    "published": "2026-12-14",
+    "pdf_url": "https://arxiv.org/pdf/2612.22840v1",
+    "abs_url": "https://arxiv.org/abs/2612.22840v1",
+    "date": "2026-12-15"
+  }
+]

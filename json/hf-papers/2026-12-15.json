@@ -1,0 +1,302 @@
+[
+  {
+    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "authors": "Yixiong Chen, Yue Ma, Shujia Liang, Bo Liu, Yichen Feng...",
+    "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhy",
+    "upvotes": 92,
+    "url": "https://huggingface.co/papers/2612.18501",
+    "paper_url": "https://arxiv.org/abs/2612.18501",
+    "published_at": "2026-12-11",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "authors": "Dingkang Liang, Sifan Tu, Yilin Zhao, Luofei Tan, Xin Zhou...",
+    "summary": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing",
+    "upvotes": 68,
+    "url": "https://huggingface.co/papers/2612.19038",
+    "paper_url": "https://arxiv.org/abs/2612.19038",
+    "published_at": "2026-12-11",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "authors": "ZhiYuan Feng, Zhenhua Liu, Yu Deng, Jianfeng Xiang, Sicheng Xu...",
+    "summary": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions",
+    "upvotes": 43,
+    "url": "https://huggingface.co/papers/2612.21728",
+    "paper_url": "https://arxiv.org/abs/2612.21728",
+    "published_at": "2026-12-14",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+    "authors": "Xingsong Ye, Yongkun Du, Yuchen Su, Yanglin Huang, Zhixian Li...",
+    "summary": "Practical optical character recognition (OCR) should return both the text in an image and its location accurately and efficiently across scenes, documents, and languages. General vision-language model",
+    "upvotes": 36,
+    "url": "https://huggingface.co/papers/2612.19433",
+    "paper_url": "https://arxiv.org/abs/2612.19433",
+    "published_at": "2026-12-11",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+    "authors": "CAMEL-AI. org, Guohao Li, Wendong Fan, Ziyi Yang, Aznaur Aliev...",
+    "summary": "While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypot",
+    "upvotes": 34,
+    "url": "https://huggingface.co/papers/2612.18082",
+    "paper_url": "https://arxiv.org/abs/2612.18082",
+    "published_at": "2026-12-11",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+    "authors": "Zhengqing Yuan, Jiahao Li, Qin Zhang",
+    "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model traini",
+    "upvotes": 34,
+    "url": "https://huggingface.co/papers/2612.20313",
+    "paper_url": "https://arxiv.org/abs/2612.20313",
+    "published_at": "2026-12-12",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+    "authors": "Jini Yang, Chenglin Cui, Seungryong Kim, Changjae Oh",
+    "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense ",
+    "upvotes": 26,
+    "url": "https://huggingface.co/papers/2612.22942",
+    "paper_url": "https://arxiv.org/abs/2612.22942",
+    "published_at": "2026-12-14",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+    "authors": "Yanfei Zhang, Xu Lin, Gengsheng Li, Guanting Dong, Size Wu...",
+    "summary": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We int",
+    "upvotes": 26,
+    "url": "https://huggingface.co/papers/2612.20551",
+    "paper_url": "https://arxiv.org/abs/2612.20551",
+    "published_at": "2026-12-13",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+    "authors": "Hao Ai, Qi Cai, Jingwen Chen, Yang Chen, Chengmin Gao...",
+    "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1",
+    "upvotes": 25,
+    "url": "https://huggingface.co/papers/2612.22396",
+    "paper_url": "https://arxiv.org/abs/2612.22396",
+    "published_at": "2026-12-14",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+    "authors": "Kaichen He, Siyuan Cao, Zihao Wang, Yitao Liang, Zilong Zheng...",
+    "summary": "To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to ",
+    "upvotes": 23,
+    "url": "https://huggingface.co/papers/2612.18192",
+    "paper_url": "https://arxiv.org/abs/2612.18192",
+    "published_at": "2026-12-11",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+    "authors": "Tao Han, Haiyan Yin, Jie-Jing Shao",
+    "summary": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also m",
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2612.16507",
+    "paper_url": "https://arxiv.org/abs/2612.16507",
+    "published_at": "2026-12-10",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+    "authors": "Youngbeom Yoo, Seoung Wug Oh, Seon Joo Kim",
+    "summary": "Wearable assistants and embodied robots must answer spatial questions from continuous video streams, including questions about objects and places no longer in view. Processing the entire observation h",
+    "upvotes": 17,
+    "url": "https://huggingface.co/papers/2612.18693",
+    "paper_url": "https://arxiv.org/abs/2612.18693",
+    "published_at": "2026-12-11",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "authors": "Jieneng Chen, Ruihong Shen, Chengxin Qian, Evans Han, Haowen Zhou...",
+    "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the ",
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2612.17324",
+    "paper_url": "https://arxiv.org/abs/2612.17324",
+    "published_at": "2026-12-10",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+    "authors": "Zirui Wang, Shishir G. Patil, Han Zhang, Wen Ye, Shixing Yu...",
+    "summary": "Test-time scaling (TTS) methods are central to both LLM evaluation and post-training pipelines. They not only improve inference-time accuracy but also support rejection sampling and search- or verifie",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2612.21487",
+    "paper_url": "https://arxiv.org/abs/2612.21487",
+    "published_at": "2026-12-14",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+    "authors": "Yichuan Wang, Zhifei Li, Fangzhou Zhao, Jiacheng Zhu, Shuhua Yu...",
+    "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; ",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.21970",
+    "paper_url": "https://arxiv.org/abs/2612.21970",
+    "published_at": "2026-12-14",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing",
+    "authors": "Lovart Research, Haofan Wang, Song Wu, Tianyu Lao, Yichen Gong",
+    "summary": "In multi-turn video editing, each edited clip becomes the input to the next edit. Even when individual edits succeed, brightness loss, visual artifacts, and audio distortion can accumulate until the c",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.20174",
+    "paper_url": "https://arxiv.org/abs/2612.20174",
+    "published_at": "2026-12-12",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "BiSeek: Repurposing Generative Video--Language Models for Fine-Grained Perception",
+    "authors": "Deshui Miao, Wenzhao Gao, Xingsen Huang, Xin Li, Haijun Zhang...",
+    "summary": "Fine-grained video perception requires language understanding to be associated with specific times and regions. Generative video--language models provide semantic context through autoregressive respon",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.20721",
+    "paper_url": "https://arxiv.org/abs/2612.20721",
+    "published_at": "2026-12-13",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity",
+    "authors": "Sukmin Cho, Jihoon Kim, Seungjae Moon, Sangjin Choi, Youngjin Kwon",
+    "summary": "Looped language models (LoopLMs) iterate a weight-shared Transformer block across multiple loop steps per token, and adaptive-depth decoding varies that depth per request or per token. Existing LLM se",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.20507",
+    "paper_url": "https://arxiv.org/abs/2612.20507",
+    "published_at": "2026-12-13",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "EraseAnything: A Unified Video Eraser for Objects and Overlays",
+    "authors": "Deshui Miao, Yun Pei, Xingsen Huang, Haijun Zhang, Xin Li...",
+    "summary": "Removing a selected object can also require removing its shadow or reflection outside the mask, whereas an instruction to erase an overlay may leave its location entirely unspecified. We present Erase",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.20776",
+    "paper_url": "https://arxiv.org/abs/2612.20776",
+    "published_at": "2026-12-13",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Flux Learns to Write",
+    "authors": "Onkar Susladkar, Tushar Prakash, Kiet A. Nguyen, Adheesh Sunil Juvekar, Tianjiao Yu...",
+    "summary": "Multimodal Diffusion Transformers (MM-DiTs) jointly attend to image and text tokens, introducing image-to-text feedback and implicit visually grounded semantics, making them promising for unified unde",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.06439",
+    "paper_url": "https://arxiv.org/abs/2612.06439",
+    "published_at": "2026-12-03",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "PreMortem: Predicting the Payoff of Agentic Code Changes",
+    "authors": "Shrey Pandit, Yang Li, Yiran Zhao, Jiayu Wang, Shafiq Joty",
+    "summary": "Autonomous coding and research agents improve programs through iterative experimentation, yet most proposed changes fail to improve the target metric. We investigate whether LLM judges can predict the",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.21234",
+    "paper_url": "https://arxiv.org/abs/2612.21234",
+    "published_at": "2026-12-13",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+    "authors": "Yifei Li, Zhehao Yin, Jie Yan, Zhensu Sun",
+    "summary": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs tha",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.21946",
+    "paper_url": "https://arxiv.org/abs/2612.21946",
+    "published_at": "2026-12-14",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
+    "authors": "Shouwang Huang, Zihui Zhang, Jinxi Li, Hao Li, Yafei Yang...",
+    "summary": "World action models often struggle with synthesizing redundant pixels rather than modeling object physical dynamics. To address this, we introduce ScaleMore, a new framework that shifts the focus from",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.22658",
+    "paper_url": "https://arxiv.org/abs/2612.22658",
+    "published_at": "2026-12-14",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Valen-Decision-1.5 Technical Report",
+    "authors": "Valen-Team",
+    "summary": "Valen-Decision-1.5 is an open family of five fast, non-deliberative (System One) multimodal decision models (0.8B--27B). Given text, images, or video, the models return probabilities for predicates, c",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.19976",
+    "paper_url": "https://arxiv.org/abs/2612.19976",
+    "published_at": "2026-12-12",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Self-Shot In-Context Learning for Robot-Use Agents",
+    "authors": "Qihao Zhao, Zeyang Guan, Yangyu Huang, Yalun Dai, Lingao Xiao...",
+    "summary": "General-purpose foundation models can act as robot-use agents that control robots through in-context demonstrations without task-specific training. However, expert demonstrations must be collected for",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.20074",
+    "paper_url": "https://arxiv.org/abs/2612.20074",
+    "published_at": "2026-12-12",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Irodori-TTS v5 Technical Report",
+    "authors": "Chihiro Arata",
+    "summary": "We present Irodori-TTS v5, an open Japanese text-to-speech model. It is a diffusion transformer trained with flow matching that generates the continuous latents of an audio variational autoencoder (VA",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.20156",
+    "paper_url": "https://arxiv.org/abs/2612.20156",
+    "published_at": "2026-12-12",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Dragstrip: Measuring GPU Optimization by Coding Agents as Pass Rates Approach Saturation",
+    "authors": "Mingzhe Du, Anh Tuan Luu, Dong Huang, See-Kiong Ng",
+    "summary": "A high pass rate can hide large differences in the speed of generated GPU programs. We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. Its public grad",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.21036",
+    "paper_url": "https://arxiv.org/abs/2612.21036",
+    "published_at": "2026-12-13",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+    "authors": "Juan Diego Toscano, Qile Jiang, George Em Karniadakis",
+    "summary": "Partial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions. Obtaining PDE solutions from these for",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.22806",
+    "paper_url": "https://arxiv.org/abs/2612.22806",
+    "published_at": "2026-12-14",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "Continual Facial Deepfake Detection Using Relative Representations",
+    "authors": "Gianluca Giuliani, Niccolò Biondi, Andrea Ciamarra, Roberto Caldelli, Alberto Del Bimbo",
+    "summary": "Facial deepfake detection is increasingly challenged by the rapid emergence of new generative models, whose artifacts may differ substantially from those observed during training. While existing detec",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.18270",
+    "paper_url": "https://arxiv.org/abs/2612.18270",
+    "published_at": "2026-12-11",
+    "date": "2026-12-15"
+  },
+  {
+    "title": "SciSchema.org: A Multidisciplinary Collection of Schemas for Structured Scientific Process Descriptions",
+    "authors": "Jennifer D'Souza, Sameer Sadruddin, Anisa Rula, Ana Bossler, Andrés Fullana...",
+    "summary": "Scientific processes are often described in heterogeneous article discourse, with details needed for comparison, reproducibility, reuse, and automation dispersed across prose, tables, figures, protoco",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2607.27955",
+    "paper_url": "https://arxiv.org/abs/2607.27955",
+    "published_at": "2026-12-12",
+    "date": "2026-12-15"
+  }
+]
