@@ -1,0 +1,292 @@
+[
+  {
+    "title": "360°-JEPA: Latent Prediction Is All You Need",
+    "authors": "Yao Zhang, Shijie Lian, Bin Yu, Haishan Liu, Changti Wu...",
+    "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every vie",
+    "upvotes": 144,
+    "url": "https://huggingface.co/papers/2612.22573",
+    "paper_url": "https://arxiv.org/abs/2612.22573",
+    "published_at": "2026-12-14",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "authors": "Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu...",
+    "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolvi",
+    "upvotes": 54,
+    "url": "https://huggingface.co/papers/2612.22951",
+    "paper_url": "https://arxiv.org/abs/2612.22951",
+    "published_at": "2026-12-14",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+    "authors": "Yijing Chen, Shaojie Zhang, Kaipeng Huang, Wenhui Tan, Ruoceng Zhang...",
+    "summary": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams t",
+    "upvotes": 35,
+    "url": "https://huggingface.co/papers/2612.11004",
+    "paper_url": "https://arxiv.org/abs/2612.11004",
+    "published_at": "2026-12-15",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+    "authors": "Tianle Niu, Junjie Chen, Yuhang Han, Qinming Zhou, Delin Mao...",
+    "summary": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic",
+    "upvotes": 31,
+    "url": "https://huggingface.co/papers/2612.21257",
+    "paper_url": "https://arxiv.org/abs/2612.21257",
+    "published_at": "2026-12-14",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+    "authors": "Guangran Cheng, Youqing Fang, Xincong Hu, Lingkai Kong, Xintian Shen...",
+    "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and in",
+    "upvotes": 28,
+    "url": "https://huggingface.co/papers/2612.24800",
+    "paper_url": "https://arxiv.org/abs/2612.24800",
+    "published_at": "2026-12-15",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+    "authors": "Moyang Liu, Chen Gao, Yuhang Zheng, Yujie Zang, Qingda Hu...",
+    "summary": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, sha",
+    "upvotes": 27,
+    "url": "https://huggingface.co/papers/2612.13532",
+    "paper_url": "https://arxiv.org/abs/2612.13532",
+    "published_at": "2026-12-08",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Finding scientific opportunities for artificial intelligence",
+    "authors": "Zhongxiang Sun, Jiahao Zhao, Haolang Lu, Jiayuan Ding, Qi Li...",
+    "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Scien",
+    "upvotes": 16,
+    "url": "https://huggingface.co/papers/2612.23625",
+    "paper_url": "https://arxiv.org/abs/2612.23625",
+    "published_at": "2026-12-15",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+    "authors": "Yunsong Zhou, Kailin Li, Xiaosong Jia, Xuekun Jiang, Hangxu Liu...",
+    "summary": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for gene",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.24999",
+    "paper_url": "https://arxiv.org/abs/2612.24999",
+    "published_at": "2026-12-15",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+    "authors": "Sohyun An, Jieyu Lin, Anxhelo Diko, Ziyun Li, Vikas Natesh...",
+    "summary": "Vision-Language-Action (VLA) models benefit from complementary camera views that mitigate occlusions and limited visibility in robotic manipulation. However, conventional multi-view processing increas",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.15996",
+    "paper_url": "https://arxiv.org/abs/2612.15996",
+    "published_at": "2026-12-10",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+    "authors": "Kaichen Zhang, Wei Liu, Wei Huang, Peixian Chen, Weibo Gu...",
+    "summary": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictabilit",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.24502",
+    "paper_url": "https://arxiv.org/abs/2612.24502",
+    "published_at": "2026-12-15",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Delta-Softmax Attention: Unbounded Recall with Key-Selective Erasure and Constant-Memory Scaling",
+    "authors": "Ping Guo, Tiantian Zhang, Rui Zhang, Xiaotian Song, Xi Lin...",
+    "summary": "Long-context reasoning must keep persistent facts accessible while discarding overwritten states and closed drafts. Yet append-only attention grows memory linearly, fixed-size recurrences hit a strict",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.20844",
+    "paper_url": "https://arxiv.org/abs/2612.20844",
+    "published_at": "2026-12-13",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+    "authors": "Pingxin Ku, Runze Lv, Siyuan Chen, Jiahong Zhang, Irvine Lu...",
+    "summary": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with ",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.24835",
+    "paper_url": "https://arxiv.org/abs/2612.24835",
+    "published_at": "2026-12-15",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+    "authors": "Fanfan Liu, Youyang Yin, Mingxin Huang, Jinyue Chen, Xin Zhao...",
+    "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach deliv",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.24780",
+    "paper_url": "https://arxiv.org/abs/2612.24780",
+    "published_at": "2026-12-15",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Connecting the Dots: Turning Video Collections into Illustrated Learning Reports",
+    "authors": "Zhengyang Liang, Ming Li, Kun Zhu, Lizi Liao",
+    "summary": "Video understanding systems answer questions about individual videos and retrieve evidence across large collections. Learning from educational collections requires coherent, illustrated resources that",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.21700",
+    "paper_url": "https://arxiv.org/abs/2612.21700",
+    "published_at": "2026-12-14",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots",
+    "authors": "Karam Daaboul, Viktor Wiberg, Erik Wallin, Daniel Lindmark, Anna Johansson...",
+    "summary": "Robot learning for machines operating in complex physical environments requires simulation of coupled dynamics, contact, and material deformation. Integrating such models into learning environments, h",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.15111",
+    "paper_url": "https://arxiv.org/abs/2612.15111",
+    "published_at": "2026-12-09",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "From States to Transitions: Revisiting Representation Alignment in World-Action Models",
+    "authors": "Zhihao Xie, Yuanhao Wang, Jingxin Wang, Yuxin Cheng, Ziyang Ye...",
+    "summary": "World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the a",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.24271",
+    "paper_url": "https://arxiv.org/abs/2612.24271",
+    "published_at": "2026-12-15",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+    "authors": "Jingyi Liu, Ge-Peng Ji, Yulian Wu, Chong-Chong He, Salman Khan...",
+    "summary": "We present AstroWM, an astronomical world model for transient forecasting. We build a recursive update-predict loop conditioned on elapsed time (when to observe) and observing configuration (how to me",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.24370",
+    "paper_url": "https://arxiv.org/abs/2612.24370",
+    "published_at": "2026-12-14",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+    "authors": "Jiang Wu, Yutong Song, Hongbo Wang, Guanghe Cao, Jeff Lei Liang",
+    "summary": "Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.12933",
+    "paper_url": "https://arxiv.org/abs/2612.12933",
+    "published_at": "2026-12-08",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+    "authors": "Enhao Huang, Kaichun Hu, Yiming Li, Mengze Hong, Di Jiang...",
+    "summary": "Long-term memory has emerged as a critical component of LLM agents that work with users and with each other over weeks of interaction. However, existing agent memories rely on an implicit assumption t",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.24625",
+    "paper_url": "https://arxiv.org/abs/2612.24625",
+    "published_at": "2026-12-15",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+    "authors": "Enhao Huang, Nanjun Zhou, Yiming Li, Mengze Hong, Benying Tan...",
+    "summary": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse.",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.24280",
+    "paper_url": "https://arxiv.org/abs/2612.24280",
+    "published_at": "2026-12-15",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Looped Delta N-gram: Recitation as the Address of a Forward-Written N-gram Memory",
+    "authors": "Hao Wu",
+    "summary": "Delta N-gram (arXiv:2610.31125) showed that a language model can write new facts into a sparse N-gram table with forward passes alone while keeping backbone weights frozen; the challenge is reading a ",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.24932",
+    "paper_url": "https://arxiv.org/abs/2612.24932",
+    "published_at": "2026-12-15",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+    "authors": "Wenzhen Li, Haojian Huang, Chenxu Zhang, Xiaofang Wu, Pingrui Zhang...",
+    "summary": "In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time. Current world action models con",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.21000",
+    "paper_url": "https://arxiv.org/abs/2612.21000",
+    "published_at": "2026-12-13",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "UniBody: One Decoder Is Enough for Label-Free Acceleration of SAM 3D Body",
+    "authors": "Dara Varam, Taraneh Aminosharieh Najafi, David Atienza",
+    "summary": "Whole-body 3D human mesh recovery pipelines such as SAM~3D~Body have set a strong standard for accurate 3D reconstruction from a single image. Their accelerated successors have aimed at speeding up th",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.24195",
+    "paper_url": "https://arxiv.org/abs/2612.24195",
+    "published_at": "2026-12-15",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+    "authors": "Heyuan Li, Xiaoning Huang, Shujian Yu, Fan Yang, Xiao Cao...",
+    "summary": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximatel",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.07945",
+    "paper_url": "https://arxiv.org/abs/2612.07945",
+    "published_at": "2026-12-04",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Fish Audio Automatic Turn Detection Technical Report",
+    "authors": "Yifan Cheng, Shijia Liao, Jiahua Liu, Qingzheng Wang, Chang Zeng...",
+    "summary": "Natural spoken interaction with a voice agent requires knowing when to speak, wait, and yield the floor based on semantics, prosody, and conversational context. To enable this, we introduce Fish Audio",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.21921",
+    "paper_url": "https://arxiv.org/abs/2612.21921",
+    "published_at": "2026-12-14",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+    "authors": "Xu Lin, Zhifeng Shen, Weifu Fu, Jinlong Peng, Zixu Wang...",
+    "summary": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it us",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.20089",
+    "paper_url": "https://arxiv.org/abs/2612.20089",
+    "published_at": "2026-12-12",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "No More Engine Support Required: Turning Any PyTorch Model into Fast LLM Inference",
+    "authors": "Ting Sun, Yixuan Qiu, Yanru Li, Quzhe Huang, Miaolei Zhang...",
+    "summary": "Efficient inference is essential to both developing and deploying large language models (LLMs). However, existing inference engines rely on model-specific implementations that struggle to keep pace wi",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.18018",
+    "paper_url": "https://arxiv.org/abs/2612.18018",
+    "published_at": "2026-12-11",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "EgoShift: Bounding the Action-Only Shortcut in Egocentric Spatial Updating for Vision-Language Models",
+    "authors": "Faisal Ahmed, John Quarles, Kevin Desai",
+    "summary": "Robots and augmented-reality systems must track objects as their cameras move. A model may name an object correctly yet place it in the wrong direction after the camera turns. Recent benchmarks test t",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.20218",
+    "paper_url": "https://arxiv.org/abs/2612.20218",
+    "published_at": "2026-12-12",
+    "date": "2026-12-16"
+  },
+  {
+    "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
+    "authors": "Filip Wolf, Blaž Rolih, Luka Čehovin Zajc",
+    "summary": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching la",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.24482",
+    "paper_url": "https://arxiv.org/abs/2612.24482",
+    "published_at": "2026-12-15",
+    "date": "2026-12-16"
+  }
+]
