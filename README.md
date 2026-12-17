@@ -126,6 +126,7 @@ hf_papers:
 
 | Date | Count | Link |
 |------|-------|------|
+| 2026-12-17 | 12 | [Trending](md/github-trending/2026-12-17.md) |
 | 2026-12-16 | 12 | [Trending](md/github-trending/2026-12-16.md) |
 | 2026-12-15 | 11 | [Trending](md/github-trending/2026-12-15.md) |
 | 2026-12-14 | 13 | [Trending](md/github-trending/2026-12-14.md) |
@@ -230,6 +231,7 @@ hf_papers:
 
 | Date | Count | Link |
 |------|-------|------|
+| 2026-12-17 | 30 | [Hacker News](md/hacker-news/2026-12-17.md) |
 | 2026-12-16 | 29 | [Hacker News](md/hacker-news/2026-12-16.md) |
 | 2026-12-15 | 30 | [Hacker News](md/hacker-news/2026-12-15.md) |
 | 2026-12-14 | 29 | [Hacker News](md/hacker-news/2026-12-14.md) |
@@ -334,6 +336,7 @@ hf_papers:
 
 | Date | Count | Link |
 |------|-------|------|
+| 2026-12-17 | 30 | [HF Models](md/huggingface/2026-12-17.md) |
 | 2026-12-16 | 30 | [HF Models](md/huggingface/2026-12-16.md) |
 | 2026-12-15 | 30 | [HF Models](md/huggingface/2026-12-15.md) |
 | 2026-12-14 | 30 | [HF Models](md/huggingface/2026-12-14.md) |
@@ -438,6 +441,7 @@ hf_papers:
 
 | Date | Count | Link |
 |------|-------|------|
+| 2026-12-17 | 30 | [GitHub Stars](md/github-stars/2026-12-17.md) |
 | 2026-12-16 | 30 | [GitHub Stars](md/github-stars/2026-12-16.md) |
 | 2026-12-15 | 30 | [GitHub Stars](md/github-stars/2026-12-15.md) |
 | 2026-12-14 | 30 | [GitHub Stars](md/github-stars/2026-12-14.md) |
@@ -617,6 +621,7 @@ hf_papers:
 
 | Date | Count | Link |
 |------|-------|------|
+| 2026-12-17 | 30 | [arXiv](md/arxiv/2026-12-17.md) |
 | 2026-12-15 | 30 | [arXiv](md/arxiv/2026-12-15.md) |
 | 2026-12-14 | 30 | [arXiv](md/arxiv/2026-12-14.md) |
 | 2026-12-13 | 30 | [arXiv](md/arxiv/2026-12-13.md) |
@@ -715,6 +720,7 @@ hf_papers:
 
 | Date | Count | Link |
 |------|-------|------|
+| 2026-12-17 | 30 | [Dev.to](md/devto/2026-12-17.md) |
 | 2026-12-16 | 30 | [Dev.to](md/devto/2026-12-16.md) |
 | 2026-12-15 | 30 | [Dev.to](md/devto/2026-12-15.md) |
 | 2026-12-14 | 30 | [Dev.to](md/devto/2026-12-14.md) |
@@ -818,6 +824,7 @@ hf_papers:
 
 | Date | Count | Link |
 |------|-------|------|
+| 2026-12-17 | 25 | [Lobsters](md/lobsters/2026-12-17.md) |
 | 2026-12-16 | 25 | [Lobsters](md/lobsters/2026-12-16.md) |
 | 2026-12-15 | 25 | [Lobsters](md/lobsters/2026-12-15.md) |
 | 2026-12-14 | 25 | [Lobsters](md/lobsters/2026-12-14.md) |
@@ -921,6 +928,7 @@ hf_papers:
 
 | Date | Count | Link |
 |------|-------|------|
+| 2026-12-17 | 24 | [HF Papers](md/hf-papers/2026-12-17.md) |
 | 2026-12-16 | 29 | [HF Papers](md/hf-papers/2026-12-16.md) |
 | 2026-12-15 | 30 | [HF Papers](md/hf-papers/2026-12-15.md) |
 | 2026-12-14 | 30 | [HF Papers](md/hf-papers/2026-12-14.md) |

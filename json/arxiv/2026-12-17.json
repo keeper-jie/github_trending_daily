@@ -1,0 +1,302 @@
+[
+  {
+    "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+    "authors": "Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, Wei Peng...",
+    "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ",
+    "categories": "cs.CV, cs.AI, cs.MM",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27231v1",
+    "abs_url": "https://arxiv.org/abs/2612.27231v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+    "authors": "Xiuyu Yang, Haoyu Zhen, Yuncong Yang, Junyi Cao, Xueyang Yu...",
+    "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-",
+    "categories": "cs.RO, cs.CV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27229v1",
+    "abs_url": "https://arxiv.org/abs/2612.27229v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+    "authors": "Zhongxiao Cong, Alan Z. Song, Andrew Owens, Shubham Tulsiani",
+    "summary": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to ob",
+    "categories": "cs.CV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27228v1",
+    "abs_url": "https://arxiv.org/abs/2612.27228v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Sampling a Language Model by Perturbing Its Weights",
+    "authors": "Akshat Gupta, Alexander Lu, Janice May Lin, Marquita Ellis, Leshem Choshen...",
+    "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while",
+    "categories": "cs.AI, cs.CL",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27227v1",
+    "abs_url": "https://arxiv.org/abs/2612.27227v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+    "authors": "Tingyi Yang, Yinghua Zhou, Hao Gu, Hao Dong, Maulik Bhatt...",
+    "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receivin",
+    "categories": "cs.RO, cs.AI, cs.CV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27226v1",
+    "abs_url": "https://arxiv.org/abs/2612.27226v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "NanoRelive: Interactive Video Replay in Real Time",
+    "authors": "Yue Chen, Xingyu Chen, Kaicheng Yu, Gerard Pons-Moll, Yuliang Xiu",
+    "summary": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across ",
+    "categories": "cs.CV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27224v1",
+    "abs_url": "https://arxiv.org/abs/2612.27224v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+    "authors": "Or Tal, Yossi Adi",
+    "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems se",
+    "categories": "cs.SD, cs.LG",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27220v1",
+    "abs_url": "https://arxiv.org/abs/2612.27220v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+    "authors": "Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour...",
+    "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, howe",
+    "categories": "cs.CV, cs.LG",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27215v1",
+    "abs_url": "https://arxiv.org/abs/2612.27215v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+    "authors": "Mantas Mazeika, Addison J. Wu, Richard Ren, Matei Anghel, Zhengyang Shan...",
+    "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with",
+    "categories": "cs.LG, cs.AI, cs.CL, cs.CY",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27214v1",
+    "abs_url": "https://arxiv.org/abs/2612.27214v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+    "authors": "Ruirong Huang, Zhe Ou, Jienan Chen, Zihan Wang, Renjie Zhao",
+    "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so vi",
+    "categories": "cs.AI, cs.AR, cs.SE",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27211v1",
+    "abs_url": "https://arxiv.org/abs/2612.27211v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
+    "authors": "Jiacheng Cui, Xinyue Bi, Jiacheng Liu, Xiaohan Zhao, Zhiqiang Shen",
+    "summary": "Modern image generation relies on implicit visual representations by GANs, diffusion or autoregressive models, which synthesize pixels without explicit objects, lights or camera, so their output canno",
+    "categories": "cs.CV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27210v1",
+    "abs_url": "https://arxiv.org/abs/2612.27210v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+    "authors": "Anastasiia Lelekova, Alexandra Ovsyannikova, Anastasiia Leskova, Daniil Baryshev, Maksim Petukhov...",
+    "summary": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end",
+    "categories": "cs.CV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27206v1",
+    "abs_url": "https://arxiv.org/abs/2612.27206v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
+    "authors": "Tom Hickling, Justin Sirignano, Jonathan MacArt",
+    "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generati",
+    "categories": "physics.flu-dyn, cs.LG",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27198v1",
+    "abs_url": "https://arxiv.org/abs/2612.27198v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Perceptually Uniform Sliders for 3D Editing",
+    "authors": "David Serrano-Lozano, Duygu Ceylan, Yannick Hold-Geoffroy, Iliyan Georgiev, Javier Vazquez-Corral...",
+    "summary": "Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually u",
+    "categories": "cs.GR, cs.CV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27192v1",
+    "abs_url": "https://arxiv.org/abs/2612.27192v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+    "authors": "Renjitha Kulavil, Hari Prasad",
+    "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered duri",
+    "categories": "cs.CL, cs.AI, cs.LG",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27189v1",
+    "abs_url": "https://arxiv.org/abs/2612.27189v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance",
+    "authors": "Dong Han, Yong Li, Joachim Denzler",
+    "summary": "Facial Recognition (FR) technology is widely used in large-scale image retrieval systems, which allow users to upload facial photos and retrieve a vast amount of online contents related to that indivi",
+    "categories": "cs.CV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27171v1",
+    "abs_url": "https://arxiv.org/abs/2612.27171v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models",
+    "authors": "Haodong Li, Shaoteng Liu, Wei Huang, Tianyu Wang, Chongjian Ge...",
+    "summary": "Recent advances in world action models (WAMs) have reduced the time spent on future imagination at inference. Yet many of these methods still retain iterative action denoising, which is becoming a maj",
+    "categories": "cs.RO, cs.CV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27170v1",
+    "abs_url": "https://arxiv.org/abs/2612.27170v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+    "authors": "Jiaxing Wu, Wenqi Zhang, Yucheng Wang, Rui Lin, Guancheng Zhou...",
+    "summary": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts ",
+    "categories": "cs.CL",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27167v1",
+    "abs_url": "https://arxiv.org/abs/2612.27167v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking",
+    "authors": "Alexander Agroskin, Hilde Kühne",
+    "summary": "Discrete diffusion vision-language models (VLMs) have recently shown strong potential in vision-language understanding. However, during training, diffusion models receive a loss signal only for masked",
+    "categories": "cs.CV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27166v1",
+    "abs_url": "https://arxiv.org/abs/2612.27166v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Quantifying the Violin Channel of Minima to Assess Potential Length Reduction",
+    "authors": "Philémon Beghin, Anne-Emmanuelle Ceulemans, François Glineur",
+    "summary": "Historical instruments of the violin family have undergone various morphological modifications since the Baroque period. The most common are reductions in width and length, carried out to conform to d",
+    "categories": "cs.CV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27155v1",
+    "abs_url": "https://arxiv.org/abs/2612.27155v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "SSUP3R: Geometric 3D Vision That Surpasses Its Supervision",
+    "authors": "Junyu Xie, Tengda Han, Viorica Pătrăucean, Maks Ovsjanikov",
+    "summary": "We present a novel method for 3D reconstruction, which lifts image features into dense 3D pointmaps and two-view correspondences without relying on 3D ground truth, known camera intrinsics, or pre-tra",
+    "categories": "cs.CV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27153v1",
+    "abs_url": "https://arxiv.org/abs/2612.27153v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration",
+    "authors": "Aleix Francia Albert, Neil De La Fuente",
+    "summary": "Robust 3D point cloud registration spends much of its runtime building compatibility structures over large correspondence sets. When the correspondences are sorted by geometric consistency, many pairs",
+    "categories": "cs.CV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27150v1",
+    "abs_url": "https://arxiv.org/abs/2612.27150v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels",
+    "authors": "Jing Wang, Jie Shen, Amar Sra, Yiming Luo, Qiaomin Xie...",
+    "summary": "Medical researchers rely heavily on case reports for tracking rare diseases. These documents are the richest resources for applications such as finding early drug side effects, yet manual annotation o",
+    "categories": "cs.LG, cs.CL, stat.ML",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27149v1",
+    "abs_url": "https://arxiv.org/abs/2612.27149v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
+    "authors": "Mauricio Gonzalez-Soto",
+    "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to par",
+    "categories": "math.ST, cs.AI, stat.ME, stat.ML",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27143v1",
+    "abs_url": "https://arxiv.org/abs/2612.27143v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "PathMark: Structured Encoding and Two-Stage List Decoding for Multi-Bit LLM Watermarking",
+    "authors": "Yupeng Qiu, Han Fang, Ee-Chien Chang",
+    "summary": "Multi-bit watermarking enables source tracing of large language model (LLM) outputs. However, even a single bit error can lead to incorrect attribution. Reliable source tracing therefore requires accu",
+    "categories": "cs.CR, cs.CL",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27116v1",
+    "abs_url": "https://arxiv.org/abs/2612.27116v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+    "authors": "Xinkun Wang, Linjie Li, Jiawei Gu, Ranjay Krishna",
+    "summary": "Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external progr",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27115v1",
+    "abs_url": "https://arxiv.org/abs/2612.27115v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+    "authors": "Chengtai Li, Huiwen Chen, Jianfeng Ren, Ruibin Bai, Yitian Zhao...",
+    "summary": "Prevailing Abstract Visual Reasoning (AVR) benchmarks rely on single-step dependencies, often reducing to superficial pattern matching. To address this, we introduce Chain-of-Abstract Visual Reasoning",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27114v1",
+    "abs_url": "https://arxiv.org/abs/2612.27114v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Feature Selection for Trajectory Inference",
+    "authors": "Jing Wang, Jie Shen, Sayantan Kumar, Misaki Matsuura, Jeremy C. Weiss",
+    "summary": "Many high-stakes prediction problems produce an output that is not a single number but a trajectory, such as the recovery curve of a patient, the movement of the stock market, or the progression of th",
+    "categories": "cs.LG, stat.ML",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27113v1",
+    "abs_url": "https://arxiv.org/abs/2612.27113v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex",
+    "authors": "Gabriel D{í}az Ramos, Debshila Basu Mallick, Lorenzo Luzi, Richard G. Baraniuk",
+    "summary": "Synthesizing tabular data sets with structured columns (numerical and categorical) alongside free-text columns (unconstrained-length text) presents challenges in fidelity, privacy, and computational a",
+    "categories": "cs.LG, cs.CL",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27110v1",
+    "abs_url": "https://arxiv.org/abs/2612.27110v1",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
+    "authors": "Davis Marc Vigneault, Nina Maria Kerschbaumer, Charles Sillett, Gabriel Mistelbauer, Veit Sandfort...",
+    "summary": "Registration with implicit neural representations (INRs) has been extended from image pairs to image sequences; one such extension, Temporal-IDIR, conditions a single displacement-field network on tim",
+    "categories": "cs.CV, cs.AI, eess.IV",
+    "published": "2026-12-16",
+    "pdf_url": "https://arxiv.org/pdf/2612.27099v1",
+    "abs_url": "https://arxiv.org/abs/2612.27099v1",
+    "date": "2026-12-17"
+  }
+]

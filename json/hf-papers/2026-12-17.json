@@ -1,0 +1,242 @@
+[
+  {
+    "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+    "authors": "Yang Liu, Bo Wang, Enxi Wang, Luozhijie Jin, Yuqian Yao...",
+    "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communi",
+    "upvotes": 55,
+    "url": "https://huggingface.co/papers/2612.11568",
+    "paper_url": "https://arxiv.org/abs/2612.11568",
+    "published_at": "2026-12-07",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+    "authors": "Lionel Deng, Muyuan Lin, Jason Chen, Muyao Chen, Xiran Chen...",
+    "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from t",
+    "upvotes": 36,
+    "url": "https://huggingface.co/papers/2612.25958",
+    "paper_url": "https://arxiv.org/abs/2612.25958",
+    "published_at": "2026-12-16",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+    "authors": "Joowon Kim, Jung Hyun Lee, Joonsuk Park, Eunho Yang, Jeonghoon Kim",
+    "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so ",
+    "upvotes": 30,
+    "url": "https://huggingface.co/papers/2612.21769",
+    "paper_url": "https://arxiv.org/abs/2612.21769",
+    "published_at": "2026-12-15",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+    "authors": "Chaozhuo Li, Xin Yao, Yuhui Wang, Zihao Xiao, Zelong Yu...",
+    "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machin",
+    "upvotes": 25,
+    "url": "https://huggingface.co/papers/2612.21936",
+    "paper_url": "https://arxiv.org/abs/2612.21936",
+    "published_at": "2026-12-14",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+    "authors": "Ziyu Shan, Xiao Ma, Gaoyuan Wu, Dikai Liu, Yatian Pang...",
+    "summary": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our k",
+    "upvotes": 18,
+    "url": "https://huggingface.co/papers/2612.23913",
+    "paper_url": "https://arxiv.org/abs/2612.23913",
+    "published_at": "2026-12-15",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+    "authors": "Seohyun Lee, Dohwan Ko, Jihwan Park, Jinyoung Park, Sihyeon Kim...",
+    "summary": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is",
+    "upvotes": 18,
+    "url": "https://huggingface.co/papers/2612.26190",
+    "paper_url": "https://arxiv.org/abs/2612.26190",
+    "published_at": "2026-12-16",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+    "authors": "Tongxu Luo, Jiaxi Bi, Zilong Huang, Yuxuan Cheng, Chenglong Shi...",
+    "summary": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2612.26079",
+    "paper_url": "https://arxiv.org/abs/2612.26079",
+    "published_at": "2026-12-16",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+    "authors": "Yuhao Tan, Hanyun Jiang, Fangkai Yang, Yuan Yao, Taolue Chen...",
+    "summary": "Automated harness optimization improves agents by learning from trajectories and task feedback. Existing offline methods use reference answers to optimize harnesses for reuse on held-out tasks. Howeve",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2611.09218",
+    "paper_url": "https://arxiv.org/abs/2611.09218",
+    "published_at": "2026-12-14",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+    "authors": "Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng, Mengtian Li...",
+    "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, ",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.26709",
+    "paper_url": "https://arxiv.org/abs/2612.26709",
+    "published_at": "2026-12-16",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Grounding Dexterous World Action Models in Physical Representations",
+    "authors": "Chaojian Shi, Xulan Qiu, Hangxu Liu, Kaipeng Fang, Xuekun Jiang...",
+    "summary": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.24998",
+    "paper_url": "https://arxiv.org/abs/2612.24998",
+    "published_at": "2026-12-15",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+    "authors": "Cheng Wan, Yongsen Mao, Zhiyang Dou, Haiping Wang, Yiheng Zhang...",
+    "summary": "Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observation",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.10899",
+    "paper_url": "https://arxiv.org/abs/2612.10899",
+    "published_at": "2026-12-07",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+    "authors": "Shilong Zhang, Shoufa Chen, Yatai Ji, Hui Ding, Wei Peng...",
+    "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.27231",
+    "paper_url": "https://arxiv.org/abs/2612.27231",
+    "published_at": "2026-12-16",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+    "authors": "Chao Liu, Ying Shen, Shaowei Liu, Julius Berner, Amirmojtaba Sabour...",
+    "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, howe",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.27215",
+    "paper_url": "https://arxiv.org/abs/2612.27215",
+    "published_at": "2026-12-16",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+    "authors": "Tao Cheng, Xingxuan Li, Yuanhang Lei, Weiran Shi, Minghao Feng...",
+    "summary": "Multimodal novel-view synthesis aims to reconstruct a unified scene representation from images acquired by sensors with distinct image-formation characteristics. However, modality-dependent appearance",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.22300",
+    "paper_url": "https://arxiv.org/abs/2612.22300",
+    "published_at": "2026-12-14",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+    "authors": "Junwei Chen, Jinrui Zhang, Zhiyuan Qi, Lei Zhang",
+    "summary": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressi",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.26075",
+    "paper_url": "https://arxiv.org/abs/2612.26075",
+    "published_at": "2026-12-16",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "JevAgent: Bringing Decision Models into Agent Systems",
+    "authors": "Tao Zhang, Ziqi Zhang, Zongyang Ma, Kang Rong, Yuxin Yang...",
+    "summary": "Existing agent systems typically make decisions in a System 2-like manner, relying on Large Language Models to generate a chain of thought before predicting the next action, and the latency of sequent",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.26255",
+    "paper_url": "https://arxiv.org/abs/2612.26255",
+    "published_at": "2026-12-16",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+    "authors": "Siqi Zhu, Zhanyang Jin, Suozhi Huang, Jiaxuan You",
+    "summary": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token pr",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.25599",
+    "paper_url": "https://arxiv.org/abs/2612.25599",
+    "published_at": "2026-12-15",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+    "authors": "Zerui Yang, Quan Xue, Weikang Guo, Haolin Ruan, Chaorui Zhang...",
+    "summary": "A robot policy can solve a task and then undo its own work. Standard manipulation benchmarks hide this failure by ending an episode as soon as the simulator detects success. We disable this automatic ",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.19947",
+    "paper_url": "https://arxiv.org/abs/2612.19947",
+    "published_at": "2026-12-12",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+    "authors": "Chengzhi Liu, Zhuo Liu, Yichen Guo, Yanqing Liu, Yuxiang Lai...",
+    "summary": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harn",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.25663",
+    "paper_url": "https://arxiv.org/abs/2612.25663",
+    "published_at": "2026-12-16",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+    "authors": "Shuai Liu, Jiawei Gu, Li Siyao, Lingdong Kong, Jingkang Yang...",
+    "summary": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: wha",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.23105",
+    "paper_url": "https://arxiv.org/abs/2612.23105",
+    "published_at": "2026-12-14",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
+    "authors": "Arjhun Swaminathan, Alex Kreischer, Justin Szczepaniak, Joel Naoki Christoph",
+    "summary": "Compute thresholds are central to emerging AI regulations, yet training compute is largely estimated by the developers themselves. Risk-weighted compute permits are a proposed regulatory instrument mo",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.25838",
+    "paper_url": "https://arxiv.org/abs/2612.25838",
+    "published_at": "2026-12-16",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Residual Ordered Action Tokenization",
+    "authors": "Kai Zhao, Zhixing Yang, Qihua Wu, Yaying Lei, Pudu He...",
+    "summary": "Action tokenization is essential for autoregressive policies in vision-language-action (VLA) models, serving as the critical interface between continuous control and discrete token sequences in roboti",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.00919",
+    "paper_url": "https://arxiv.org/abs/2612.00919",
+    "published_at": "2026-12-07",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Concession Aversion: Why Skeptical Language Model Personas Reject True Claims",
+    "authors": "Petr Shipitsin",
+    "summary": "A skeptical persona can evade a true claim even when a linear readout predicts the truth label from its model's prompt state. We call the failure to acknowledge a correct viewer Concession Aversion. O",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.25095",
+    "paper_url": "https://arxiv.org/abs/2612.25095",
+    "published_at": "2026-12-08",
+    "date": "2026-12-17"
+  },
+  {
+    "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+    "authors": "Annah Augier, Arthur Chevalier, Benjamin Rey, Tony Tung",
+    "summary": "We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI ",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.26213",
+    "paper_url": "https://arxiv.org/abs/2612.26213",
+    "published_at": "2026-12-16",
+    "date": "2026-12-17"
+  }
+]
