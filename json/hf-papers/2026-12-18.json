@@ -1,0 +1,212 @@
+[
+  {
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "authors": "Jin Hyeon Kim, Seonghu Jeon, Hyunkoo Lee, Tongmin Kim, Junsu Kim...",
+    "summary": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and la",
+    "upvotes": 33,
+    "url": "https://huggingface.co/papers/2612.27404",
+    "paper_url": "https://arxiv.org/abs/2612.27404",
+    "published_at": "2026-12-16",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "PEAR-Go: Learning to Use Robots Efficiently",
+    "authors": "Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang",
+    "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitat",
+    "upvotes": 25,
+    "url": "https://huggingface.co/papers/2612.29072",
+    "paper_url": "https://arxiv.org/abs/2612.29072",
+    "published_at": "2026-12-17",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "authors": "Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li, Boxue Yang...",
+    "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Y",
+    "upvotes": 17,
+    "url": "https://huggingface.co/papers/2612.29238",
+    "paper_url": "https://arxiv.org/abs/2612.29238",
+    "published_at": "2026-12-17",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+    "authors": "Changhao Pan, Xueyi Pu, Yifu Chen, Ruiqi Li, Yu Zhang...",
+    "summary": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general au",
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2612.22854",
+    "paper_url": "https://arxiv.org/abs/2612.22854",
+    "published_at": "2026-12-14",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
+    "authors": "Yangyi Cao, Yuanhang Li, Lan Chen, Yiren Song, Qi Mao",
+    "summary": "Training-based instruction-guided video editing relies on paired supervision to learn the desired transformations while preserving unrelated content. However, existing data construction pipelines base",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2612.21694",
+    "paper_url": "https://arxiv.org/abs/2612.21694",
+    "published_at": "2026-12-14",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+    "authors": "Mu Huang, Yubin Hu, Liangjun Xing, Kerui Ren, Tao Lu...",
+    "summary": "Recent agentic manipulation systems pair pretrained robot policies with vision-language models (VLMs) for high-level planning and failure recovery. However, even with accurate planning, execution rema",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.24235",
+    "paper_url": "https://arxiv.org/abs/2612.24235",
+    "published_at": "2026-12-15",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+    "authors": "Shilong Zou, Qinghua Xing, Guoze Sun, Shilin Zhang, Zeyuan Ding...",
+    "summary": "Scaling embodied intelligence requires extensive interaction with the physical world, yet collecting robot experiences and repeatedly executing candidate behaviors in real environments remain costly. ",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.28983",
+    "paper_url": "https://arxiv.org/abs/2612.28983",
+    "published_at": "2026-12-17",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
+    "authors": "Sukmin Cho, Seungjae Lim, Sangjin Choi, Hyunsu Ye, Wooseok Gwak...",
+    "summary": "Test-time search improves an LLM's answers by running many units, each generating and judging a candidate step or solution, and aggregating completed solutions into a final answer. A larger search bud",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.28028",
+    "paper_url": "https://arxiv.org/abs/2612.28028",
+    "published_at": "2026-12-17",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+    "authors": "Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang, Linglin Jing...",
+    "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign differe",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.27713",
+    "paper_url": "https://arxiv.org/abs/2612.27713",
+    "published_at": "2026-12-17",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+    "authors": "Advait Gupta, Hasin Us Sami, Basak Guler, Hang Qiu, Srikanth Krishnamurthy...",
+    "summary": "Cooperative perception helps connected agents understand their surroundings by exchanging information from different viewpoints. Existing cooperative perception methods often optimize sharing for indi",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.29142",
+    "paper_url": "https://arxiv.org/abs/2612.29142",
+    "published_at": "2026-12-17",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+    "authors": "Amirhossein Dabiriaghdam, Amirhossein Abaskohi, Mir Rayat Imtiaz Hossain, Adyesha Singhdeo, Lele Wang...",
+    "summary": "Interactive dashboards are critical for data analysis in healthcare, business, and other domains. To collaborate effectively in this setting, however, an AI model must do more than understand what a d",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.17885",
+    "paper_url": "https://arxiv.org/abs/2612.17885",
+    "published_at": "2026-12-11",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "authors": "Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu, Yufan Deng...",
+    "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the ",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.29160",
+    "paper_url": "https://arxiv.org/abs/2612.29160",
+    "published_at": "2026-12-17",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Φ-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+    "authors": "Shuaiyang Xie, Jingyi Zhang, Yuxi Wang, He Guan, Xiuze Xia...",
+    "summary": "World Action Models (WAMs) have demonstrated the effectiveness of future scene prediction for robotic manipulation. However, existing WAMs predict either pixel-level futures or generic latent represen",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.06836",
+    "paper_url": "https://arxiv.org/abs/2612.06836",
+    "published_at": "2026-12-04",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+    "authors": "Zihan Ma, Taolin Zhang, Jiahao Wang, Shudong Liu, Jiashuai Liu...",
+    "summary": "Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learnin",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.29253",
+    "paper_url": "https://arxiv.org/abs/2612.29253",
+    "published_at": "2026-12-17",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+    "authors": "Runjia Qian, Yunhan Zhou, Fan Wu, Jiaxing Li, Fan Xie...",
+    "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these m",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.28590",
+    "paper_url": "https://arxiv.org/abs/2612.28590",
+    "published_at": "2026-12-17",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+    "authors": "Yuqing Yang, Wang Bill Zhu, Xinyue Cui, Ziyi Liu, Brihi Joshi...",
+    "summary": "Users who hand a task to an LLM-based agent often depend on its final message to learn how the work went. We ask whether this message discloses the agent's deviations, anything it does that the user w",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.21511",
+    "paper_url": "https://arxiv.org/abs/2612.21511",
+    "published_at": "2026-12-14",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+    "authors": "Chao Liu, Yinhan Zhang, Yi He, Yue Ma, Anyi Rao...",
+    "summary": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone. Existing training-free methods either run a large b",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.09152",
+    "paper_url": "https://arxiv.org/abs/2612.09152",
+    "published_at": "2026-12-05",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+    "authors": "Qin Zhao, Haobo Li, Yanhong Zeng, Xinyang Wang, Zeyu Lou...",
+    "summary": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet ",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.26425",
+    "paper_url": "https://arxiv.org/abs/2612.26425",
+    "published_at": "2026-12-16",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies",
+    "authors": "Haoyang Su",
+    "summary": "Research in artificial intelligence now moves faster than static surveys can capture. As tens of thousands of preprints appear each year, the bottleneck is no longer writing prose for a known topic. I",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.24627",
+    "paper_url": "https://arxiv.org/abs/2612.24627",
+    "published_at": "2026-12-15",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Remembering Is Not Being Right: Long-Horizon Agents Hold State but Do Not Check It",
+    "authors": "Haoyu Wang, Zhiyu Yang, Zhen Wang, Hanqing Wang, Kaichen Huang...",
+    "summary": "Language agents are now given work that runs far longer than one context window. Such work depends on state, what has been received, decided and promised so far, and agent systems hold it by compactin",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.11030",
+    "paper_url": "https://arxiv.org/abs/2612.11030",
+    "published_at": "2026-12-07",
+    "date": "2026-12-18"
+  },
+  {
+    "title": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+    "authors": "Jingliang Li, Daoyuan Zhu, Jindou Jia, Jiahua Dong, Tuo An...",
+    "summary": "Imitation learning has brought fine manipulation to multi-fingered robot hands, but every new object, scene, or task still calls for new teleoperated demonstrations and further training. Coding agents",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.14378",
+    "paper_url": "https://arxiv.org/abs/2612.14378",
+    "published_at": "2026-12-09",
+    "date": "2026-12-18"
+  }
+]
