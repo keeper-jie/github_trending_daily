@@ -1,0 +1,132 @@
+[
+  {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 352255,
+    "forks": 29869,
+    "today_stars": 1243,
+    "url": "https://github.com/mattpocock/skills",
+    "date": "2026-12-19"
+  },
+  {
+    "repo": "Leonxlnx/cinetic",
+    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "language": "TypeScript",
+    "stars": 4257,
+    "forks": 287,
+    "today_stars": 677,
+    "url": "https://github.com/Leonxlnx/cinetic",
+    "date": "2026-12-19"
+  },
+  {
+    "repo": "openai/plugins",
+    "description": "OpenAI Plugins",
+    "language": "JavaScript",
+    "stars": 12083,
+    "forks": 1417,
+    "today_stars": 1136,
+    "url": "https://github.com/openai/plugins",
+    "date": "2026-12-19"
+  },
+  {
+    "repo": "php/php-src",
+    "description": "The PHP Interpreter",
+    "language": "C",
+    "stars": 42005,
+    "forks": 8566,
+    "today_stars": 24,
+    "url": "https://github.com/php/php-src",
+    "date": "2026-12-19"
+  },
+  {
+    "repo": "google-gemini/gemini-skills",
+    "description": "Skills for the Gemini API, SDK and model/agent interactions",
+    "language": "Python",
+    "stars": 6666,
+    "forks": 683,
+    "today_stars": 718,
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "date": "2026-12-19"
+  },
+  {
+    "repo": "commaai/openpilot",
+    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "language": "Python",
+    "stars": 65900,
+    "forks": 11623,
+    "today_stars": 719,
+    "url": "https://github.com/commaai/openpilot",
+    "date": "2026-12-19"
+  },
+  {
+    "repo": "shanraisshan/claude-code-best-practice",
+    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "language": "HTML",
+    "stars": 73733,
+    "forks": 7155,
+    "today_stars": 1184,
+    "url": "https://github.com/shanraisshan/claude-code-best-practice",
+    "date": "2026-12-19"
+  },
+  {
+    "repo": "obra/superpowers",
+    "description": "An agentic skills framework & software development methodology that works.",
+    "language": "Shell",
+    "stars": 340530,
+    "forks": 30310,
+    "today_stars": 712,
+    "url": "https://github.com/obra/superpowers",
+    "date": "2026-12-19"
+  },
+  {
+    "repo": "unitycatalog/unitycatalog",
+    "description": "Open, Multi-modal Catalog for Data & AI",
+    "language": "Java",
+    "stars": 4097,
+    "forks": 761,
+    "today_stars": 68,
+    "url": "https://github.com/unitycatalog/unitycatalog",
+    "date": "2026-12-19"
+  },
+  {
+    "repo": "fastrepl/anarlog",
+    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "language": "Rust",
+    "stars": 10675,
+    "forks": 889,
+    "today_stars": 24,
+    "url": "https://github.com/fastrepl/anarlog",
+    "date": "2026-12-19"
+  },
+  {
+    "repo": "aquasecurity/trivy",
+    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "language": "Go",
+    "stars": 41148,
+    "forks": 1093,
+    "today_stars": 323,
+    "url": "https://github.com/aquasecurity/trivy",
+    "date": "2026-12-19"
+  },
+  {
+    "repo": "vllm-project/vllm-ascend",
+    "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "language": "Python",
+    "stars": 3528,
+    "forks": 3081,
+    "today_stars": 22,
+    "url": "https://github.com/vllm-project/vllm-ascend",
+    "date": "2026-12-19"
+  },
+  {
+    "repo": "NVIDIA/physicsnemo",
+    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+    "language": "Python",
+    "stars": 3870,
+    "forks": 894,
+    "today_stars": 38,
+    "url": "https://github.com/NVIDIA/physicsnemo",
+    "date": "2026-12-19"
+  }
+]

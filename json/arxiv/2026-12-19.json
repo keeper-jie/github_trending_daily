@@ -1,0 +1,302 @@
+[
+  {
+    "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+    "authors": "Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber, Bill Psomas, Simon Clematide...",
+    "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of di",
+    "categories": "cs.CL, cs.IR",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29450v1",
+    "abs_url": "https://arxiv.org/abs/2612.29450v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "AMoMo: The Future as a Query for World Motion Models",
+    "authors": "Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu, Binbin Huang, Anpei Chen",
+    "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass ",
+    "categories": "cs.CV",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29449v1",
+    "abs_url": "https://arxiv.org/abs/2612.29449v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+    "authors": "Connor Dunlop, Pinar Yanardag",
+    "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient v",
+    "categories": "cs.CV",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29448v1",
+    "abs_url": "https://arxiv.org/abs/2612.29448v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+    "authors": "Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer, Salman Khan, Fahad Khan",
+    "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We s",
+    "categories": "cs.CV, cs.LG",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29447v1",
+    "abs_url": "https://arxiv.org/abs/2612.29447v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+    "authors": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad Haris Khan, Salman Khan...",
+    "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29444v1",
+    "abs_url": "https://arxiv.org/abs/2612.29444v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+    "authors": "Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar Hayat, Fatih Porikli...",
+    "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events",
+    "categories": "cs.CV",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29445v1",
+    "abs_url": "https://arxiv.org/abs/2612.29445v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+    "authors": "Ritesh Thawkar, Sara Ghaboura, Omkar Thawakar, Salman Khan, Fahad Shahbaz Khan...",
+    "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input",
+    "categories": "cs.CV",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29446v1",
+    "abs_url": "https://arxiv.org/abs/2612.29446v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+    "authors": "Jameel Hassan, Vishal M. Patel",
+    "summary": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance var",
+    "categories": "cs.CV",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29443v1",
+    "abs_url": "https://arxiv.org/abs/2612.29443v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+    "authors": "Xin Zhou, Zongchuang Zhao, Zhibo Yang, Zhaohai Li, Dingkang Liang...",
+    "summary": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static",
+    "categories": "cs.CV",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29442v1",
+    "abs_url": "https://arxiv.org/abs/2612.29442v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+    "authors": "Yiwei Lyu, Stefano Ambrogio, Ziyun Li, Anxhelo Diko, Honglak Lee...",
+    "summary": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, li",
+    "categories": "cs.CV, cs.RO",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29441v1",
+    "abs_url": "https://arxiv.org/abs/2612.29441v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Joint Discrete Diffusion",
+    "authors": "Andreas Bjerregaard, Ole Winther",
+    "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra",
+    "categories": "cs.LG, cs.AI, cs.CL",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29437v1",
+    "abs_url": "https://arxiv.org/abs/2612.29437v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+    "authors": "Zehao Chen, Guojun Liu",
+    "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two",
+    "categories": "cs.CV, cs.LG",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29435v1",
+    "abs_url": "https://arxiv.org/abs/2612.29435v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Hybrid Analytic Differentiability for Physics Simulation",
+    "authors": "Eliot Xing, Eric Heiden, Miles Macklin",
+    "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable ",
+    "categories": "cs.RO, cs.LG",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29429v1",
+    "abs_url": "https://arxiv.org/abs/2612.29429v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+    "authors": "Qingle Liu, Chunyu Liu, Wenyi Li, Deyao Hong, Yong Yan...",
+    "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, ho",
+    "categories": "cs.AI",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29424v1",
+    "abs_url": "https://arxiv.org/abs/2612.29424v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+    "authors": "Tommaso Galliena, Austin T. Wang, Angel X. Chang",
+    "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather",
+    "categories": "cs.CV, cs.AI, cs.CL",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29421v1",
+    "abs_url": "https://arxiv.org/abs/2612.29421v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+    "authors": "Shubham Patle, Muhammad Zaigham Zaheer, Salman Khan",
+    "summary": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a",
+    "categories": "cs.CV",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29418v1",
+    "abs_url": "https://arxiv.org/abs/2612.29418v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Executable annotations of SAE features",
+    "authors": "Aditya N. Singh",
+    "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at na",
+    "categories": "cs.LG, cs.AI, cs.CL",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29416v1",
+    "abs_url": "https://arxiv.org/abs/2612.29416v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+    "authors": "Jungwon Choi, Saehoon Kim, Byungseok Roh, Juho Lee",
+    "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during si",
+    "categories": "cs.CL, cs.LG, cs.SD",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29415v1",
+    "abs_url": "https://arxiv.org/abs/2612.29415v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "CrowdDirector: Controllable Multi-Human Motion Generation via Sparse Social Coordination",
+    "authors": "Yiming Huang, Wojciech Zielonka, Siwei Zhang, Alexander Richard, Michael Zollhöfer...",
+    "summary": "Generating multi-person motion requires modeling both individual behavior and group-level social coordination. Existing methods either compose pairwise interactions, limiting global coordination, or j",
+    "categories": "cs.CV",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29413v1",
+    "abs_url": "https://arxiv.org/abs/2612.29413v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+    "authors": "Tian Gao, Zhengxu Yan, Anubha Mahajan, Rohan Tan Bhowmik, Joey Hejna...",
+    "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remain",
+    "categories": "cs.RO, cs.AI",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29411v1",
+    "abs_url": "https://arxiv.org/abs/2612.29411v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+    "authors": "Arnav Mantro, Leslie Barrett",
+    "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is",
+    "categories": "cs.CL, cs.AI",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29410v1",
+    "abs_url": "https://arxiv.org/abs/2612.29410v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+    "authors": "Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid, Ankan Deria, Diaa Addeen Abuhani...",
+    "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study auton",
+    "categories": "cs.CV",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29408v1",
+    "abs_url": "https://arxiv.org/abs/2612.29408v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+    "authors": "Benito van der Zander, Esfandiar Mohammadi, Maciej Liśkiewicz",
+    "summary": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not nec",
+    "categories": "cs.AI, cs.DS, cs.LG, stat.ML",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29405v1",
+    "abs_url": "https://arxiv.org/abs/2612.29405v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+    "authors": "Subrata Ashe, Thomas Rochman, Naren Nallapareddy, Adhithya Ravichandran",
+    "summary": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every late",
+    "categories": "cs.AI, cs.LG",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29403v1",
+    "abs_url": "https://arxiv.org/abs/2612.29403v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+    "authors": "Soroosh Tayebi Arasteh, Andreas Maier, Daniel Truhn",
+    "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a tea",
+    "categories": "cs.CL, cs.AI, cs.LG",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29399v1",
+    "abs_url": "https://arxiv.org/abs/2612.29399v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+    "authors": "Matthew Gombolay",
+    "summary": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human",
+    "categories": "cs.AI, cs.HC, cs.LG, cs.MA",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29398v1",
+    "abs_url": "https://arxiv.org/abs/2612.29398v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "EVidRL: Efficient Long-Video Reinforcement Learning through Cross-Stage Execution Orchestration",
+    "authors": "Fanzhe Yan, An Wang, Hankun Dai, Ming Hu, Jiaqi Yu...",
+    "summary": "Long-video reinforcement learning (RL) is essential for advancing the visual understanding capabilities of vision-language models in tasks such as movie comprehension and video question answering. How",
+    "categories": "cs.LG, cs.CV",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29397v1",
+    "abs_url": "https://arxiv.org/abs/2612.29397v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+    "authors": "Sebastian Benthall",
+    "summary": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to ",
+    "categories": "cs.AI",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29395v1",
+    "abs_url": "https://arxiv.org/abs/2612.29395v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Benchmarking Embodied Fluid Intelligence",
+    "authors": "Boyang Deng, Carl Vondrick, Raja Giryes, Santhosh Kumar Ramakrishnan, Kevin Chen...",
+    "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional e",
+    "categories": "cs.AI, cs.CV",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29393v1",
+    "abs_url": "https://arxiv.org/abs/2612.29393v1",
+    "date": "2026-12-19"
+  },
+  {
+    "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+    "authors": "Sai T. Reddy, Evangelos Stamkopoulos, Théo Schifferli, Thomas Bikias",
+    "summary": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucina",
+    "categories": "cs.AI, q-bio.BM",
+    "published": "2026-12-17",
+    "pdf_url": "https://arxiv.org/pdf/2612.29391v1",
+    "abs_url": "https://arxiv.org/abs/2612.29391v1",
+    "date": "2026-12-19"
+  }
+]
