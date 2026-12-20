@@ -1,0 +1,302 @@
+[
+  {
+    "repo": "walidboulanouar/freefall",
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "language": "Python",
+    "stars": 34324,
+    "forks": 5864,
+    "created_at": "2026-12-15T00:03:35Z",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "anthropics/rattle",
+    "description": "",
+    "language": "Rust",
+    "stars": 21941,
+    "forks": 1567,
+    "created_at": "2026-12-17T15:10:54Z",
+    "url": "https://github.com/anthropics/rattle",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "tiann/iDroid",
+    "description": "Open an app. You're in iOS.",
+    "language": "C++",
+    "stars": 17210,
+    "forks": 1958,
+    "created_at": "2026-12-09T12:52:57Z",
+    "url": "https://github.com/tiann/iDroid",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "51bodila/all-uncensored-ai",
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "language": "Python",
+    "stars": 8162,
+    "forks": 880,
+    "created_at": "2026-12-10T16:25:28Z",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "saadkamal/opensky",
+    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+    "language": "JavaScript",
+    "stars": 6275,
+    "forks": 900,
+    "created_at": "2026-12-14T22:23:08Z",
+    "url": "https://github.com/saadkamal/opensky",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "jonathanmuller/NoModem",
+    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "language": "C",
+    "stars": 6013,
+    "forks": 710,
+    "created_at": "2026-12-17T08:51:46Z",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "ACE-Music/ACE-Music-V1-Flash",
+    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+    "language": "Python",
+    "stars": 5809,
+    "forks": 312,
+    "created_at": "2026-12-11T04:21:45Z",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "RitOnchain/awesome-claude-trading",
+    "description": "Curated list of awesome Claude trading resources.",
+    "language": "Python",
+    "stars": 4736,
+    "forks": 705,
+    "created_at": "2026-12-08T10:52:45Z",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "azakhary/humanoit",
+    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+    "language": "JavaScript",
+    "stars": 4415,
+    "forks": 670,
+    "created_at": "2026-12-15T16:09:30Z",
+    "url": "https://github.com/azakhary/humanoit",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "51bodila/quant-trading-math",
+    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "language": "Python",
+    "stars": 4110,
+    "forks": 893,
+    "created_at": "2026-12-09T22:03:13Z",
+    "url": "https://github.com/51bodila/quant-trading-math",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "lymvista/DeskDive",
+    "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+    "language": "Rust",
+    "stars": 4104,
+    "forks": 448,
+    "created_at": "2026-12-15T09:45:49Z",
+    "url": "https://github.com/lymvista/DeskDive",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "Misakago/langcore-live2d-studio",
+    "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+    "language": "TypeScript",
+    "stars": 3729,
+    "forks": 429,
+    "created_at": "2026-12-09T12:17:22Z",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "sai2fast/zword",
+    "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "language": "Rust",
+    "stars": 3725,
+    "forks": 448,
+    "created_at": "2026-12-07T06:58:03Z",
+    "url": "https://github.com/sai2fast/zword",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "anshpay/simbox",
+    "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+    "language": "Python",
+    "stars": 3707,
+    "forks": 340,
+    "created_at": "2026-12-08T11:49:20Z",
+    "url": "https://github.com/anshpay/simbox",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "the-shop/mitnc",
+    "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+    "language": "",
+    "stars": 3686,
+    "forks": 95,
+    "created_at": "2026-12-19T13:24:49Z",
+    "url": "https://github.com/the-shop/mitnc",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "QwenLM/Qwen-SVG",
+    "description": "",
+    "language": "",
+    "stars": 3521,
+    "forks": 150,
+    "created_at": "2026-12-08T14:10:15Z",
+    "url": "https://github.com/QwenLM/Qwen-SVG",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "RitOnchain/awesome-free-ai-apis",
+    "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+    "language": "Python",
+    "stars": 3249,
+    "forks": 392,
+    "created_at": "2026-12-10T15:21:20Z",
+    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "anomalyco/blood",
+    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+    "language": "",
+    "stars": 2587,
+    "forks": 33,
+    "created_at": "2026-12-12T01:26:58Z",
+    "url": "https://github.com/anomalyco/blood",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "lostfnm/hotd0g",
+    "description": "",
+    "language": "Objective-C",
+    "stars": 2406,
+    "forks": 433,
+    "created_at": "2026-12-11T20:58:48Z",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "petergpt/cpp-3d-styles",
+    "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+    "language": "C++",
+    "stars": 2362,
+    "forks": 318,
+    "created_at": "2026-12-11T16:31:45Z",
+    "url": "https://github.com/petergpt/cpp-3d-styles",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "SirilLM/siri-llm",
+    "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+    "language": "JavaScript",
+    "stars": 2296,
+    "forks": 277,
+    "created_at": "2026-12-16T14:01:50Z",
+    "url": "https://github.com/SirilLM/siri-llm",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "erkamyaman/sleepytoken",
+    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "language": "Rust",
+    "stars": 2283,
+    "forks": 217,
+    "created_at": "2026-12-08T11:07:44Z",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "future-agi/omega",
+    "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+    "language": "TypeScript",
+    "stars": 2239,
+    "forks": 74,
+    "created_at": "2026-12-10T07:24:56Z",
+    "url": "https://github.com/future-agi/omega",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "anomalyco/tear",
+    "description": "Deterministic simulation and model-based testing. Verify your code.",
+    "language": "TypeScript",
+    "stars": 2143,
+    "forks": 65,
+    "created_at": "2026-12-10T17:27:35Z",
+    "url": "https://github.com/anomalyco/tear",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "shengshu-ai/Vidu-S3",
+    "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+    "language": "Python",
+    "stars": 1872,
+    "forks": 249,
+    "created_at": "2026-12-07T12:41:56Z",
+    "url": "https://github.com/shengshu-ai/Vidu-S3",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "facebookresearch/universal-brain",
+    "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+    "language": "Jupyter Notebook",
+    "stars": 1764,
+    "forks": 254,
+    "created_at": "2026-12-09T09:17:43Z",
+    "url": "https://github.com/facebookresearch/universal-brain",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "warpdotdev/open-factory-spec",
+    "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+    "language": "",
+    "stars": 1703,
+    "forks": 126,
+    "created_at": "2026-12-09T22:12:08Z",
+    "url": "https://github.com/warpdotdev/open-factory-spec",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "Rover1218/PixelPerch",
+    "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+    "language": "Rust",
+    "stars": 1671,
+    "forks": 151,
+    "created_at": "2026-12-07T09:36:26Z",
+    "url": "https://github.com/Rover1218/PixelPerch",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "nexu-io/opentv",
+    "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+    "language": "TypeScript",
+    "stars": 1650,
+    "forks": 346,
+    "created_at": "2026-12-14T16:35:31Z",
+    "url": "https://github.com/nexu-io/opentv",
+    "date": "2026-12-20"
+  },
+  {
+    "repo": "Bndrwe/bob",
+    "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+    "language": "Python",
+    "stars": 1537,
+    "forks": 139,
+    "created_at": "2026-12-18T20:56:48Z",
+    "url": "https://github.com/Bndrwe/bob",
+    "date": "2026-12-20"
+  }
+]
