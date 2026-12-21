@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+    "authors": "Derek Li, Shaopeng Guo, Chen Zhong, Zhenhang Weng, Siyu Qi...",
+    "summary": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide w",
+    "upvotes": 25,
+    "url": "https://huggingface.co/papers/2612.10994",
+    "paper_url": "https://arxiv.org/abs/2612.10994",
+    "published_at": "2026-12-07",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "authors": "Hengjie Zhu, Yongxin Wang, Dayan Wu, Jingxuan Yu, Sijia Yao...",
+    "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hide",
+    "upvotes": 21,
+    "url": "https://huggingface.co/papers/2612.28863",
+    "paper_url": "https://arxiv.org/abs/2612.28863",
+    "published_at": "2026-12-17",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+    "authors": "Weize Liu, Yunhao Wang, Zongxia Li, Chen Qian, Chengcheng Xu...",
+    "summary": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline",
+    "upvotes": 20,
+    "url": "https://huggingface.co/papers/2612.29491",
+    "paper_url": "https://arxiv.org/abs/2612.29491",
+    "published_at": "2026-12-17",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+    "authors": "Yi Zhang, Run Luo, Xiaohao Liu, Jiaheng Wei, Lu Wang...",
+    "summary": "Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This des",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.30448",
+    "paper_url": "https://arxiv.org/abs/2612.30448",
+    "published_at": "2026-12-18",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "authors": "Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie Cao...",
+    "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and pe",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2612.31363",
+    "paper_url": "https://arxiv.org/abs/2612.31363",
+    "published_at": "2026-12-18",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+    "authors": "Yi Wang, Xincheng Zeng, Sihao Yuan, Shimian Li, Tianyu Zhao...",
+    "summary": "Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and bi",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2612.11317",
+    "paper_url": "https://arxiv.org/abs/2612.11317",
+    "published_at": "2026-12-07",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+    "authors": "Hengbin Zhang, Dong Du, Erhu Feng, Ming Fu, Yubin Xia...",
+    "summary": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired too",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.20556",
+    "paper_url": "https://arxiv.org/abs/2612.20556",
+    "published_at": "2026-12-13",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Demystifying Thinking With Images",
+    "authors": "Bingyang Wang, Xinyan Velocity Yu, Yunjie Tian, Haozheng Luo, Di Fu...",
+    "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. W",
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.12272",
+    "paper_url": "https://arxiv.org/abs/2612.12272",
+    "published_at": "2026-12-08",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+    "authors": "Yang Zhou, Zixuan Huang, Sunzhu Li, Guiyong Zheng, Zhimin Yang...",
+    "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.30215",
+    "paper_url": "https://arxiv.org/abs/2612.30215",
+    "published_at": "2026-12-18",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+    "authors": "Juil Koo, Jia-Wei Liu, Fu-Jen Chu, Shengyi Qian, Minhyuk Sung...",
+    "summary": "We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative ",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.29867",
+    "paper_url": "https://arxiv.org/abs/2612.29867",
+    "published_at": "2026-12-18",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+    "authors": "Zhaolin Sun, Fengyu Yang, Sifan Zhou, Ziyao Zeng, Zhi Tao...",
+    "summary": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, ",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.22483",
+    "paper_url": "https://arxiv.org/abs/2612.22483",
+    "published_at": "2026-12-17",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+    "authors": "Ming Xu, Yiding Sun, Linfang Shang, Lingxiang Hu, Ning Zheng...",
+    "summary": "Advertisers sometimes refer to a campaign by an account they no longer use. Our support assistant needs the old account ID to find the campaign, but recommending that account would be a mistake. We de",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.30884",
+    "paper_url": "https://arxiv.org/abs/2612.30884",
+    "published_at": "2026-12-18",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+    "authors": "Ming Xu, Yiding Sun, Lingxiang Hu, Linfang Shang, Ning Zheng...",
+    "summary": "Shorter reasoning traces can improve accuracy and reduce inference cost, but do these gains come from the same problems? We find that the problems driving accuracy gains are largely distinct from thos",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.28220",
+    "paper_url": "https://arxiv.org/abs/2612.28220",
+    "published_at": "2026-12-17",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+    "authors": "Ruixuan An, Zeyu Zhang, Xinxin Tang, Dong Gong",
+    "summary": "Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. Howev",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.27680",
+    "paper_url": "https://arxiv.org/abs/2612.27680",
+    "published_at": "2026-11-15",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+    "authors": "Lin Zhang, Zhuoming Liu, Zhuoran Yu, Yue Fan, Xinyi Wang...",
+    "summary": "Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to buildi",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.19738",
+    "paper_url": "https://arxiv.org/abs/2612.19738",
+    "published_at": "2026-12-12",
+    "date": "2026-12-21"
+  }
+]

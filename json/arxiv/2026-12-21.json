@@ -1,0 +1,302 @@
+[
+  {
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "authors": "Yang Liu, Zhenwei Wang, Yijia Guo, Pengfei Wang, Chenjie Cao...",
+    "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and pe",
+    "categories": "cs.CV",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31363v1",
+    "abs_url": "https://arxiv.org/abs/2612.31363v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+    "authors": "Shengqiong Wu, Yu Zhao, Tianjie Ju, Jundong Xu, Bobo Li...",
+    "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Int",
+    "categories": "cs.CV",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31362v1",
+    "abs_url": "https://arxiv.org/abs/2612.31362v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "CaRP: Confidence and Reliability in Parsing",
+    "authors": "Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey",
+    "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite th",
+    "categories": "cs.LG",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31361v1",
+    "abs_url": "https://arxiv.org/abs/2612.31361v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+    "authors": "Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat, Ismini Lourentzou",
+    "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fi",
+    "categories": "cs.CV, cs.LG",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31360v1",
+    "abs_url": "https://arxiv.org/abs/2612.31360v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Optimal Sequential Calibration",
+    "authors": "Georgy Noarov",
+    "summary": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient ",
+    "categories": "cs.LG",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31356v1",
+    "abs_url": "https://arxiv.org/abs/2612.31356v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+    "authors": "Jason Z. Kim, Nicolas Perrin-Gilbert, Erkan Narmanli, Alexandre Lanau, Philippe Martin...",
+    "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome",
+    "categories": "cs.LG, math.DG, q-bio.GN",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31348v1",
+    "abs_url": "https://arxiv.org/abs/2612.31348v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+    "authors": "Rui Li, Zexin He, Chengkai Jin, Zhi Hou, Xingang Pan",
+    "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open ques",
+    "categories": "cs.RO, cs.AI",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31345v1",
+    "abs_url": "https://arxiv.org/abs/2612.31345v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall",
+    "authors": "Karol Musielinski, Fanurs Chi-En Teh, Artur Dubrawski",
+    "summary": "MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test ",
+    "categories": "cs.LG, q-bio.QM",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31335v1",
+    "abs_url": "https://arxiv.org/abs/2612.31335v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones",
+    "authors": "Barbora Barancikova, Cristopher Salvi",
+    "summary": "In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions b",
+    "categories": "cs.LG",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31333v1",
+    "abs_url": "https://arxiv.org/abs/2612.31333v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+    "authors": "Ethan Mendes, Syrine Belakaria, Alan Ritter, Jennifer Neville, Jihoon Tack",
+    "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottlen",
+    "categories": "cs.LG, cs.AI, cs.CL",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31328v1",
+    "abs_url": "https://arxiv.org/abs/2612.31328v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach",
+    "authors": "Mikele Gajda, Bissan Ghaddar, Olivier Gallay",
+    "summary": "We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, w",
+    "categories": "math.OC, cs.LG",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31324v1",
+    "abs_url": "https://arxiv.org/abs/2612.31324v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires",
+    "authors": "Niklas Christoph Koser, Patryk Bartkowiak, Helge Wrede, Enrico Ronchi, Wojtek Pałubicki...",
+    "summary": "Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. O",
+    "categories": "cs.CV, cs.LG",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31316v1",
+    "abs_url": "https://arxiv.org/abs/2612.31316v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+    "authors": "Zirui Yuan, Tongfei Lyu, Kai Wan, Xu Liu, Zhui Sun...",
+    "summary": "Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific",
+    "categories": "cs.AI",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31313v1",
+    "abs_url": "https://arxiv.org/abs/2612.31313v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+    "authors": "Maria-Florina Balcan, Avrim Blum",
+    "summary": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harm",
+    "categories": "cs.AI, cs.LG",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31309v1",
+    "abs_url": "https://arxiv.org/abs/2612.31309v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication",
+    "authors": "Swagatika Sahoo, Hamidreza Fereidouni, Abdelhakim Senhaji Hafid",
+    "summary": "The rapid growth of Internet of Things (IoT) devices calls for authentication that is private, scalable and decentralized at the same time. Current frameworks often rely on centralized trust, disclose",
+    "categories": "cs.CR, cs.LG",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31308v1",
+    "abs_url": "https://arxiv.org/abs/2612.31308v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "IWCAE: Importance-Weighted Conditional Autoencoders for Domain-Adaptive Generative Modeling",
+    "authors": "Xiaoyi Wen, Fei Jiang",
+    "summary": "Generative models characterize full data distributions and support a broad range of downstream tasks, but their performance may deteriorate when the training and testing distributions differ. Existing",
+    "categories": "cs.LG, cs.CV",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31306v1",
+    "abs_url": "https://arxiv.org/abs/2612.31306v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "FennecLens: Open Estimation of Age, Sex, Height and Weight from CT",
+    "authors": "Mohammed El Amine Mokhtari, Nour Islam Mokhtari",
+    "summary": "Age, sex, height and weight are needed to interpret CT, but they are often missing or wrong in image headers, and the best published estimators are trained on private scans. We present FennecLens, an ",
+    "categories": "cs.CV, cs.LG",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31303v1",
+    "abs_url": "https://arxiv.org/abs/2612.31303v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "A comprehensive benchmark for water with foundation machine learned interatomic potentials",
+    "authors": "Scott Kaiser, Yuxing Peng, Franco Pellegrini, Aidan Lindsay, Kuntal Ghosh...",
+    "summary": "Foundation machine learned interatomic potentials (FMLIPs) may provide for transferable and accurate simulations of complex chemical systems where polarization, charge transfer, and bond rearrangement",
+    "categories": "physics.chem-ph, cs.LG",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31292v1",
+    "abs_url": "https://arxiv.org/abs/2612.31292v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Polynomial-Time Handovers from Strict and Degenerate Saddles to Local Polyak-Lojasiewicz Basins in Deep Learning",
+    "authors": "Arunselvan Ramaswamy, Parav Solanki",
+    "summary": "Training deep neural networks requires navigating complex non-convex loss landscapes shaped by the geometry of the mountain pass theorem. While extensive literature addresses escaping strict saddle po",
+    "categories": "cs.LG",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31290v1",
+    "abs_url": "https://arxiv.org/abs/2612.31290v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+    "authors": "Zhi-Kai Chen, Mo-Han Ding, Wen-Hao Guo, De-Chuan Zhan, Han-Jia Ye",
+    "summary": "Autoregressive decoding generates one token at a time, limiting the speed of language model inference. In speculative decoding, a smaller model drafts tokens, and the target model verifies them in par",
+    "categories": "cs.AI",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31275v1",
+    "abs_url": "https://arxiv.org/abs/2612.31275v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+    "authors": "Haizhou Shi, Srijan Bansal, Zeyu Liu, Shrey Pandit, Yiran Zhao...",
+    "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, a",
+    "categories": "cs.AI, cs.LG, cs.MA",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31265v1",
+    "abs_url": "https://arxiv.org/abs/2612.31265v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models",
+    "authors": "Yao Fu, Kanglei Zhou, Ziyi Chang, Liyuan Wang",
+    "summary": "Video-language reasoning requires understanding how visual content evolves over time. Yet such changes may arise from camera motion, target-object dynamics, or both, making their physical source ambig",
+    "categories": "cs.CV",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31264v1",
+    "abs_url": "https://arxiv.org/abs/2612.31264v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+    "authors": "Shangxu Ren, Qiguang Chen, Yao Lai, Jinhao Liu, Liangbo Lei...",
+    "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to ",
+    "categories": "cs.AI",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31262v1",
+    "abs_url": "https://arxiv.org/abs/2612.31262v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "WebSfM: photogrammetry in a browser tab",
+    "authors": "Felix Dahle",
+    "summary": "Structure-from-Motion and multi-view stereo software asks its users to install a desktop application or to upload their images to a server. We present WebSfM, an open-source photogrammetric pipeline t",
+    "categories": "cs.CV, cs.GR, cs.SE",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31255v1",
+    "abs_url": "https://arxiv.org/abs/2612.31255v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "LARVAE: Lightweight Aligned Residual Variational Autoencoders",
+    "authors": "Levon Papikyan, Elliot Lichtman, Awni Altabaa, John Lafferty",
+    "summary": "The hidden states of large language models (LLMs) encode rich semantic and stylistic attributes, yet these factors are deeply entangled within a single activation space. We introduce a simple and effe",
+    "categories": "cs.CL, stat.ML",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31244v1",
+    "abs_url": "https://arxiv.org/abs/2612.31244v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
+    "authors": "Wanyu Du, Sandesh Swamy, Min Bai",
+    "summary": "Natural language (NL) policy authoring systems translate NL policies into domain-specific languages (DSLs) for automated enforcement, providing an important safety layer for AI agents. However, NL pol",
+    "categories": "cs.CL",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31243v1",
+    "abs_url": "https://arxiv.org/abs/2612.31243v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Learned wait predictions at battery swap stations: online updating helps riders while nightly retraining harms them",
+    "authors": "Toan Thang Nguyen, Daniel Chung, Duc Tran Trung, Doanh Nguyen-Ngoc",
+    "summary": "Swap stations for electric motorbikes publish how many charged batteries each cabinet holds, but the display reaches riders with a delay. Riders acting on the same old display can empty the cabinets i",
+    "categories": "cs.MA, cs.LG, physics.soc-ph",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31238v1",
+    "abs_url": "https://arxiv.org/abs/2612.31238v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "Discovery of Adversarial Endgame Chess Positions",
+    "authors": "Jonathan Rosenthal, Ananth Shreekumar, Ruoyu Song, Raymond Muller, Zengxiang Lei...",
+    "summary": "Modern chess engines are widely treated as ground-truth oracles, yet in specific adversarial positions they choose moves that change the game-theoretic outcome. Because the state space is vast and err",
+    "categories": "cs.AI, cs.LG",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31237v1",
+    "abs_url": "https://arxiv.org/abs/2612.31237v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities",
+    "authors": "Florian Hönicke, Saba Sturua, Quentin Herreros, Michael Günther, Andreas Koukounas...",
+    "summary": "We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate bot",
+    "categories": "cs.CL",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31221v1",
+    "abs_url": "https://arxiv.org/abs/2612.31221v1",
+    "date": "2026-12-21"
+  },
+  {
+    "title": "LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions",
+    "authors": "Wesley H. Kwan, Fabiha Neaz, Dev Mayank Thakkar, Rakibul Hasan",
+    "summary": "Large language models (LLMs) are increasingly being considered to be used as privacy agents, making data-sharing decisions on behalf of their owners. However, in many cases, data subjects may include ",
+    "categories": "cs.CR, cs.AI, cs.CY, cs.HC",
+    "published": "2026-12-18",
+    "pdf_url": "https://arxiv.org/pdf/2612.31206v1",
+    "abs_url": "https://arxiv.org/abs/2612.31206v1",
+    "date": "2026-12-21"
+  }
+]
