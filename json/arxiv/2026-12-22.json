@@ -1,0 +1,302 @@
+[
+  {
+    "title": "More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training",
+    "authors": "Zi-Ao Ma, Liyan Liu, Zhijing Wu, Xiaohan Yu, Lang Mei...",
+    "summary": "Multimodal deep search agents are increasingly post-trained on complex synthetic tasks designed to demand iterative retrieval and multi-step reasoning across visual and textual web evidence. Existing ",
+    "categories": "cs.CL",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34262v1",
+    "abs_url": "https://arxiv.org/abs/2612.34262v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence",
+    "authors": "Haoxiang Ren, Yifei Sheng, Haonan Wang, Runjie Xu, Nan Tang...",
+    "summary": "Developing general-purpose robots calls for scalable learning systems that can translate diverse experience and additional computation into continual improvements in capability. Offline world model-ba",
+    "categories": "cs.LG",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34257v1",
+    "abs_url": "https://arxiv.org/abs/2612.34257v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+    "authors": "Lai Wei, Yatai Li, Junhao Zhou, Xing Wang, Jin Wang...",
+    "summary": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when gen",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34255v1",
+    "abs_url": "https://arxiv.org/abs/2612.34255v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "GPDNet: Bidirectional Joint-Muscle Alignment via Discrete Global Priors and Prior-Guided Residualization",
+    "authors": "Tengwei Li, Pengfei Ren, Chu Tang, Zhou Xue",
+    "summary": "Similar poses can accompany different muscle activations, and sparse surface electromyography (EMG) measurements leave whole-body motion underdetermined. We introduce the Global-Prior Decomposition Ne",
+    "categories": "cs.CV, cs.LG",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34254v1",
+    "abs_url": "https://arxiv.org/abs/2612.34254v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+    "authors": "Seonho An, Min-Soo Kim",
+    "summary": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing",
+    "categories": "cs.AI, cs.CL, cs.IR",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34253v1",
+    "abs_url": "https://arxiv.org/abs/2612.34253v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Global Convergence of EM for Univariate Gaussian Mixtures with Free Weights",
+    "authors": "Amnon Balanov, Tamir Bendory",
+    "summary": "Expectation-maximization (EM) for Gaussian mixtures with fixed weights can converge to suboptimal population local maxima, even when the components are well separated. Surprisingly, we show that treat",
+    "categories": "stat.ML, cs.LG, eess.SP, math.ST",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34252v1",
+    "abs_url": "https://arxiv.org/abs/2612.34252v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "OGen: Ontology-Grounded Generative UI in Enterprise Design Systems via Knowledge Graphs",
+    "authors": "Seonghyeon Cho, Chanjun Park",
+    "summary": "For enterprises to adopt Generative UI, generated interfaces must consistently adhere to their design systems. Yet large language models incur high inference costs, while pre-designing UIs for all use",
+    "categories": "cs.CL, cs.SE",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34248v1",
+    "abs_url": "https://arxiv.org/abs/2612.34248v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Canonicalization-Free 3D Shape Completion with Generative Priors",
+    "authors": "Zhaiyu Chen, Dekai Zhu, Dominik Narnhofer, Konrad Schindler, Xiao Xiang Zhu",
+    "summary": "Pretrained 3D generative models offer powerful shape priors, but their canonical frames depend on complete geometry that is unavailable from partial observations. We introduce AnyCo, which repurposes ",
+    "categories": "cs.CV",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34247v1",
+    "abs_url": "https://arxiv.org/abs/2612.34247v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "From Which to When: Multiple Instance Learning for Temporal Localization in Time Series",
+    "authors": "Jaehoon Ahn, Giyong Moon, Soonmin Hwang",
+    "summary": "Multiple instance learning (MIL) enables time series classification from annotations that list the classes in a sequence without their temporal locations. We extend MIL for time series from sequence c",
+    "categories": "cs.LG",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34242v1",
+    "abs_url": "https://arxiv.org/abs/2612.34242v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Where Does Capability Go? Decomposing the Cost of Compressing LLMs into Recurrent-Depth Students",
+    "authors": "Da-Yi Wu, Xuyang Wu",
+    "summary": "Compressing a large language model into a smaller student trades away capability, but it is rarely clear which capability is lost or why. We study this with Progressive Fold Compression~(\\pfc): we dis",
+    "categories": "cs.CL, cs.AI",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34239v1",
+    "abs_url": "https://arxiv.org/abs/2612.34239v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "On the Evaluation of Blind Super-Resolution: What Lies Behind Superior Results?",
+    "authors": "Quoc-Huy Le, Duc-Phuong Doan-Ngo, Thanh-Dang Diep, Xuan Giang Bui, Manh-Thin Nguyen...",
+    "summary": "Blind super-resolution (SR) aims to restore a high-resolution image from the low-resolution input under unknown degradations. Owing to its wide applicability in various real-world scenarios, it remain",
+    "categories": "cs.CV",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34233v1",
+    "abs_url": "https://arxiv.org/abs/2612.34233v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Evidence-Guided Local Route Cooperation for Source-Free Cross-Domain Few-Shot Segmentation",
+    "authors": "Jianming Liu, Weihuang Nie, Fan Xu",
+    "summary": "In source-free cross-domain few-shot segmentation, the top-ranked representation on the support set can still make local errors on a query image. Other representations can correct them, but uniform av",
+    "categories": "cs.CV",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34228v1",
+    "abs_url": "https://arxiv.org/abs/2612.34228v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Preference Optimization for LLM-Native Music Recommendation",
+    "authors": "Yihan Wu, Longfei Yun, Zhuosheng Liu, Ziyun Xu, Fei Liu...",
+    "summary": "Recommending music for content creation is highly challenging due to extreme reward sparsity. To address this, we cast next-music recommendation as autoregressive generation over discrete Semantic IDs",
+    "categories": "cs.AI",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34227v1",
+    "abs_url": "https://arxiv.org/abs/2612.34227v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "ARBITER: Keep What Persists, Catch What Changes in Longitudinal Radiology Report Generation",
+    "authors": "Tao Yang, Zhenghao Li, Jingjing Wei, Linchao He, Nan Zhou...",
+    "summary": "Longitudinal radiology report generation conditions the current report on prior examinations, yet how much each prior statement should be trusted is usually left to implicit feature fusion, and aggreg",
+    "categories": "cs.AI, cs.CV",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34226v1",
+    "abs_url": "https://arxiv.org/abs/2612.34226v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Spectra-lPalm A Fourier-based Framework for Contactless Palmprint Identification on Edge Devices",
+    "authors": "Kwun Wai Chan, Ajay Kumar",
+    "summary": "This paper introduces a lightweight, spectral domain framework for accurate contactless palmprint identification. Existing CNN-based methods demonstrate strong performance but are limited by their res",
+    "categories": "cs.CV, cs.CR",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34222v1",
+    "abs_url": "https://arxiv.org/abs/2612.34222v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Beyond Corrective Content: Social Hypergraphs for Misinformation Intervention",
+    "authors": "Xiaoming Wu, Yeqing Teng, Baoshui Jin, Jinquan Cai, Libo Qin...",
+    "summary": "By the time misinformation is detected, users may already believe, discuss, or spread it. Post-exposure intervention therefore requires deciding which audiences to target, what corrections to deliver,",
+    "categories": "cs.CL, cs.SI",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34220v1",
+    "abs_url": "https://arxiv.org/abs/2612.34220v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "MLLM-guided Visible-Event Moving Object Detection with Motion-Discriminative Learning",
+    "authors": "Qianjun Zhang, Jie Liao, Hao Zhou, Wanan Liu, Donghai Zhai...",
+    "summary": "Compared with conventional object detection, moving object detection (MOD) requires distinguishing moving targets from stationary objects, which often appear as confusing distractors. Existing MOD met",
+    "categories": "cs.CV",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34218v1",
+    "abs_url": "https://arxiv.org/abs/2612.34218v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "SlidingPillar: Sliding-Window Attention in the BEV Transformer of PillarDETR for Real-Time 3D Object Detection",
+    "authors": "Smit Kadvani, Shriya Gumber, Sai Srinivas, Reetu Singh",
+    "summary": "An object query in a LiDAR detector has an estimated position. How much does it gain by reading features far from that position? We test this question in a reimplementation of Pil- larDETR, replacing ",
+    "categories": "cs.CV",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34213v1",
+    "abs_url": "https://arxiv.org/abs/2612.34213v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "A Complexity-Aware and Multidimensional Benchmark for Evaluating Large Language Models in Clinical Decision-Making and Hospital Operations",
+    "authors": "Jiahui Niu, Xin Ma, Lizhou Fan",
+    "summary": "Large language models (LLMs) are increasingly explored for clinical decision support and hospital operations, but their ability to solve medical problems with distinct computational structures remains",
+    "categories": "cs.AI",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34210v1",
+    "abs_url": "https://arxiv.org/abs/2612.34210v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "The Value of Training Data Is Not Static: Optimization-Aware Adaptive Selection for Multimodal Instruction Tuning",
+    "authors": "Xinhao Zhong, Jiaxin Hong, Junhao Li, Yuxia Qiao, Bin Chen",
+    "summary": "Multimodal instruction tuning relies on large scale image text datasets, making effective data selection critical for improving training efficiency. Existing approaches mostly adopt static offline sco",
+    "categories": "cs.AI",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34209v1",
+    "abs_url": "https://arxiv.org/abs/2612.34209v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Adaptive Correction Learning for Time Series Forecasting with Future Exogenous Variables",
+    "authors": "Xinhao Wu, Yutai Duan, Jie Liu, Xiangyu Geng, Fu Yan...",
+    "summary": "Many real-world time series forecasting tasks rely on future exogenous variables, which are typically obtained from external forecasting systems and jointly affect the endogenous series over the forec",
+    "categories": "cs.LG",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34208v1",
+    "abs_url": "https://arxiv.org/abs/2612.34208v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Sharp Resolution Limits for Recovering Metric Graph Topology from Diffusion Scores",
+    "authors": "Ziqi Zhao, Run Xu, Yu Chen, Chuanzheng Shi, Qingjian Ni",
+    "summary": "A diffusion score can achieve low average denoising error yet miss a short connector that holds a graph together. How accurately must a score be learned to preserve global topology? For regular embedd",
+    "categories": "cs.LG, stat.ML",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34206v1",
+    "abs_url": "https://arxiv.org/abs/2612.34206v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Behavior-Aware Task-State Conditioning for Robust Cross-Session Neural Decoding",
+    "authors": "Yuqi Yang, Tengjun Liu, Yulong Peng, Haiyan Zhang, Ruixue Wang...",
+    "summary": "Cross-session variation in neural recordings remains a major challenge for reliable long-term motor decoding. For fully implantable brain-machine interfaces (iBMIs), such robustness must also be achie",
+    "categories": "cs.LG",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34203v1",
+    "abs_url": "https://arxiv.org/abs/2612.34203v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "AgenticDTCO: LLM-Guided Design-Technology Co-Optimization with Partial Cell Characterization and In-Loop Instance-Level Vt Assignment",
+    "authors": "Guoyao Cheng, Baokang Peng, Lining Zhang, Runsheng Wang",
+    "summary": "Design-technology co-optimization (DTCO) improves system power and performance, but each technology setting requires a costly cell-to-system EDA evaluation. Existing searches select candidates and all",
+    "categories": "cs.AR, cs.AI",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34201v1",
+    "abs_url": "https://arxiv.org/abs/2612.34201v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "When Specifications Are Only Partially Formalized: Towards Reliable Clinical Reasoning",
+    "authors": "Fucheng Niu, Songtao Jiang, Qinxin Wu, Tianxiang Hu, Yuan Wang...",
+    "summary": "Modern coding agents succeed when their environments provide reliable, machine-checkable feedback that can constrain model behavior. Software development exemplifies this regime: executable artifacts,",
+    "categories": "cs.CV, cs.SE",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34198v1",
+    "abs_url": "https://arxiv.org/abs/2612.34198v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "ContextPainter: Negative Context and Positive Local Modulation for Video Inpainting and Outpainting",
+    "authors": "Lina Lei, Fan Li, Chenyang Wu, Chun-Le Guo, Yuang Meng...",
+    "summary": "Recent diffusion-based video painting methods achieve strong generative quality, yet supporting both video inpainting and outpainting within a shared model remains challenging. Outpainting requires st",
+    "categories": "cs.CV",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34197v1",
+    "abs_url": "https://arxiv.org/abs/2612.34197v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "DemoChain: Decoupled Motion-Chain for Multi-Action Video Generation",
+    "authors": "Xuehan Hou, Hongyu Zhang, Ailing Zhang, Ruochong Zheng, Yufan Deng...",
+    "summary": "Multi-action human video generation aims to produce a video where a character performs a coherent sequence of multiple actions from reference images and textual prompts. Existing Image-to-Video (I2V) ",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34196v1",
+    "abs_url": "https://arxiv.org/abs/2612.34196v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Improving LLM-Based Hierarchical Text Classification via Class Profiling and Disambiguation",
+    "authors": "Jaehyeong Jeon, Seunghyun Lee",
+    "summary": "Hierarchical Text Classification (HTC) provides an interpretable, human-aligned framework for organizing large-scale data into structured taxonomies. While recent LLM-based zero-shot approaches offer ",
+    "categories": "cs.CL",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34195v1",
+    "abs_url": "https://arxiv.org/abs/2612.34195v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "When Context Matters: Addressing Contextual Heterogeneity in Time Series Classification",
+    "authors": "Seungyoon Choi, Hyunchul Kim, Yerin Kim, Sangheon Lee, Chanyoung Park",
+    "summary": "Time series classification aims to assign class labels to sequential data generated under diverse conditions and contexts. Existing methods often generate predictions based solely on time series signa",
+    "categories": "cs.LG, cs.AI",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34192v1",
+    "abs_url": "https://arxiv.org/abs/2612.34192v1",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "From Evidence Conflict to Self-Correction in Multimodal Diagnostic Agents",
+    "authors": "Tinghan Xu, Feng Liang, Naifu Jiang, Peikai Chen, Michael KT To...",
+    "summary": "Repeated readings of the same medical image or measurement can favor different diagnoses. Averaging the readings yields a single score but obscures which interpretation could change the decision. We i",
+    "categories": "cs.AI",
+    "published": "2026-12-21",
+    "pdf_url": "https://arxiv.org/pdf/2612.34191v1",
+    "abs_url": "https://arxiv.org/abs/2612.34191v1",
+    "date": "2026-12-22"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+    "authors": "Yiyang Chen, Longfei Chen, Junjie Li, Zihan Wang, Keyun Luo...",
+    "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contaminat",
+    "upvotes": 36,
+    "url": "https://huggingface.co/papers/2612.18102",
+    "paper_url": "https://arxiv.org/abs/2612.18102",
+    "published_at": "2026-12-11",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+    "authors": "Yongwei Chen, Zexin He, Zhi Hou, Xingang Pan",
+    "summary": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulat",
+    "upvotes": 18,
+    "url": "https://huggingface.co/papers/2612.34071",
+    "paper_url": "https://arxiv.org/abs/2612.34071",
+    "published_at": "2026-12-21",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Ichnia: From General to Medical Deep Research",
+    "authors": "The Ichnia Project Team",
+    "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of e",
+    "upvotes": 17,
+    "url": "https://huggingface.co/papers/2612.34550",
+    "paper_url": "https://arxiv.org/abs/2612.34550",
+    "published_at": "2026-12-21",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+    "authors": "Daxiang Dong, Haoran Wang, Chunhua Luo, Haifeng Zhang, Yuxuan Li...",
+    "summary": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under ",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.32326",
+    "paper_url": "https://arxiv.org/abs/2612.32326",
+    "published_at": "2026-12-19",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+    "authors": "Hao Chen, Guodong Lv, Kewei Zhang, Wenbo Huang, Yintianrun Zhang...",
+    "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-pa",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.29342",
+    "paper_url": "https://arxiv.org/abs/2612.29342",
+    "published_at": "2026-12-17",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+    "authors": "Lai Wei, Xiangyu Zou, Linghe Kong, Weiran Huang",
+    "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.32252",
+    "paper_url": "https://arxiv.org/abs/2612.32252",
+    "published_at": "2026-12-19",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+    "authors": "Wenxu Jia, Zihan Zhang, Yongbo He, Yihang Zhang, Linjun Li...",
+    "summary": "Omni models possess diverse perceptual capabilities, yet whether they can jointly use the evidence required by a question and distinguish it from cross-modal distractions remains insufficiently unders",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.19105",
+    "paper_url": "https://arxiv.org/abs/2612.19105",
+    "published_at": "2026-11-30",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+    "authors": "Qiliang Liang, Jianyong Xia, Kewen Zhu, Zhihao Li, Zhong Liang...",
+    "summary": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or t",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.25624",
+    "paper_url": "https://arxiv.org/abs/2612.25624",
+    "published_at": "2026-12-13",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+    "authors": "Shuai Yang, Tianyu Wang, Jiuxiang Gu, Shaoteng Liu, Hanwen Jiang...",
+    "summary": "Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of thes",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.33569",
+    "paper_url": "https://arxiv.org/abs/2612.33569",
+    "published_at": "2026-12-20",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+    "authors": "Sihui Ji, Tianyu Wang, Shaoteng Liu, Chongjian GE, Zonglin Di...",
+    "summary": "Current world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight. We st",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.31529",
+    "paper_url": "https://arxiv.org/abs/2612.31529",
+    "published_at": "2026-12-18",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+    "authors": "Zhenglin Wan, Jiayu Chen, Weijia Mao, Pengfei Zhou, Wangbo Zhao...",
+    "summary": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be ",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.26994",
+    "paper_url": "https://arxiv.org/abs/2612.26994",
+    "published_at": "2026-12-16",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Waifu2D: We Animate Illustrations For You",
+    "authors": "Hanke Chen, Bo Zhu",
+    "summary": "In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip thi",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.20310",
+    "paper_url": "https://arxiv.org/abs/2612.20310",
+    "published_at": "2026-12-12",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+    "authors": "Ruishan Fang, Xin Ye, Huaisheng Zhu, Bowen Ding, Jingang Wang...",
+    "summary": "Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a p",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.33053",
+    "paper_url": "https://arxiv.org/abs/2612.33053",
+    "published_at": "2026-12-20",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
+    "authors": "Quan Dao, Mamshad Nayeem Rizve, Prem Seetharaman, Naji Khosravan",
+    "summary": "Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pix",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.32684",
+    "paper_url": "https://arxiv.org/abs/2612.32684",
+    "published_at": "2026-12-20",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
+    "authors": "Junqi Yang, Dongping Chen",
+    "summary": "Remote robot APIs can bring general-purpose foundation models to robots with modest onboard compute, but their responses are long and variable, with a median response time of 845 ms in one measured co",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.19876",
+    "paper_url": "https://arxiv.org/abs/2612.19876",
+    "published_at": "2026-12-12",
+    "date": "2026-12-22"
+  },
+  {
+    "title": "The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling",
+    "authors": "Bo Zou, Shuwen Yang",
+    "summary": "A growing share of AI-generated video is produced not by sampling pixels from a visual generative model, but by having a large language model (LLM) write code that a weight-free deterministic engine (",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.32296",
+    "paper_url": "https://arxiv.org/abs/2612.32296",
+    "published_at": "2026-11-26",
+    "date": "2026-12-22"
+  }
+]
