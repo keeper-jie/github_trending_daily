@@ -1,0 +1,262 @@
+[
+  {
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "authors": "Chang Nie, Xiaoyu Liu, Yuhao Ji, Shaoqi Dong, Yuxuan Du...",
+    "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time",
+    "upvotes": 56,
+    "url": "https://huggingface.co/papers/2612.35593",
+    "paper_url": "https://arxiv.org/abs/2612.35593",
+    "published_at": "2026-12-21",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "authors": "Runpei Dong, Xialin He, Saurabh Gupta, C. Karen Liu",
+    "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-",
+    "upvotes": 37,
+    "url": "https://huggingface.co/papers/2612.35514",
+    "paper_url": "https://arxiv.org/abs/2612.35514",
+    "published_at": "2026-12-21",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+    "authors": "DreamX Team, Yong Wang, Xiangxiang Chu, Ziyu Ma, Bin He...",
+    "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-devi",
+    "upvotes": 33,
+    "url": "https://huggingface.co/papers/2612.36899",
+    "paper_url": "https://arxiv.org/abs/2612.36899",
+    "published_at": "2026-12-22",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Looping Can Improve LLM Self-Assessment",
+    "authors": "Shiyu Ni, Minghao Tang, Sunhao Dai, Jiafeng Guo, Keping Bi",
+    "summary": "Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be overconfident. While the extra computation involved in explicit reasoning can benefit self",
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2612.36998",
+    "paper_url": "https://arxiv.org/abs/2612.36998",
+    "published_at": "2026-12-22",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "authors": "Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong, Gang Yu...",
+    "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.37744",
+    "paper_url": "https://arxiv.org/abs/2612.37744",
+    "published_at": "2026-12-22",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Exploiting Complementary Item Information for Generative Recommendation",
+    "authors": "Zhongjin Zhang, Cong Fu, Jiazhi Xia",
+    "summary": "Semantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction ",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.35385",
+    "paper_url": "https://arxiv.org/abs/2612.35385",
+    "published_at": "2026-12-21",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+    "authors": "Wangyu Feng, Ziyu Chen, Zheyuan Yang, Caiyu Qu, Justice Ou...",
+    "summary": "We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from unive",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.37602",
+    "paper_url": "https://arxiv.org/abs/2612.37602",
+    "published_at": "2026-12-22",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+    "authors": "Chenxu Zhang, Jianchao Tan, Jiayu Qin, Pingwei Sun, Zixu Jiang...",
+    "summary": "Coding agents plateau in local optima during kernel optimization because successive edits tune around an unchanged hardware bottleneck. Recursive self-improvement asks whether execution experience can",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2612.33075",
+    "paper_url": "https://arxiv.org/abs/2612.33075",
+    "published_at": "2026-12-20",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation",
+    "authors": "Linhao Zhong, Huanyi Zheng, Liyang Li, Xuehao Wang, Duochao Shi...",
+    "summary": "On-policy distillation (OPD) has attracted wide attention in large language model post-training, particularly in industry, where multi-teacher on-policy distillation (MOPD) consolidates domain-special",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2612.36522",
+    "paper_url": "https://arxiv.org/abs/2612.36522",
+    "published_at": "2026-12-22",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+    "authors": "Tianxing Wu, Yuanzheng Ci, Kaixin Ding, Xin Tao, Pengfei Wan...",
+    "summary": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promi",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2612.35523",
+    "paper_url": "https://arxiv.org/abs/2612.35523",
+    "published_at": "2026-12-21",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards",
+    "authors": "Yeyao Tao, Liaoyaqi Wang, Elias Stengel-Eskin, Hong Xu",
+    "summary": "Video question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but tr",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.16076",
+    "paper_url": "https://arxiv.org/abs/2612.16076",
+    "published_at": "2026-12-10",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+    "authors": "Yuanhong Zheng, Boyang Xia, Rui Wang, Ruichuan An, Jungang Li...",
+    "summary": "While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.10888",
+    "paper_url": "https://arxiv.org/abs/2612.10888",
+    "published_at": "2026-12-21",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+    "authors": "Wei Wang, Xinchen Yu, Junchen Zhu, Chunze Lin, Qing Luan...",
+    "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.30173",
+    "paper_url": "https://arxiv.org/abs/2612.30173",
+    "published_at": "2026-12-18",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
+    "authors": "Zeyuan He, Tianjia Liu, Yang-Tian Sun, Zehuan Huang, Rui Wang...",
+    "summary": "Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We i",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.36781",
+    "paper_url": "https://arxiv.org/abs/2612.36781",
+    "published_at": "2026-12-22",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+    "authors": "Baiyang Dai, Yuanda Xu",
+    "summary": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting acti",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.35476",
+    "paper_url": "https://arxiv.org/abs/2612.35476",
+    "published_at": "2026-12-21",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?",
+    "authors": "Zhengxiang Cheng, Ruixuan Jia, Yuanning Feng, Yongchao Chen",
+    "summary": "AI agents are increasingly used to post-train models, yet existing benchmarks optimize one benchmark per run, measure compute in wall-clock time, and detect contamination only after training. We intro",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.33171",
+    "paper_url": "https://arxiv.org/abs/2612.33171",
+    "published_at": "2026-12-20",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory",
+    "authors": "Seonho An, Min-Soo Kim",
+    "summary": "Long-horizon LLM agents increasingly rely on external memory, yet scope-complete queries remain challenging because omitting evidence within a query-defined scope can change the valid answer. Existing",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.34253",
+    "paper_url": "https://arxiv.org/abs/2612.34253",
+    "published_at": "2026-12-21",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning",
+    "authors": "Yubo Li, Ramayya Krishnan, Rema Padman",
+    "summary": "Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.28209",
+    "paper_url": "https://arxiv.org/abs/2612.28209",
+    "published_at": "2026-12-22",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Contrastive Self-Distillation from User Feedback",
+    "authors": "Changyue Wang, Qingyao Ai, Mo Yu, Blaze Chen, Weihang Su...",
+    "summary": "Large language models deployed in production generate a large volume of real user interactions. Users rarely provide explicit scores, but often correct errors, clarify requirements, or express dissati",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.35151",
+    "paper_url": "https://arxiv.org/abs/2612.35151",
+    "published_at": "2026-12-21",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+    "authors": "Lai Wei, Yatai Li, Junhao Zhou, Xing Wang, Jin Wang...",
+    "summary": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when gen",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.34255",
+    "paper_url": "https://arxiv.org/abs/2612.34255",
+    "published_at": "2026-12-21",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+    "authors": "Chengxiang Huang, Haopeng Zhang, Yuzhe Han, Rui Dai, Kaikui Liu...",
+    "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the ",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.32044",
+    "paper_url": "https://arxiv.org/abs/2612.32044",
+    "published_at": "2026-12-19",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+    "authors": "Xintian Li, Zhishuai Zhang, Lu Jie",
+    "summary": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.35410",
+    "paper_url": "https://arxiv.org/abs/2612.35410",
+    "published_at": "2026-12-21",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+    "authors": "Haizhou Shi, Srijan Bansal, Zeyu Liu, Shrey Pandit, Yiran Zhao...",
+    "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, a",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.31265",
+    "paper_url": "https://arxiv.org/abs/2612.31265",
+    "published_at": "2026-12-18",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution",
+    "authors": "Yixuan Tang, Yi Yang",
+    "summary": "Retrieved passages are relevant to a query when they provide the information needed to answer it. Existing training-free LLM rerankers estimate this relevance from query-key (QK) attention scores, ass",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.34997",
+    "paper_url": "https://arxiv.org/abs/2612.34997",
+    "published_at": "2026-12-21",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents",
+    "authors": "Jiacheng Sang, Shicheng Liu, Marquita Ellis, Monica S. Lam",
+    "summary": "Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key quest",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.33016",
+    "paper_url": "https://arxiv.org/abs/2612.33016",
+    "published_at": "2026-12-20",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering",
+    "authors": "Ramin Nakhli, Antoine Mercier, Mahesh Reddy, Ruan Erasmus, Fatih Porikli...",
+    "summary": "Game objects conventionally get their appearance from textures and materials that must be authored separately for every object. We investigate a step toward texture-free games with RenderWeave, a neur",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.35623",
+    "paper_url": "https://arxiv.org/abs/2612.35623",
+    "published_at": "2026-12-21",
+    "date": "2026-12-23"
+  }
+]

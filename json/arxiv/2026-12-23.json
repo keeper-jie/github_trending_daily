@@ -1,0 +1,302 @@
+[
+  {
+    "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+    "authors": "Kyungwon Cho, Byungjun Kim, Shengze Wang, Taeksoo Kim, Hyunsoo Cha...",
+    "summary": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified eg",
+    "categories": "cs.CV",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37754v1",
+    "abs_url": "https://arxiv.org/abs/2612.37754v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
+    "authors": "Chaohao Yang, Jin Hong Moon, Anand Bhattad",
+    "summary": "Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to intera",
+    "categories": "cs.CV",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37755v1",
+    "abs_url": "https://arxiv.org/abs/2612.37755v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+    "authors": "Minghui Guo, Linghao Liu, Meng Luo, Bobo Li, Hao Fei",
+    "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep p",
+    "categories": "cs.CV",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37753v1",
+    "abs_url": "https://arxiv.org/abs/2612.37753v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping",
+    "authors": "Zihang Lai, Tom Monnier, Andrea Vedaldi",
+    "summary": "Feature warping has emerged as an excellent alternative to correlation volumes for dense point tracking. Yet many applications need tracks for only a few points, which sparse trackers provide more eff",
+    "categories": "cs.CV",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37752v1",
+    "abs_url": "https://arxiv.org/abs/2612.37752v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "authors": "Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong, Gang Yu...",
+    "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie",
+    "categories": "cs.LG, cs.CV",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37744v1",
+    "abs_url": "https://arxiv.org/abs/2612.37744v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "VOVR: Effective Vision-Only Video Restoration",
+    "authors": "Yujing Sun, Rongyuan Wu, Lingchen Sun, Shuaizheng Liu, Zhengqiang Zhang...",
+    "summary": "Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visu",
+    "categories": "cs.CV",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37737v1",
+    "abs_url": "https://arxiv.org/abs/2612.37737v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+    "authors": "Robin Courant, Vicky Kalogeiton, Iasonas Kokkinos",
+    "summary": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and contin",
+    "categories": "cs.CV, cs.GR, cs.RO",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37736v1",
+    "abs_url": "https://arxiv.org/abs/2612.37736v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+    "authors": "Adnan Faisal, Shiti Chowdhury, Ajwad Abrar",
+    "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupati",
+    "categories": "cs.CV, cs.AI, cs.CY",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37735v1",
+    "abs_url": "https://arxiv.org/abs/2612.37735v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+    "authors": "Zhiyang Chen, Fan Long, Zhendong Su",
+    "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp thr",
+    "categories": "cs.PL, cs.AI, cs.CR, cs.SE",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37731v1",
+    "abs_url": "https://arxiv.org/abs/2612.37731v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+    "authors": "Mona Schirmer, Edward Eichhorn, Metod Jazbec, Eric Nalisnick, Michael Muthukrishna",
+    "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs alre",
+    "categories": "cs.AI, cs.CL",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37726v1",
+    "abs_url": "https://arxiv.org/abs/2612.37726v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "CompSteer: Controllable Video Compositing via Spatiotemporal Interaction Maps",
+    "authors": "Peiqing Yang, Yijun Li, Qing Liu, Soo Ye Kim, Tianyu Wang...",
+    "summary": "Video compositing aims to seamlessly integrate foreground (FG) and background (BG) footage captured under different conditions. Achieving realistic composites requires modeling bidirectional FG-BG pho",
+    "categories": "cs.CV",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37723v1",
+    "abs_url": "https://arxiv.org/abs/2612.37723v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+    "authors": "Mehrdad Mohammadi, Douglas G. Simpson",
+    "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distribut",
+    "categories": "stat.ML, cs.LG, stat.AP, stat.ME, stat.OT",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37718v1",
+    "abs_url": "https://arxiv.org/abs/2612.37718v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking",
+    "authors": "Zeyuan Yang, Jiaben Chen, Yuncong Yang, Haoyu Zhen",
+    "summary": "During a shared activity, an AI assistant may need to interrupt its own explanation, speak up after a prolonged silence, or remain quiet despite changes in the surrounding scene. Making these decision",
+    "categories": "cs.CV",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37717v1",
+    "abs_url": "https://arxiv.org/abs/2612.37717v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
+    "authors": "Gal Fiebelman, Ishay Be'ery, Ianir Ideses, Sagie Benaim",
+    "summary": "Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, an",
+    "categories": "cs.CV",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37715v1",
+    "abs_url": "https://arxiv.org/abs/2612.37715v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "FuseSpec: Draft and Verify in Parallel with a Unified Model for Efficient Self-Speculative Decoding",
+    "authors": "Marianne Arriola, Yonggan Fu, Nicolai Oswald, Jindong Jiang, Nima Fathi...",
+    "summary": "Standard speculative decoding methods typically rely on lightweight auxiliary drafters whose limited capacity can constrain proposal quality. We introduce FuseSpec, a speculative decoding framework th",
+    "categories": "cs.LG",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37709v1",
+    "abs_url": "https://arxiv.org/abs/2612.37709v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Out of View, Still in Motion: Dynamic Entity Re-entry in Video World Models",
+    "authors": "Yansong Zhu, Shaohao Rui, Xiaofeng Mao, Chaoyang Zhang, Weijie Ma",
+    "summary": "Recent advances in video world models enable realistic and controllable simulation, yet long-horizon dynamic memory remains challenging when evolving entities leave the field of view and later return.",
+    "categories": "cs.CV",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37707v1",
+    "abs_url": "https://arxiv.org/abs/2612.37707v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Shape from Radar: Panoramic Point Splatting for 3D Geometry and Novel Views from Rotating mmWave Radar Apertures",
+    "authors": "Adnan Armouti, Rajalakshmi Nandakumar",
+    "summary": "Millimeter-wave radar sees through adverse weather that breaks cameras and LiDAR, but forward-facing deployments view a scene from few angles, record sparse specular returns and cannot resolve geometr",
+    "categories": "cs.CV, cs.GR, cs.RO, eess.SP",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37699v1",
+    "abs_url": "https://arxiv.org/abs/2612.37699v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "VoxWM: A Self-Evolving Voxel World Model",
+    "authors": "Xingjian Tian, Zhehan Tan, Hongyi Chen, Guohuan Xie, Haoqin Zhang...",
+    "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines enta",
+    "categories": "cs.CV, cs.AI, cs.LG",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37697v1",
+    "abs_url": "https://arxiv.org/abs/2612.37697v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Frontier Models are Strong Closed-Loop Drivers",
+    "authors": "Liangyu Zhong, Joachim Sicking, Yi Wang, Fabian Hueger, Hanno Gottschalk",
+    "summary": "Recent advances in frontier vision-language models (VLMs) have demonstrated their potential for embodied decision-making, yet their capabilities in closed-loop driving remain largely unexplored. In th",
+    "categories": "cs.RO, cs.CV",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37685v1",
+    "abs_url": "https://arxiv.org/abs/2612.37685v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Learning Conditional and Joint Transmitter Placement from City Maps",
+    "authors": "Çağkan Yapar",
+    "summary": "Transmitter placement is usually solved by search, from classical optimization to reinforcement learning, which evaluates a propagation model for many candidate deployments of every new map. We instea",
+    "categories": "cs.LG, cs.NI, eess.SP",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37681v1",
+    "abs_url": "https://arxiv.org/abs/2612.37681v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media",
+    "authors": "Junheng Gao, Qi Xie, Jiangjun Peng",
+    "summary": "A surrogate for a localized source must predict how the entire solution field changes when the source moves. We study how to communicate the source position to a convolutional network that also receiv",
+    "categories": "cs.CV, cs.LG",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37678v1",
+    "abs_url": "https://arxiv.org/abs/2612.37678v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
+    "authors": "Chunyan Mu, Muhammad Najib, Nir Oren",
+    "summary": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because",
+    "categories": "cs.AI",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37674v1",
+    "abs_url": "https://arxiv.org/abs/2612.37674v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
+    "authors": "Lorenzo Benedetti, Simone Magistri, Aniello Panariello, Filippo Rinaldi, Angelo Porrello...",
+    "summary": "Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target arch",
+    "categories": "cs.LG",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37670v1",
+    "abs_url": "https://arxiv.org/abs/2612.37670v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+    "authors": "Ahmed Mujtaba, Gleb Radchenko, March Masana, Radu Prodan",
+    "summary": "Federated distillation enables collaborative learning across heterogeneous client models by exchanging soft labels on a shared proxy dataset. Advanced methods employ density-ratio estimators to learn ",
+    "categories": "cs.LG, cs.AI, cs.DC",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37660v1",
+    "abs_url": "https://arxiv.org/abs/2612.37660v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+    "authors": "Dylan Bouchard, Huiwen Hu",
+    "summary": "Large language models (LLMs) increasingly make strategic decisions in settings where optimal actions depend on the behavior of other decision-makers. While prior work has examined the strategic ration",
+    "categories": "cs.GT, cs.CL",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37656v1",
+    "abs_url": "https://arxiv.org/abs/2612.37656v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+    "authors": "Yifeng Ding, Zhe Wang, Haoyu Zhai, Xinzhuo Li, Xiaona Zhou...",
+    "summary": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into th",
+    "categories": "cs.CR, cs.CL, cs.LG, cs.SE",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37651v1",
+    "abs_url": "https://arxiv.org/abs/2612.37651v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
+    "authors": "Dimitri Staufer, Meira Gilbert, Mareike Lisker, Hadi Asghari, Bettina Berendt...",
+    "summary": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people con",
+    "categories": "cs.CY, cs.AI, cs.CR, cs.HC",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37647v1",
+    "abs_url": "https://arxiv.org/abs/2612.37647v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
+    "authors": "Ramy E. Ali",
+    "summary": "Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior. Replication tolerates $S$",
+    "categories": "cs.IT, cs.AI, cs.DC",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37644v1",
+    "abs_url": "https://arxiv.org/abs/2612.37644v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Unified Adversarial Discovery of Discrete and Continuous Symmetries",
+    "authors": "Nikhil Khatri, Jules Desai, Vincent Wang-Maścianica, Stefan Zohren",
+    "summary": "Knowing the symmetries of data enables the creation of machine learning models with stronger inductive biases, better sample efficiency, and improved generalisation. But often, little is known about t",
+    "categories": "cs.LG",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37641v1",
+    "abs_url": "https://arxiv.org/abs/2612.37641v1",
+    "date": "2026-12-23"
+  },
+  {
+    "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+    "authors": "Wenhao Zhang, Zhongliang Zhou, Yi Ping, Shiyuan Zhang, Pinqiao Wang...",
+    "summary": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that s",
+    "categories": "cs.CV",
+    "published": "2026-12-22",
+    "pdf_url": "https://arxiv.org/pdf/2612.37636v1",
+    "abs_url": "https://arxiv.org/abs/2612.37636v1",
+    "date": "2026-12-23"
+  }
+]
