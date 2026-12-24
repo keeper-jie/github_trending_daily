@@ -1,0 +1,242 @@
+[
+  {
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "authors": "Heng You, Jinyi Liu, Haoran Li, Yuanliang Zhu, Hao Wei...",
+    "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously ",
+    "upvotes": 62,
+    "url": "https://huggingface.co/papers/2612.37536",
+    "paper_url": "https://arxiv.org/abs/2612.37536",
+    "published_at": "2026-12-22",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "authors": "Venus Team, Weizhi Chen, Sunhao Dai, Yong Deng, Jigang Ding...",
+    "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure saf",
+    "upvotes": 38,
+    "url": "https://huggingface.co/papers/2612.39625",
+    "paper_url": "https://arxiv.org/abs/2612.39625",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+    "authors": "Shuqi Lu, Hongwang Xiao, Hui Wang, Haotian Liu, Angxiao Yue...",
+    "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered a",
+    "upvotes": 27,
+    "url": "https://huggingface.co/papers/2612.34691",
+    "paper_url": "https://arxiv.org/abs/2612.34691",
+    "published_at": "2026-12-21",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+    "authors": "Yifan Yang, Yanlin Jin, Bowen Yang, Yunliang Wang, Zishuo Li...",
+    "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch",
+    "upvotes": 24,
+    "url": "https://huggingface.co/papers/2612.37032",
+    "paper_url": "https://arxiv.org/abs/2612.37032",
+    "published_at": "2026-12-22",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+    "authors": "Lixin Wu, Yunfei Liu, Qiao Cheng, Yitao Duan",
+    "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting require",
+    "upvotes": 19,
+    "url": "https://huggingface.co/papers/2612.36232",
+    "paper_url": "https://arxiv.org/abs/2612.36232",
+    "published_at": "2026-12-22",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Parallelizing Flows for One-Pass Action Generation",
+    "authors": "Kangye Ji, Yanze Zou, Hanyun Cui, Zhijian Fang, Yuzhi Huang...",
+    "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrifici",
+    "upvotes": 18,
+    "url": "https://huggingface.co/papers/2612.37079",
+    "paper_url": "https://arxiv.org/abs/2612.37079",
+    "published_at": "2026-12-22",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+    "authors": "Weijie Wang, Donny Y. Chen, Zeyu Zhang, Duochao Shi, Akide Liu...",
+    "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply",
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2612.38455",
+    "paper_url": "https://arxiv.org/abs/2612.38455",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+    "authors": "Guangyang Wu, Zhibin Qin, Wenting Luan, Xiufeng Song, Wenzhen Li...",
+    "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2612.38306",
+    "paper_url": "https://arxiv.org/abs/2612.38306",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+    "authors": "Zhen Fang, Xinyu Liu, Zhiming Zhang, Yiran Zhu, Qisheng Su...",
+    "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent respon",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.39200",
+    "paper_url": "https://arxiv.org/abs/2612.39200",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+    "authors": "Tianshan Zhang, Arsh Chawla, Akira Zhao, Yue Yang, Hao Tang...",
+    "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reaso",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.38446",
+    "paper_url": "https://arxiv.org/abs/2612.38446",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+    "authors": "Taekhyun Park, Minseop Kim, Sunghyun Sim, Hyerim Bae",
+    "summary": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Contr",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.38982",
+    "paper_url": "https://arxiv.org/abs/2612.38982",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+    "authors": "Tianyi Tang, Yuyang Li, Jie-Jing Shao, Haiyan Yin",
+    "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as ",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.38570",
+    "paper_url": "https://arxiv.org/abs/2612.38570",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+    "authors": "Haolin He, Zheqi Dai, Yuan Feng, Kexin Huang, Yudi Shi...",
+    "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to ",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.38500",
+    "paper_url": "https://arxiv.org/abs/2612.38500",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+    "authors": "Shuyao Xu, Xinyu Zhu, Wei-Lin Chen, Zhepei Wei, Rongcan Pei...",
+    "summary": "Language agents are increasingly deployed in complex environments, and every deployment leaves behind trajectories. Rebuilding the environment for post-training, as reinforcement learning requires, is",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.38896",
+    "paper_url": "https://arxiv.org/abs/2612.38896",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+    "authors": "Sohyun An, Tong Xie, Cho-Jui Hsieh",
+    "summary": "General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual i",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.20083",
+    "paper_url": "https://arxiv.org/abs/2612.20083",
+    "published_at": "2026-12-12",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Roll-JEPA: Compressing the World Without Losing Control",
+    "authors": "Fan Yang, Yuting Su, Yuncheng You, Zesen Gan, Fugui Fan...",
+    "summary": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficien",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.37438",
+    "paper_url": "https://arxiv.org/abs/2612.37438",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Gated and Higher-Rank Delta Learning",
+    "authors": "Steve Ta, Yifan Zhang, Shuzhen Li, Jianyi Zhang, Hossein Valavi",
+    "summary": "Deep Delta Learning (DDL) corrects one key-value prediction per sublayer, leaving the residual state unchanged in directions orthogonal to the key. We derive two extensions from a common weighted ridg",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.38228",
+    "paper_url": "https://arxiv.org/abs/2612.38228",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+    "authors": "Sicheng Yang, Hongqiu Wang, Haipeng Zhou, Fei Song, Jiashu Xu...",
+    "summary": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict wh",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.39464",
+    "paper_url": "https://arxiv.org/abs/2612.39464",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "ALBUM: Asset Localization By Unified Matching",
+    "authors": "Huachen Gao, Xin Zhang, Youjia Zhang, Sibo Wu, Wending Zhou...",
+    "summary": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a libr",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.39740",
+    "paper_url": "https://arxiv.org/abs/2612.39740",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+    "authors": "Xudong Jiang, Philipp Lindenberger, Paul-Edouard Sarlin, Silvano Galliani, Christoph Vogel...",
+    "summary": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints. Conversely, classical optimization achieves ",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.35478",
+    "paper_url": "https://arxiv.org/abs/2612.35478",
+    "published_at": "2026-12-21",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+    "authors": "Chaoyi Huang, Gangyi Luo",
+    "summary": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.29884",
+    "paper_url": "https://arxiv.org/abs/2612.29884",
+    "published_at": "2026-12-21",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
+    "authors": "Stephanie Milani, Zhicheng Zhang, Nicholay Topin, Lirong Xia, Fei Fang",
+    "summary": "An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.32469",
+    "paper_url": "https://arxiv.org/abs/2612.32469",
+    "published_at": "2026-12-19",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "The Geometry of Action-Induced Change in World Models",
+    "authors": "Yupu Yao, Lu Cheng",
+    "summary": "World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show tha",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.39633",
+    "paper_url": "https://arxiv.org/abs/2612.39633",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  },
+  {
+    "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+    "authors": "Zhuoyu Wu, Wenhui Ou, Qinchen Wu, Mingze Sun, Pei-Sze Tan...",
+    "summary": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment faces video-style failures caused by camera displacement, motion blur, transient defo",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.39286",
+    "paper_url": "https://arxiv.org/abs/2612.39286",
+    "published_at": "2026-12-23",
+    "date": "2026-12-24"
+  }
+]
