@@ -1,0 +1,302 @@
+[
+  {
+    "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+    "authors": "Shengqiong Wu, Michael Ying Yang, Long Chen, Angela Dai, Ranjay Krishna...",
+    "summary": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that chan",
+    "categories": "cs.CV",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41457v1",
+    "abs_url": "https://arxiv.org/abs/2612.41457v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "authors": "Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo...",
+    "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover ",
+    "categories": "cs.CV",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41456v1",
+    "abs_url": "https://arxiv.org/abs/2612.41456v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "authors": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag",
+    "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41455v1",
+    "abs_url": "https://arxiv.org/abs/2612.41455v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "authors": "Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo...",
+    "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled",
+    "categories": "cs.RO, cs.AI, cs.CV",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41454v1",
+    "abs_url": "https://arxiv.org/abs/2612.41454v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "StreamFork: Ultra-Fast Parallel Streaming Video Reasoning",
+    "authors": "You Qin, Bobo Li, Roger Zimmermann, Hao Fei",
+    "summary": "Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generat",
+    "categories": "cs.CV",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41453v1",
+    "abs_url": "https://arxiv.org/abs/2612.41453v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang...",
+    "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte",
+    "categories": "cs.CL",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41450v1",
+    "abs_url": "https://arxiv.org/abs/2612.41450v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "RGBX-SR: RGB-Guided Intrinsic Super-Resolution",
+    "authors": "George Z. Wei, Michael Fischer, Krishna Kumar Singh, Jae Shin Yoon",
+    "summary": "Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks, yet existing prediction models often produce low-resolution outputs. We addres",
+    "categories": "cs.CV",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41449v1",
+    "abs_url": "https://arxiv.org/abs/2612.41449v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Strongly Language-Centric Causal World Models",
+    "authors": "Shengqu Cai, Jiuhai Chen, Zhiyang Xu, Hansheng Chen, Boyang Deng...",
+    "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41447v1",
+    "abs_url": "https://arxiv.org/abs/2612.41447v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "authors": "Guian Fang, Dongyue Lu, Shengju Qian, Hanlin Chen, Dixuan Lin...",
+    "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and f",
+    "categories": "cs.CV",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41443v1",
+    "abs_url": "https://arxiv.org/abs/2612.41443v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+    "authors": "Wei Cao, Hao Zhang, Jiapeng Tang, Yuxuan Xue, Yulun Wu...",
+    "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video m",
+    "categories": "cs.CV",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41441v1",
+    "abs_url": "https://arxiv.org/abs/2612.41441v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots",
+    "authors": "Jonguk Cheon, Jeonghwa Heo, Seokjin Park, Yeonsoo Park, Gyeongrak Choe...",
+    "summary": "Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to th",
+    "categories": "cs.RO, cs.CV",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41439v1",
+    "abs_url": "https://arxiv.org/abs/2612.41439v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "authors": "Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, Changwei Peng...",
+    "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks withi",
+    "categories": "cs.RO, cs.AI",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41437v1",
+    "abs_url": "https://arxiv.org/abs/2612.41437v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "authors": "Guanlin Mo, Kangke Cheng, Hu Ding",
+    "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large ",
+    "categories": "cs.AI",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41435v1",
+    "abs_url": "https://arxiv.org/abs/2612.41435v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan",
+    "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc",
+    "categories": "cs.LG, cs.AI, cs.CL",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41432v1",
+    "abs_url": "https://arxiv.org/abs/2612.41432v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+    "authors": "Wanqiong Deng, Zixiang Xu, Yue Zhao",
+    "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it cha",
+    "categories": "cs.CL",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41429v1",
+    "abs_url": "https://arxiv.org/abs/2612.41429v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "authors": "Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi",
+    "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection ",
+    "categories": "cs.AI, cs.LG",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41428v1",
+    "abs_url": "https://arxiv.org/abs/2612.41428v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+    "authors": "Mika Littor, Aakanksha Naik, Eric Horvitz, Tom Hope",
+    "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about aty",
+    "categories": "cs.CL, cs.AI, cs.DL",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41423v1",
+    "abs_url": "https://arxiv.org/abs/2612.41423v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Learning to Trade Efficiently with Financial World Models",
+    "authors": "Humzah Merchant, Bradford Levy, Randall Balestriero",
+    "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into pred",
+    "categories": "cs.LG",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41421v1",
+    "abs_url": "https://arxiv.org/abs/2612.41421v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+    "authors": "Filippo de Feo",
+    "summary": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimens",
+    "categories": "math.OC, cs.LG, math.PR",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41420v1",
+    "abs_url": "https://arxiv.org/abs/2612.41420v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+    "authors": "Tafheem Ul Islam Malik, Iram Naseer, Tajamul Ashraf, Janibul Bashir",
+    "summary": "Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-",
+    "categories": "cs.CV",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41416v1",
+    "abs_url": "https://arxiv.org/abs/2612.41416v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "GeoPlan: Geometric Foundation Model as a Planner",
+    "authors": "Zanming Huang, Zixun Huang, Cho-Ying Wu, Jinsu Yoo, Hengyuan Zhang...",
+    "summary": "We propose GeoPlan, a simple approach that directly adapts the geometric foundation model (GFM) VGGT-$Ω$ into an effective end-to-end planner. By reusing the GFM's cross-frame processing and camera-po",
+    "categories": "cs.CV",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41410v1",
+    "abs_url": "https://arxiv.org/abs/2612.41410v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+    "authors": "Shengrong Gu, Peiyan Guan, Yequan Bie, Duo Li, Quande Liu...",
+    "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-",
+    "categories": "cs.CV",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41409v1",
+    "abs_url": "https://arxiv.org/abs/2612.41409v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+    "authors": "Hazel Mak",
+    "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In ",
+    "categories": "math.GR, cs.AI",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41408v1",
+    "abs_url": "https://arxiv.org/abs/2612.41408v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+    "authors": "Mehmet Iscan",
+    "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees ",
+    "categories": "cs.AI, cs.CL",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41406v1",
+    "abs_url": "https://arxiv.org/abs/2612.41406v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Discriminative Flow Matching: A Teacher-Guided Feature Regularize",
+    "authors": "Om Govind Jha, Manoj Bamniya, Ayon Borthakur",
+    "summary": "We investigate whether a teacher-guided latent vector field can serve as a feature-space regularizer for discriminative visual representation learning. We introduce Discriminative Flow Matching (DFM),",
+    "categories": "cs.CV",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41405v1",
+    "abs_url": "https://arxiv.org/abs/2612.41405v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Distance based feature selection for microRNA-cancer classification",
+    "authors": "Aljosa Marjanovic, Annika Betken, Catharina Gerarda Maria Groothuis-Oudshoorn, Johan de Rooij, Katharina Proksch",
+    "summary": "MicroRNA (miRNA) expression profiles are of interest as potential cancer biomarkers, but the large number of measured miRNAs and the need to consider combinations of features make informative panel se",
+    "categories": "stat.ML, cs.LG",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41404v1",
+    "abs_url": "https://arxiv.org/abs/2612.41404v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Improved Analysis of Stein Variational Gradient Descent",
+    "authors": "Zijian Liu, Soumyadip Ghosh, Yingdong Lu, Tomasz Nowicki",
+    "summary": "Stein Variational Gradient Descent (SVGD) is a particle-based variational inference method that transports a collection of particles toward a target distribution through deterministic interacting upda",
+    "categories": "cs.LG, math.OC, stat.ML",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41400v1",
+    "abs_url": "https://arxiv.org/abs/2612.41400v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "authors": "Muchan Deng, Xiaoyu Zhang, Shuai Wang, Chao Shen",
+    "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, ",
+    "categories": "cs.CR, cs.AI, cs.CL",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41397v1",
+    "abs_url": "https://arxiv.org/abs/2612.41397v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Every Sign Counts: Human-in-the-Loop Mining for Sign Spotting in News Videos",
+    "authors": "Sumit Chaturvedi, Suvrat Chaturvedi, Julie Dorsey",
+    "summary": "Progress in sign language translation has been driven by large corpora of subtitled continuous signing, most prominently for British Sign Language (BSL), where sign-spotting has further turned subtitl",
+    "categories": "cs.CV",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41394v1",
+    "abs_url": "https://arxiv.org/abs/2612.41394v1",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Waterproof River: An AI Tutor for Waterproof",
+    "authors": "Dick Arends, Pim Otte, Mikołaj Pujanek, Jim Portegies",
+    "summary": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives add",
+    "categories": "cs.AI, cs.HC",
+    "published": "2026-12-24",
+    "pdf_url": "https://arxiv.org/pdf/2612.41392v1",
+    "abs_url": "https://arxiv.org/abs/2612.41392v1",
+    "date": "2026-12-25"
+  }
+]
