@@ -1,0 +1,302 @@
+[
+  {
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "authors": "Yuanhang Xiao, Weijia Zhang, Qiyi Wang, Dongming Zhang, Zetao Lian...",
+    "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request",
+    "upvotes": 134,
+    "url": "https://huggingface.co/papers/2612.41291",
+    "paper_url": "https://arxiv.org/abs/2612.41291",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang...",
+    "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte",
+    "upvotes": 104,
+    "url": "https://huggingface.co/papers/2612.41450",
+    "paper_url": "https://arxiv.org/abs/2612.41450",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "authors": "Cheng Yang, Youjin Wang, Kun Liu, Haiyuan Wan, Xiang Liu...",
+    "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and o",
+    "upvotes": 79,
+    "url": "https://huggingface.co/papers/2612.31967",
+    "paper_url": "https://arxiv.org/abs/2612.31967",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "authors": "Mingfei Lu, Xixuan Hao, Zinuo Li, Xichong Zhang, Zhuo Cai",
+    "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid rec",
+    "upvotes": 72,
+    "url": "https://huggingface.co/papers/2612.32186",
+    "paper_url": "https://arxiv.org/abs/2612.32186",
+    "published_at": "2026-12-19",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Omni-Agent: Harnessing Agents for Any Modality",
+    "authors": "Hao Fei, Mingyang Hao, Tianjie Ju, Bobo Li, Shengqiong Wu",
+    "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-m",
+    "upvotes": 49,
+    "url": "https://huggingface.co/papers/2612.35524",
+    "paper_url": "https://arxiv.org/abs/2612.35524",
+    "published_at": "2026-12-21",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "authors": "Guanxu Chen, Qihao Lin, Jingyi Yang, Xiaoya Lu, Xuhao Hu...",
+    "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and",
+    "upvotes": 47,
+    "url": "https://huggingface.co/papers/2612.39353",
+    "paper_url": "https://arxiv.org/abs/2612.39353",
+    "published_at": "2026-12-23",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+    "authors": "Yuxue Yang, Chenjie Cao, Yisu Zhang, Xuhui Zuo, Yuyang Yin...",
+    "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separat",
+    "upvotes": 36,
+    "url": "https://huggingface.co/papers/2612.39578",
+    "paper_url": "https://arxiv.org/abs/2612.39578",
+    "published_at": "2026-12-23",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "authors": "Yin Xie, Yunyao Yan, Weisong Liu, Feilong Tang, Zijun Li...",
+    "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rat",
+    "upvotes": 32,
+    "url": "https://huggingface.co/papers/2612.38897",
+    "paper_url": "https://arxiv.org/abs/2612.38897",
+    "published_at": "2026-12-23",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "authors": "Yingxin Li, Mingqiao Liu, Kaiyu Jiang, Yiyang Fan, Muxi Diao...",
+    "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and contex",
+    "upvotes": 31,
+    "url": "https://huggingface.co/papers/2612.41368",
+    "paper_url": "https://arxiv.org/abs/2612.41368",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "authors": "Guian Fang, Dongyue Lu, Shengju Qian, Hanlin Chen, Dixuan Lin...",
+    "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and f",
+    "upvotes": 24,
+    "url": "https://huggingface.co/papers/2612.41443",
+    "paper_url": "https://arxiv.org/abs/2612.41443",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "MoRA-World: A World Robots Can Practice In",
+    "authors": "Ye Fang, Shuai Yang, Xin Ma, Yixuan Li, Dongzhou Cheng...",
+    "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many ",
+    "upvotes": 17,
+    "url": "https://huggingface.co/papers/2612.40964",
+    "paper_url": "https://arxiv.org/abs/2612.40964",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+    "authors": "Wei Cao, Hao Zhang, Jiapeng Tang, Yuxuan Xue, Yulun Wu...",
+    "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video m",
+    "upvotes": 15,
+    "url": "https://huggingface.co/papers/2612.41441",
+    "paper_url": "https://arxiv.org/abs/2612.41441",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "authors": "Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo...",
+    "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.41454",
+    "paper_url": "https://arxiv.org/abs/2612.41454",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+    "authors": "Lucian Bicsi",
+    "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token s",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.40502",
+    "paper_url": "https://arxiv.org/abs/2612.40502",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Nesterov Policy Optimization",
+    "authors": "Yuzhong Zhao, Lingjie Jiang, Yilin Jia, Xun Wu, Daixuan Cheng...",
+    "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollo",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.41057",
+    "paper_url": "https://arxiv.org/abs/2612.41057",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+    "authors": "Yiheng Sun, Huifei Wang, Yancheng Zhu, Zhenyu Li, Zebin Zhao...",
+    "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a per",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2612.40097",
+    "paper_url": "https://arxiv.org/abs/2612.40097",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+    "authors": "Wanshui Gan, Jinghao Yan, Kaixu Chen, Xinyu Lian, Qiao Yu...",
+    "summary": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs t",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2612.39846",
+    "paper_url": "https://arxiv.org/abs/2612.39846",
+    "published_at": "2026-12-23",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+    "authors": "Maxim Divilkovskiy",
+    "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the opt",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.38130",
+    "paper_url": "https://arxiv.org/abs/2612.38130",
+    "published_at": "2026-12-23",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+    "authors": "Xiaoyang Yi, Wei Zhang, Qi Guo, Xiang Zeng, Tong Niu...",
+    "summary": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in consider",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.32047",
+    "paper_url": "https://arxiv.org/abs/2612.32047",
+    "published_at": "2026-12-19",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+    "authors": "Xinyu Lian, Jian Mao, Wanshui Gan, Jinghao Yan, Kaixu Chen...",
+    "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-read",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.39800",
+    "paper_url": "https://arxiv.org/abs/2612.39800",
+    "published_at": "2026-12-23",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+    "authors": "Hongjian Zhou, Sean Wu, Jinge Wu, Jaewon Lee, Junchi Yu...",
+    "summary": "A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model's activations",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.37326",
+    "paper_url": "https://arxiv.org/abs/2612.37326",
+    "published_at": "2026-12-22",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan",
+    "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.41432",
+    "paper_url": "https://arxiv.org/abs/2612.41432",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+    "authors": "Yuchi Wang, Xinyu Fang, Rongyao Fang, Tiancheng Gu, Weihao Yu...",
+    "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.41332",
+    "paper_url": "https://arxiv.org/abs/2612.41332",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+    "authors": "Xiaoyan Fan, Lin Gu, Youhui Yun, Chencheng Han, Xun Chen...",
+    "summary": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a seconda",
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.31909",
+    "paper_url": "https://arxiv.org/abs/2612.31909",
+    "published_at": "2026-12-19",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+    "authors": "SingVL Team, Yichen Bai, Jialun Cai, Zhihao Chen, Liangbo He...",
+    "summary": "General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not en",
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.33738",
+    "paper_url": "https://arxiv.org/abs/2612.33738",
+    "published_at": "2026-12-20",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+    "authors": "Yan Hong, Ziheng Peng, Yujie Zhou, Zhihao Chen, Jun Lan...",
+    "summary": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle whe",
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.38977",
+    "paper_url": "https://arxiv.org/abs/2612.38977",
+    "published_at": "2026-12-23",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "authors": "Hongbo Zhao, Fanhu Zeng, Mingkun Yang, Fei Zhu, Zhibo Yang...",
+    "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supe",
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.39741",
+    "paper_url": "https://arxiv.org/abs/2612.39741",
+    "published_at": "2026-12-23",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+    "authors": "Yongkang Yang, Zhezheng Hao, Jiarui Yu, Hong Wang, Lixin Liu...",
+    "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or enviro",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.40749",
+    "paper_url": "https://arxiv.org/abs/2612.40749",
+    "published_at": "2026-12-24",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+    "authors": "Marlena Flüh, Tolga Erdönmez, Johannes Lohmöller, Soo-Yon Kim, Sandra Geisler...",
+    "summary": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.37946",
+    "paper_url": "https://arxiv.org/abs/2612.37946",
+    "published_at": "2026-12-22",
+    "date": "2026-12-25"
+  },
+  {
+    "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+    "authors": "Yunheng Li, Hao Li, Yi Zhang, Yanqing Sheng, Qibin Hou...",
+    "summary": "Previous spatial understanding approaches typically rely on vision-language models (VLMs) to generate spatial answers either directly from video or with the aid of geometric features and tools. Howeve",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.30876",
+    "paper_url": "https://arxiv.org/abs/2612.30876",
+    "published_at": "2026-12-18",
+    "date": "2026-12-25"
+  }
+]
