@@ -1,0 +1,122 @@
+[
+  {
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "authors": "Yiran Guan, Cheng Wang, Yuhan Liu, Pei Fu, Zhenbo Luo...",
+    "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover ",
+    "upvotes": 47,
+    "url": "https://huggingface.co/papers/2612.41456",
+    "paper_url": "https://arxiv.org/abs/2612.41456",
+    "published_at": "2026-12-24",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+    "authors": "Chengxiang Huang, Haopeng Zhang, Rui Dai, Kaikui Liu, Xiangxiang Chu...",
+    "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update ",
+    "upvotes": 38,
+    "url": "https://huggingface.co/papers/2612.34357",
+    "paper_url": "https://arxiv.org/abs/2612.34357",
+    "published_at": "2026-12-21",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+    "authors": "Geyi Fan, Yuji Wang, Yi Su, Tong Zhang, Shilin Ma...",
+    "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching",
+    "upvotes": 19,
+    "url": "https://huggingface.co/papers/2612.37610",
+    "paper_url": "https://arxiv.org/abs/2612.37610",
+    "published_at": "2026-12-23",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+    "authors": "Xinyuan Xie, Zheng Yu, Ruijie Zhang, Yibo Feng, Peizheng Yuan...",
+    "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepa",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.41334",
+    "paper_url": "https://arxiv.org/abs/2612.41334",
+    "published_at": "2026-12-24",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+    "authors": "Debangshu Banerjee, Hrishi Sunder, Changming Xu, Gagandeep Singh",
+    "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multi",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.39241",
+    "paper_url": "https://arxiv.org/abs/2612.39241",
+    "published_at": "2026-12-23",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+    "authors": "Keuntae Kim, Beomseok Lee, Yong Suk Choi",
+    "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show tha",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.40074",
+    "paper_url": "https://arxiv.org/abs/2612.40074",
+    "published_at": "2026-12-23",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+    "authors": "Weiyao Zhang, Guojin Zhong, Yue Han, Qirong Wen, Yunbo Tao...",
+    "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.40783",
+    "paper_url": "https://arxiv.org/abs/2612.40783",
+    "published_at": "2026-12-24",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+    "authors": "Qize Yu, Ziteng Cui, Yue Chen, Hongming Chen, Haojun Zhang...",
+    "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevail",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.27098",
+    "paper_url": "https://arxiv.org/abs/2612.27098",
+    "published_at": "2026-12-21",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+    "authors": "Minghui Guo, Linghao Liu, Meng Luo, Bobo Li, Hao Fei",
+    "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep p",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.37753",
+    "paper_url": "https://arxiv.org/abs/2612.37753",
+    "published_at": "2026-12-22",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+    "authors": "Yufeng Yuan, Shuaiting Li, Jiahao Wang, Jingye Chen, Qiuyu Wang...",
+    "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlene",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.35525",
+    "paper_url": "https://arxiv.org/abs/2612.35525",
+    "published_at": "2026-12-21",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+    "authors": "Shaocong Dong, Xiangjun Gao, Lihe Ding, Ping Yin, Dan Xu",
+    "summary": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left s",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.40423",
+    "paper_url": "https://arxiv.org/abs/2612.40423",
+    "published_at": "2026-12-24",
+    "date": "2026-12-28"
+  },
+  {
+    "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+    "authors": "Shaocong Dong, Lihe Ding, Feiyu Yao, Chenxiao Yang, Li Yi...",
+    "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alon",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.40471",
+    "paper_url": "https://arxiv.org/abs/2612.40471",
+    "published_at": "2026-12-24",
+    "date": "2026-12-28"
+  }
+]
