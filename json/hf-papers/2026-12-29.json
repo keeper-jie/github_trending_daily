@@ -1,0 +1,92 @@
+[
+  {
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "authors": "Yuning Gong, Chenjie Cao, Tengfei Wang, Yisu Zhang, Xuhui Zuo...",
+    "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstruc",
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2612.42213",
+    "paper_url": "https://arxiv.org/abs/2612.42213",
+    "published_at": "2026-12-25",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+    "authors": "Dwip Dalal, Chahit Jain, Aditya Potnis, Paul Pamichev, Yanlin Chen...",
+    "summary": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.27445",
+    "paper_url": "https://arxiv.org/abs/2612.27445",
+    "published_at": "2026-12-22",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+    "authors": "Yangzhuo Li, Yifu Chen, Shengpeng Ji, Shangyue Jia, Hongchen Pan...",
+    "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous ge",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.41890",
+    "paper_url": "https://arxiv.org/abs/2612.41890",
+    "published_at": "2026-12-25",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+    "authors": "Rongjie Huang, Ao Qu, Kaichen Zhou, Paul Pu Liang",
+    "summary": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller mod",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.41976",
+    "paper_url": "https://arxiv.org/abs/2612.41976",
+    "published_at": "2026-12-25",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+    "authors": "Jianxing Liu, Wan Huang, Siqi Meng, Yilin Xiao, Yu Liu...",
+    "summary": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or m",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.42483",
+    "paper_url": "https://arxiv.org/abs/2612.42483",
+    "published_at": "2026-12-26",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Code2World2Action: Code-Guided World Action Models",
+    "authors": "Wenrui Bao, Xinxin Liu, Bin Ren, Yunhao Ge, Yuzhang Shang",
+    "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence o",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.42338",
+    "paper_url": "https://arxiv.org/abs/2612.42338",
+    "published_at": "2026-12-25",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+    "authors": "Yecheng Wu, Song Han, Han Cai",
+    "summary": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.44397",
+    "paper_url": "https://arxiv.org/abs/2612.44397",
+    "published_at": "2026-12-28",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+    "authors": "Zhuoyu Wu, Wenhui Ou, Yixing Zhang, Dongjun Wu, Xuhong Qiu...",
+    "summary": "Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric ",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.44071",
+    "paper_url": "https://arxiv.org/abs/2612.44071",
+    "published_at": "2026-12-28",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+    "authors": "Prabal Gupta",
+    "summary": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries ",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.38874",
+    "paper_url": "https://arxiv.org/abs/2612.38874",
+    "published_at": "2026-12-23",
+    "date": "2026-12-29"
+  }
+]

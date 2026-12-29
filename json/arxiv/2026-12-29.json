@@ -1,0 +1,302 @@
+[
+  {
+    "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+    "authors": "Jiarun Liu, Yutang Ge, Xueqing Chen, Changhao Nai, Boxiao Wang...",
+    "summary": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework r",
+    "categories": "cs.LG",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44685v1",
+    "abs_url": "https://arxiv.org/abs/2612.44685v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
+    "authors": "Raoul Raftopoulos, Giacomo Morabito",
+    "summary": "Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are being devoted to enabling agent interconnection, coordination, and",
+    "categories": "cs.NI, cs.AI, cs.MA",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44684v1",
+    "abs_url": "https://arxiv.org/abs/2612.44684v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
+    "authors": "Bruno De Filippo, Carla Amatetti, Alessandro Vanelli-Coralli",
+    "summary": "Sixth-generation (6G) non-terrestrial networks promise ubiquitous coverage but operate under link-budget-limited spectral efficiency. Channel prediction emerges as a key technique to reduce pilot over",
+    "categories": "eess.SP, cs.AI",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44678v1",
+    "abs_url": "https://arxiv.org/abs/2612.44678v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
+    "authors": "Georgios Syllas, Kosmas Kritsis, Georgios Paraskevopoulos, Vassilis Katsouros",
+    "summary": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and evaluation framework ",
+    "categories": "cs.LG, cs.CL",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44674v1",
+    "abs_url": "https://arxiv.org/abs/2612.44674v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "ModuleFit: Preserving Module Composition in Model Merge",
+    "authors": "Ziheng Peng, Yan Hong, Jun Lan, Huijia Zhu, Weiqiang Wang...",
+    "summary": "Model merging combines fine-tuned experts into a single model without joint retraining. However, existing merging methods still fall well short of the experts they combine and remain less competitive ",
+    "categories": "cs.AI",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44671v1",
+    "abs_url": "https://arxiv.org/abs/2612.44671v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model",
+    "authors": "Igor Gabriel Ito Iwakiri, Rafael Bessa Loureiro, Nuno M. Delgado, Erick Giovani Sperandio Nascimento, Idelfonso B. R. Nogueira",
+    "summary": "A machine-learning surrogate trusted with discovery decisions must generalise from composition and available structure, and report uncertainty that a decision can use. Here we couple a multimodal pret",
+    "categories": "cs.LG, cond-mat.mtrl-sci",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44665v1",
+    "abs_url": "https://arxiv.org/abs/2612.44665v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "HeLEOsat: Estimating Surface Solar Irradiance from Low-Earth Orbit Satellite Observations",
+    "authors": "Lot E. van Neerbos, Max Aragon, Jose Gomez, Quentin Paletta, Peter Naylor...",
+    "summary": "Surface solar irradiance is currently measured by pyranometers at single points, estimated from geostationary satellites on kilometre-scale grids, or mapped locally from all-sky imagers whose maps are",
+    "categories": "cs.CV",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44654v1",
+    "abs_url": "https://arxiv.org/abs/2612.44654v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "GeoAct: Queryable Geometric Representations for Autonomous Driving",
+    "authors": "Hai Yang, Anqing Jiang, Wenliang Su, Yang Chen, Huiting Wang...",
+    "summary": "Driving stacks need scene geometry that is metric at inference time and that downstream modules can read without re-running a reconstruction. We present GeoAct, a calibration-aware encoder that turns ",
+    "categories": "cs.CV, cs.RO",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44652v1",
+    "abs_url": "https://arxiv.org/abs/2612.44652v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\\times 19$ Go",
+    "authors": "Jiaqing Xie, Ziheng Chi, Shifan Zhao",
+    "summary": "Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are different skills that one success rate mixes t",
+    "categories": "cs.CV, cs.AI",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44651v1",
+    "abs_url": "https://arxiv.org/abs/2612.44651v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "From Predictive Information to Intervention Value in Time Series Foundation Models",
+    "authors": "Lilian Xu, Bertrand Hassani",
+    "summary": "If observing another time series helps a forecaster, should the model give it more weight? Even a redundant view can change accuracy, and the same recent signal can elicit different responses. We isol",
+    "categories": "cs.CL",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44650v1",
+    "abs_url": "https://arxiv.org/abs/2612.44650v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms",
+    "authors": "Hadi Fares, Ammar Mohanna",
+    "summary": "We study preference learning for teams of seven simulated drones. Under neutral instructions, a language model chose the longer flight in 55.9% of 143 comparisons with step counts hidden and 93.7% on ",
+    "categories": "cs.MA, cs.LG",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44648v1",
+    "abs_url": "https://arxiv.org/abs/2612.44648v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Minimax Regret and Uniqueness of Optimal Stepsizes for Projected Online Gradient Descent",
+    "authors": "Erwan Meunier, Julien M. Hendrickx",
+    "summary": "Projected online gradient descent (OGD) attains the smallest worst-case static regret among deterministic projected span methods. We prove this result for a known horizon $T$ when the adversary suppli",
+    "categories": "cs.LG, math.OC",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44646v1",
+    "abs_url": "https://arxiv.org/abs/2612.44646v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Where Does the Video Go? Tracing and Steering Visual Evidence Flow for Hallucination Mitigation in VideoLLMs",
+    "authors": "Yukun He, Ke Liang, Tianrui Liu, Xiaoli Liang, Jun-Jie Huang",
+    "summary": "Video Large Language Models (VideoLLMs) remain prone to spatial and temporal hallucinations. Existing methods often treat these two types of hallucination in isolation, steering model decoding through",
+    "categories": "cs.CV",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44641v1",
+    "abs_url": "https://arxiv.org/abs/2612.44641v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Stability of human review allocation under shared Wasserstein uncertainty",
+    "authors": "Renlong Jie, Chen Chu, Zhiqi Shao",
+    "summary": "In classification workflows that combine artificial intelligence (AI) with human review, a team must allocate a fixed number of reviews using benefit estimates drawn from selectively recorded judgment",
+    "categories": "cs.LG",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44638v1",
+    "abs_url": "https://arxiv.org/abs/2612.44638v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning",
+    "authors": "Peng Cui, Xiaotian Lin, Hongcheng Gao, Luqing Wang, Yuyu Luo...",
+    "summary": "Large language model unlearning seeks to remove unwanted knowledge without costly retraining. Prevailing unlearning methods typically rely on suppression-based approaches that lower the probability of",
+    "categories": "cs.AI",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44629v1",
+    "abs_url": "https://arxiv.org/abs/2612.44629v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+    "authors": "Jianlei Chang, Weiyu Guo, Xiangyu Xu",
+    "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (",
+    "categories": "cs.RO, cs.AI, cs.LG",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44628v1",
+    "abs_url": "https://arxiv.org/abs/2612.44628v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Track-Aligned Interaction Modeling for Group Activity Recognition",
+    "authors": "Amirreza M. Shebly, Doruk Oner",
+    "summary": "Understanding group activities in video requires reasoning about individual actions and their contextual relationships over time. We present a context-aware interaction modeling approach that represen",
+    "categories": "cs.CV",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44625v1",
+    "abs_url": "https://arxiv.org/abs/2612.44625v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
+    "authors": "Jincheng Wang, Min Zheng",
+    "summary": "Path-directed testing for large language model (LLM) agents is an essential yet unmet need. Enterprises govern agent workflows with natural-language directives (e.g., skills, system prompts, and stand",
+    "categories": "cs.AI, cs.SE",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44623v1",
+    "abs_url": "https://arxiv.org/abs/2612.44623v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Inverse Forcing for World Action Modeling",
+    "authors": "Lihong Lin, Kaining Ying, Guanglu Wan, Jie Hu, Henghui Ding",
+    "summary": "World Action Models (WAMs) unify visual prediction and robotic control by jointly modeling future observations and actions. However, accurate forward prediction can rely on statistical patterns in dem",
+    "categories": "cs.RO, cs.AI, cs.CV",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44619v1",
+    "abs_url": "https://arxiv.org/abs/2612.44619v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Parts by Boundaries: Native Part-Aware 3D Generation with Seg-Voxel Representation",
+    "authors": "Junlin Hao, Jiatong Xia, Xibin Song, Senbo Wang, Zongming Guo...",
+    "summary": "Recent 3D generative models produce high-quality assets but typically treat objects as monolithic shapes. Existing part-aware approaches address this limitation through external segmentation, predefin",
+    "categories": "cs.CV",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44617v1",
+    "abs_url": "https://arxiv.org/abs/2612.44617v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
+    "authors": "Peng Ying, Zhongnian Li, Xinzheng Xu, Zhixiao Wang",
+    "summary": "When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when us",
+    "categories": "cs.CR, cs.AI",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44616v1",
+    "abs_url": "https://arxiv.org/abs/2612.44616v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Gradient-Guided Fine-Tuning",
+    "authors": "Dushyant Singh Chauhan, Nils Lukas",
+    "summary": "Supervised fine-tuning (SFT) trains language models to reproduce reference responses token by token, although different reasoning trajectories can support the same correct answer. We introduce Gradien",
+    "categories": "cs.LG, cs.CL",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44613v1",
+    "abs_url": "https://arxiv.org/abs/2612.44613v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Approximate Graph Networks Contain Exact Dynamic Programs",
+    "authors": "Danilo Numeroso",
+    "summary": "Neural algorithmic reasoning trains networks to execute algorithms, in the hope that they inherit their properties: exact answers, on inputs of any size. Whether this happens is usually judged by accu",
+    "categories": "cs.LG",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44607v1",
+    "abs_url": "https://arxiv.org/abs/2612.44607v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Sobol-leverage collocation sets for the quasi-Newton phase of physics-informed neural network training",
+    "authors": "Kevin von Bargen",
+    "summary": "Physics-informed neural networks minimize a residual functional discretized at collocation points, and two-phase training pipelines continue pre-training with a quasi-Newton (QN) phase. Existing pipel",
+    "categories": "cs.LG, math.NA",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44597v1",
+    "abs_url": "https://arxiv.org/abs/2612.44597v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+    "authors": "Jiacheng Sui, Zhongxu Sun, Zhicheng Liu, Wenlin Liu, Ting-Bing Xu...",
+    "summary": "Real-time visual control requires balancing deliberate reasoning against strict reaction budgets. Existing vision-language-action (VLA) policies face a sharp trade-off: autoregressive controllers suff",
+    "categories": "cs.AI",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44595v1",
+    "abs_url": "https://arxiv.org/abs/2612.44595v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "The Price of Joint Differential Privacy in Bandits",
+    "authors": "Chi Quan Luu",
+    "summary": "In a bandit problem with one new person per round, joint differential privacy (JDP) protects each person's data against all the others, who do not see that person's arm. Trace privacy is stronger: it ",
+    "categories": "cs.LG, cs.CR, stat.ML",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44592v1",
+    "abs_url": "https://arxiv.org/abs/2612.44592v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "AdaPolar: Noise-Aware Polar Optimization for Deep Learning",
+    "authors": "Mingyu Gao, Yijun Liu, Changhong Cai, Youxin Jiang, Yilin Wang...",
+    "summary": "A small singular value of a stochastic gradient can reflect either a weak, persistent learning signal or minibatch noise -- two cases calling for opposite updates. Because raw singular energy multipli",
+    "categories": "cs.LG, cs.AI",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44591v1",
+    "abs_url": "https://arxiv.org/abs/2612.44591v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+    "authors": "Viet Anh Nguyen, Tue Minh Truong, Gia Nam Vu, Thi Ha Nguyen, Vu Tuan Dat Pham",
+    "summary": "Large language model (LLM) agents increasingly rely on agentic workflows to coordinate reasoning, tool use, and multi-step execution. Automatically improving these workflows remains challenging: aggre",
+    "categories": "cs.AI",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44590v1",
+    "abs_url": "https://arxiv.org/abs/2612.44590v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "Easy to Call, Hard to Use Effectively: Learning How and When to Use Visual Tools in Small MLLM Agents",
+    "authors": "Jiwan Kim, Kibum Kim, Byung-Kwan Lee, Chanyoung Park",
+    "summary": "Multimodal large language models (MLLMs) trained with reinforcement learning with verifiable rewards on tool-using trajectories (Tool-RLVR) have become agents that call visual tools such as zooming an",
+    "categories": "cs.CV",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44588v1",
+    "abs_url": "https://arxiv.org/abs/2612.44588v1",
+    "date": "2026-12-29"
+  },
+  {
+    "title": "QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution",
+    "authors": "Haiyang Xiao, Weiqing Li, Guohua Liu, Yuewei Zhang",
+    "summary": "Post-training quantization (PTQ) is crucial for efficient LLM deployment but often suffers from activation outliers, leading to significant accuracy degradation. Traditional calibration methods rely o",
+    "categories": "cs.LG, cs.CL",
+    "published": "2026-12-28",
+    "pdf_url": "https://arxiv.org/pdf/2612.44586v1",
+    "abs_url": "https://arxiv.org/abs/2612.44586v1",
+    "date": "2026-12-29"
+  }
+]
