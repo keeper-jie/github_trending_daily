@@ -1,0 +1,222 @@
+[
+  {
+    "title": "When Agents Can Rewrite Model Weights",
+    "authors": "Yutao Sun, Yue Xu, Mingshuai Chen, Tiancheng Zhao",
+    "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for m",
+    "upvotes": 53,
+    "url": "https://huggingface.co/papers/2612.44245",
+    "paper_url": "https://arxiv.org/abs/2612.44245",
+    "published_at": "2026-12-28",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+    "authors": "Yanghao Wang, Hongrui Wang, Dong Liang, Yiling Kuang, Bowen Dong...",
+    "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have ",
+    "upvotes": 53,
+    "url": "https://huggingface.co/papers/2612.45409",
+    "paper_url": "https://arxiv.org/abs/2612.45409",
+    "published_at": "2026-12-28",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+    "authors": "Zimu Zhang, Chenghong Li, Ziming Quan, Lingwei Dang, Wei Min...",
+    "summary": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative mul",
+    "upvotes": 29,
+    "url": "https://huggingface.co/papers/2612.45443",
+    "paper_url": "https://arxiv.org/abs/2612.45443",
+    "published_at": "2026-12-28",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+    "authors": "Ziming Li, Jiatan Huang, Xiaoguang Guo, Xiao-ming Wu, Zehong Wang...",
+    "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often",
+    "upvotes": 26,
+    "url": "https://huggingface.co/papers/2612.43788",
+    "paper_url": "https://arxiv.org/abs/2612.43788",
+    "published_at": "2026-12-27",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+    "authors": "Yunqiao Yang, Yuhao Liu, Jiale Yuan, Rongjin Guo, Dong Liang...",
+    "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creatin",
+    "upvotes": 19,
+    "url": "https://huggingface.co/papers/2612.45348",
+    "paper_url": "https://arxiv.org/abs/2612.45348",
+    "published_at": "2026-12-28",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+    "authors": "Yuzhuo Chen, Xinyu Wang, Huafeng Shi, Haoqin Hong, Jiahang Tu...",
+    "summary": "Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded ",
+    "upvotes": 18,
+    "url": "https://huggingface.co/papers/2612.43752",
+    "paper_url": "https://arxiv.org/abs/2612.43752",
+    "published_at": "2026-12-27",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+    "authors": "Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi...",
+    "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but",
+    "upvotes": 17,
+    "url": "https://huggingface.co/papers/2612.47147",
+    "paper_url": "https://arxiv.org/abs/2612.47147",
+    "published_at": "2026-12-29",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
+    "authors": "Shengda Fan, Zihao Tang, Shengze Huang, Murong Ma, Haizhen Huang...",
+    "summary": "Training long-horizon large language model (LLM) agents with outcome-based reinforcement learning poses a credit-assignment challenge. GRPO assigns the same trajectory-level advantage to all actions, ",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2612.37570",
+    "paper_url": "https://arxiv.org/abs/2612.37570",
+    "published_at": "2026-12-22",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+    "authors": "Zhiyi Hong, Shilin Li, Shoukun Han, Yuyang Ding, Mingqing Yuan...",
+    "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire prece",
+    "upvotes": 12,
+    "url": "https://huggingface.co/papers/2612.46746",
+    "paper_url": "https://arxiv.org/abs/2612.46746",
+    "published_at": "2026-12-29",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+    "authors": "Kaining Liu, Wuqiang Zheng, Xiang Yu, Wenjie Wang, Sunhao Dai...",
+    "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory arch",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.45943",
+    "paper_url": "https://arxiv.org/abs/2612.45943",
+    "published_at": "2026-12-29",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+    "authors": "Liang Yao, Fan Liu, Hongbo Lu, Xiang Gu, Yijun Shen...",
+    "summary": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-le",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.32781",
+    "paper_url": "https://arxiv.org/abs/2612.32781",
+    "published_at": "2026-12-29",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
+    "authors": "Louison Lu, Qi Pan, Ting-Hsuan Chen, Xinyu Huang, Wenbin He...",
+    "summary": "Though diffusion models can generate 360^circ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to the scarcity of 360^",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.46997",
+    "paper_url": "https://arxiv.org/abs/2612.46997",
+    "published_at": "2026-12-29",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+    "authors": "Mahir Labib Dihan, Mohammed Eunus Ali, Md Rizwan Parvez",
+    "summary": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-searc",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.44936",
+    "paper_url": "https://arxiv.org/abs/2612.44936",
+    "published_at": "2026-12-28",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models",
+    "authors": "Maojun Sun, Yancheng Yuan, Binyan Jiang, Ruijian Han, Jian Huang",
+    "summary": "Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.46070",
+    "paper_url": "https://arxiv.org/abs/2612.46070",
+    "published_at": "2026-12-29",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+    "authors": "Sneha Deshmukh",
+    "summary": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes fr",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.40754",
+    "paper_url": "https://arxiv.org/abs/2612.40754",
+    "published_at": "2026-12-24",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+    "authors": "Yifei Li, Jihang Wu, Yanran Zhang, Yu Zheng, Lei Chen...",
+    "summary": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfittin",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.47029",
+    "paper_url": "https://arxiv.org/abs/2612.47029",
+    "published_at": "2026-12-29",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "Human-Centered Reinforcement Learning",
+    "authors": "Stephanie Milani",
+    "summary": "Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement ",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.43363",
+    "paper_url": "https://arxiv.org/abs/2612.43363",
+    "published_at": "2026-12-27",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+    "authors": "Yingji Zhong, Xiaoji Zheng, Xiaoyang Guo, Xiaoyu Yue, Jiawang Bai...",
+    "summary": "Recent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that ",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.40603",
+    "paper_url": "https://arxiv.org/abs/2612.40603",
+    "published_at": "2026-12-24",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+    "authors": "Chongyu Fan, Gaowen Liu, Ramana Rao Kompella, Sijia Liu",
+    "summary": "Enabling robots to perform long-horizon manipulation requires combining high-level visual-language reasoning with low-level control. End-to-end policies, i.e., vision-language-action models (VLAs) and",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.45377",
+    "paper_url": "https://arxiv.org/abs/2612.45377",
+    "published_at": "2026-12-28",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
+    "authors": "Ranuga Disansa, U. S. Samarasinghe, Lasith Gunawardena",
+    "summary": "Automated skill extraction underpins workforce planning, yet most systems represent skills as flat labels with no notion of the responsibility level at which a skill is practiced. The Skills Framework",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2609.35806",
+    "paper_url": "https://arxiv.org/abs/2609.35806",
+    "published_at": "2026-12-24",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+    "authors": "Peiran Wu, Yunze Liu, Jing Wang, Haonan Ge, Yuchao Gu...",
+    "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privil",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.46308",
+    "paper_url": "https://arxiv.org/abs/2612.46308",
+    "published_at": "2026-12-29",
+    "date": "2026-12-30"
+  },
+  {
+    "title": "Discovering Efficient Formulas from Code World Models",
+    "authors": "Kai Ruan, Hao Sun",
+    "summary": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (G",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.47064",
+    "paper_url": "https://arxiv.org/abs/2612.47064",
+    "published_at": "2026-12-29",
+    "date": "2026-12-30"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "repo": "anthropics/rattle",
+    "description": "",
+    "language": "Rust",
+    "stars": 34422,
+    "forks": 2974,
+    "created_at": "2026-12-17T15:10:54Z",
+    "url": "https://github.com/anthropics/rattle",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "the-shop/mitnc",
+    "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+    "language": "",
+    "stars": 26183,
+    "forks": 751,
+    "created_at": "2026-12-19T13:24:49Z",
+    "url": "https://github.com/the-shop/mitnc",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "fursonek/smooth",
+    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "language": "Rust",
+    "stars": 12465,
+    "forks": 1367,
+    "created_at": "2026-12-24T22:29:12Z",
+    "url": "https://github.com/fursonek/smooth",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "jonathanmuller/NoModem",
+    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+    "language": "C",
+    "stars": 12383,
+    "forks": 1688,
+    "created_at": "2026-12-17T08:51:46Z",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "yetone/alma",
+    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "language": "Go",
+    "stars": 8150,
+    "forks": 1299,
+    "created_at": "2026-12-24T12:09:19Z",
+    "url": "https://github.com/yetone/alma",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "anomalyco/bloodshot",
+    "description": "A code-first film studio written in Blood",
+    "language": "C",
+    "stars": 7121,
+    "forks": 418,
+    "created_at": "2026-12-25T22:13:37Z",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "21ar/open-ui",
+    "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "language": "Python",
+    "stars": 6438,
+    "forks": 730,
+    "created_at": "2026-12-21T06:15:06Z",
+    "url": "https://github.com/21ar/open-ui",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "context-dot-dev/blood-browser",
+    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "language": "JavaScript",
+    "stars": 5119,
+    "forks": 385,
+    "created_at": "2026-12-25T22:36:33Z",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "Bndrwe/bob",
+    "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+    "language": "Python",
+    "stars": 5054,
+    "forks": 479,
+    "created_at": "2026-12-18T20:56:48Z",
+    "url": "https://github.com/Bndrwe/bob",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "PycKamil/skyfall",
+    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+    "language": "Swift",
+    "stars": 3356,
+    "forks": 266,
+    "created_at": "2026-12-19T22:45:06Z",
+    "url": "https://github.com/PycKamil/skyfall",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "LiteLoaderCC/LiteloaderCC",
+    "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+    "language": "JavaScript",
+    "stars": 3219,
+    "forks": 315,
+    "created_at": "2026-12-23T04:35:10Z",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "Taichu-AI/ZDTaichu5.1-4B",
+    "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+    "language": "Python",
+    "stars": 2888,
+    "forks": 4,
+    "created_at": "2026-12-18T15:11:56Z",
+    "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "zhinea/tinydroid",
+    "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "language": "C",
+    "stars": 2800,
+    "forks": 330,
+    "created_at": "2026-12-28T04:20:34Z",
+    "url": "https://github.com/zhinea/tinydroid",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "everettjf/PocketNT",
+    "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+    "language": "C++",
+    "stars": 2710,
+    "forks": 175,
+    "created_at": "2026-12-26T01:02:34Z",
+    "url": "https://github.com/everettjf/PocketNT",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "khanhduytran0/3uFPSync",
+    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "language": "Python",
+    "stars": 2269,
+    "forks": 381,
+    "created_at": "2026-12-19T10:07:18Z",
+    "url": "https://github.com/khanhduytran0/3uFPSync",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "andrew-babo/gflow4ai",
+    "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+    "language": "TypeScript",
+    "stars": 2095,
+    "forks": 53,
+    "created_at": "2026-12-29T09:47:29Z",
+    "url": "https://github.com/andrew-babo/gflow4ai",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "rysana-os/ftlc",
+    "description": "FTLC is a C and C++ compiler",
+    "language": "C++",
+    "stars": 2086,
+    "forks": 132,
+    "created_at": "2026-12-25T16:00:50Z",
+    "url": "https://github.com/rysana-os/ftlc",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "superdesk-one/superdesk",
+    "description": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents.",
+    "language": "",
+    "stars": 2048,
+    "forks": 1,
+    "created_at": "2026-12-20T10:29:22Z",
+    "url": "https://github.com/superdesk-one/superdesk",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "thom-heinrich/piratecontextprotocol",
+    "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
+    "language": "Python",
+    "stars": 1971,
+    "forks": 96,
+    "created_at": "2026-12-20T12:23:43Z",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "NarYuki/Droidmony",
+    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+    "language": "Kotlin",
+    "stars": 1965,
+    "forks": 182,
+    "created_at": "2026-12-28T08:05:24Z",
+    "url": "https://github.com/NarYuki/Droidmony",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "canaone-ca/canada-one",
+    "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+    "language": "JavaScript",
+    "stars": 1954,
+    "forks": 6,
+    "created_at": "2026-12-24T10:10:00Z",
+    "url": "https://github.com/canaone-ca/canada-one",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "vunokfertoas/codex-jailbreak",
+    "description": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+    "language": "Python",
+    "stars": 1952,
+    "forks": 245,
+    "created_at": "2026-12-21T22:18:06Z",
+    "url": "https://github.com/vunokfertoas/codex-jailbreak",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "pingdotgg/t3os",
+    "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+    "language": "Python",
+    "stars": 1864,
+    "forks": 144,
+    "created_at": "2026-12-21T09:14:37Z",
+    "url": "https://github.com/pingdotgg/t3os",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "Sudhendra/pretrain-index",
+    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+    "language": "TypeScript",
+    "stars": 1840,
+    "forks": 480,
+    "created_at": "2026-12-19T21:14:14Z",
+    "url": "https://github.com/Sudhendra/pretrain-index",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "RitOnchain/opentick",
+    "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+    "language": "HTML",
+    "stars": 1814,
+    "forks": 243,
+    "created_at": "2026-12-19T18:23:00Z",
+    "url": "https://github.com/RitOnchain/opentick",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "constantterm/gln",
+    "description": "",
+    "language": "Lean",
+    "stars": 1804,
+    "forks": 324,
+    "created_at": "2026-12-29T06:10:22Z",
+    "url": "https://github.com/constantterm/gln",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "brocketdesign/cat-cursor",
+    "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+    "language": "Swift",
+    "stars": 1683,
+    "forks": 303,
+    "created_at": "2026-12-25T02:53:11Z",
+    "url": "https://github.com/brocketdesign/cat-cursor",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "cihataykas/talktofit-3d-exercises",
+    "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+    "language": "Python",
+    "stars": 1651,
+    "forks": 293,
+    "created_at": "2026-12-23T12:08:43Z",
+    "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "51bodila/101-percent-of-astra-6.3",
+    "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+    "language": "PowerShell",
+    "stars": 1617,
+    "forks": 96,
+    "created_at": "2026-12-17T17:43:09Z",
+    "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+    "date": "2026-12-30"
+  },
+  {
+    "repo": "web-casa/divemakeup",
+    "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+    "language": "Go",
+    "stars": 1600,
+    "forks": 122,
+    "created_at": "2026-12-17T04:27:51Z",
+    "url": "https://github.com/web-casa/divemakeup",
+    "date": "2026-12-30"
+  }
+]
