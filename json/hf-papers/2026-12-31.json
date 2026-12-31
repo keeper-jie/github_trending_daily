@@ -1,0 +1,282 @@
+[
+  {
+    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "authors": "Suhwan Choi, Jaeyoon Jung, Seonghu Jeon, Woojin Cheong, MinSeo Kim...",
+    "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Ast",
+    "upvotes": 60,
+    "url": "https://huggingface.co/papers/2612.47164",
+    "paper_url": "https://arxiv.org/abs/2612.47164",
+    "published_at": "2026-12-29",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Omni Agents' Last Exam",
+    "authors": "Jiahao Wang, Yize Zhang, Yukai Huang, Tong Wu, Qize Yang...",
+    "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visu",
+    "upvotes": 49,
+    "url": "https://huggingface.co/papers/2612.48994",
+    "paper_url": "https://arxiv.org/abs/2612.48994",
+    "published_at": "2026-12-30",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Learning the dynamics of clinical trajectories during hospitalization",
+    "authors": "The LYNIC Project Team",
+    "summary": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental cha",
+    "upvotes": 32,
+    "url": "https://huggingface.co/papers/2612.47620",
+    "paper_url": "https://arxiv.org/abs/2612.47620",
+    "published_at": "2026-12-30",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "authors": "Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang, Xiaodi Li...",
+    "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of un",
+    "upvotes": 31,
+    "url": "https://huggingface.co/papers/2612.45391",
+    "paper_url": "https://arxiv.org/abs/2612.45391",
+    "published_at": "2026-12-28",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+    "authors": "Yawen Luo, Nanxuan Zhao, Ziwen Chen, Difan Liu, Haitian Zheng...",
+    "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from ",
+    "upvotes": 28,
+    "url": "https://huggingface.co/papers/2612.47191",
+    "paper_url": "https://arxiv.org/abs/2612.47191",
+    "published_at": "2026-12-29",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+    "authors": "Kuang Wang, Yunxin Li, Zhaokai Sun, Zhenyu Liu, Yitian Rong...",
+    "summary": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoi",
+    "upvotes": 22,
+    "url": "https://huggingface.co/papers/2612.46430",
+    "paper_url": "https://arxiv.org/abs/2612.46430",
+    "published_at": "2026-12-29",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+    "authors": "Yinhan Zhang, Xuyi Yang, Haoran Mo, Yue Ma, Zeyu Wang...",
+    "summary": "Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications. S",
+    "upvotes": 16,
+    "url": "https://huggingface.co/papers/2612.47616",
+    "paper_url": "https://arxiv.org/abs/2612.47616",
+    "published_at": "2026-12-30",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+    "authors": "Xiaoyang Chen, Zefeng He, Xinyu Zhang, Yunkai Chai, Dehong Zheng...",
+    "summary": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought",
+    "upvotes": 14,
+    "url": "https://huggingface.co/papers/2612.45939",
+    "paper_url": "https://arxiv.org/abs/2612.45939",
+    "published_at": "2026-12-29",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+    "authors": "Zijie Wu, Wenbo Hu, Wangbo Yu, Kunhao Liu, Menghan Xia...",
+    "summary": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by no",
+    "upvotes": 11,
+    "url": "https://huggingface.co/papers/2612.47186",
+    "paper_url": "https://arxiv.org/abs/2612.47186",
+    "published_at": "2026-12-29",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+    "authors": "Hongcheng Gao, Zelin Zheng, Alex Zhou, Jay Zhu, Shijia Ge...",
+    "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former",
+    "upvotes": 10,
+    "url": "https://huggingface.co/papers/2612.48731",
+    "paper_url": "https://arxiv.org/abs/2612.48731",
+    "published_at": "2026-12-30",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+    "authors": "Jianlei Chang, Weiyu Guo, Xiangyu Xu",
+    "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.44628",
+    "paper_url": "https://arxiv.org/abs/2612.44628",
+    "published_at": "2026-12-28",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+    "authors": "Yiyang Cai, Nan Chen, Rongchang Xie, Dengsheng Chen, Junwen Pan...",
+    "summary": "Reference-to-video (R2V) generation renders user-specified subjects faithfully, but only within a short clip whose reference set is fixed before generation begins. In practice, however, subjects often",
+    "upvotes": 8,
+    "url": "https://huggingface.co/papers/2612.46912",
+    "paper_url": "https://arxiv.org/abs/2612.46912",
+    "published_at": "2026-12-29",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+    "authors": "Minghong Cai, Zhenhao Yang, Kaixin Ding, Xiao Fu, Peiwen Sun...",
+    "summary": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data",
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.48799",
+    "paper_url": "https://arxiv.org/abs/2612.48799",
+    "published_at": "2026-12-30",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "OCR Without Neural Nets",
+    "authors": "Xingsong Ye, Yanglin Huang, Pinxuan Chen, Yuanjie Chen, Zhixian Li...",
+    "summary": "Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experimen",
+    "upvotes": 7,
+    "url": "https://huggingface.co/papers/2612.47867",
+    "paper_url": "https://arxiv.org/abs/2612.47867",
+    "published_at": "2026-12-30",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+    "authors": "Jingyang Chen, Chao Huang, Xianming Hu, Shaojie Zhang, Ruoceng Zhang...",
+    "summary": "Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive. We present InMem, a framework that uses a frozen ans",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.28931",
+    "paper_url": "https://arxiv.org/abs/2612.28931",
+    "published_at": "2026-12-19",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+    "authors": "Faisal Ladhak, Shantanu Acharya, Adi Renduchintala, Brian Chmiel, Santiago Akle Serano...",
+    "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.47240",
+    "paper_url": "https://arxiv.org/abs/2612.47240",
+    "published_at": "2026-12-29",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+    "authors": "Kishan Panaganti, Zixun Huang, Haitao Mi, Leowei Liang",
+    "summary": "Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long h",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.48151",
+    "paper_url": "https://arxiv.org/abs/2612.48151",
+    "published_at": "2026-12-30",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+    "authors": "Haowen Sun, Yiwei Zhang, Ruian Zeng, Yanran Zhang, Wenzhao Zheng...",
+    "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it dif",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.47118",
+    "paper_url": "https://arxiv.org/abs/2612.47118",
+    "published_at": "2026-12-29",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "authors": "Yuhan Guo, Pengfei Wang, Qiankun Shi, Feng Ji, Wang Qi...",
+    "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that lea",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.48821",
+    "paper_url": "https://arxiv.org/abs/2612.48821",
+    "published_at": "2026-12-30",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+    "authors": "Chak-Wing Mak, Zewen Yang, Xiaojie Zhang, Guanyu Zhu, Yuhan Rui...",
+    "summary": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horiz",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.47800",
+    "paper_url": "https://arxiv.org/abs/2612.47800",
+    "published_at": "2026-12-30",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+    "authors": "Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat, Ismini Lourentzou",
+    "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fi",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.31360",
+    "paper_url": "https://arxiv.org/abs/2612.31360",
+    "published_at": "2026-12-18",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+    "authors": "Guanjie Chen, Runjia Qian, Zile Wang, Kai Zou, Jiaxing Li...",
+    "summary": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head vers",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.48085",
+    "paper_url": "https://arxiv.org/abs/2612.48085",
+    "published_at": "2026-12-30",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+    "authors": "Jun-Chuan Chiew, Ching-Chun Huang, Chien-Yi Wang, Yi-Hsuan Tsai, Wei-Chen Chiu",
+    "summary": "Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions req",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.44220",
+    "paper_url": "https://arxiv.org/abs/2612.44220",
+    "published_at": "2026-12-28",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+    "authors": "Kangjie Chen, Xiangyu Li, Boyi Sun, Wenxuan Zeng, Choo Sin Wai...",
+    "summary": "Robot-use agents (RUAs) reduce latency through speculative decoding or by overlapping inference with motion. Yet they may still plan the same task from scratch each time. Instant-RUA shifts the focus ",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.46283",
+    "paper_url": "https://arxiv.org/abs/2612.46283",
+    "published_at": "2026-12-29",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
+    "authors": "Tianfei Ren, Minhao Jing, Haodong Li, Yiran Zhu, Zhen Fang...",
+    "summary": "Multimodal coding agents can already generate plausible 3D assets and scenes in Blender, but whether they can handle real production work remains unclear. A working 3D project is far more than a convi",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.43824",
+    "paper_url": "https://arxiv.org/abs/2612.43824",
+    "published_at": "2026-12-27",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+    "authors": "Seongyun Lee, Gangwoo Kim, Çağatay Demiralp, Suvodeep Majumder, Konstantinos Kanellis...",
+    "summary": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.47551",
+    "paper_url": "https://arxiv.org/abs/2612.47551",
+    "published_at": "2026-12-30",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+    "authors": "Noé Y. Flandre, Ananthu Aniraj, Roberto Interdonato, Hugo Riffaud de Turckheim, Sara Beery...",
+    "summary": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from eit",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.48898",
+    "paper_url": "https://arxiv.org/abs/2612.48898",
+    "published_at": "2026-12-30",
+    "date": "2026-12-31"
+  },
+  {
+    "title": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images",
+    "authors": "Yicheng Xu, Muting Wang, Jiayin Chen",
+    "summary": "AI-generated images can exhibit faint, non-periodic luminance blotches across large flat skies. Replacing the sky through a hard mask can leave adjacent sky pixels under different processing rules, cr",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.46857",
+    "paper_url": "https://arxiv.org/abs/2612.46857",
+    "published_at": "2026-12-29",
+    "date": "2026-12-31"
+  }
+]
