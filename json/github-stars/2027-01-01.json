@@ -1,0 +1,302 @@
+[
+  {
+    "repo": "the-shop/mitnc",
+    "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+    "language": "",
+    "stars": 26703,
+    "forks": 778,
+    "created_at": "2026-12-19T13:24:49Z",
+    "url": "https://github.com/the-shop/mitnc",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "fursonek/smooth",
+    "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+    "language": "Rust",
+    "stars": 14417,
+    "forks": 1560,
+    "created_at": "2026-12-24T22:29:12Z",
+    "url": "https://github.com/fursonek/smooth",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "anomalyco/bloodshot",
+    "description": "A code-first film studio written in Blood",
+    "language": "C",
+    "stars": 8603,
+    "forks": 535,
+    "created_at": "2026-12-25T22:13:37Z",
+    "url": "https://github.com/anomalyco/bloodshot",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "yetone/alma",
+    "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "language": "Go",
+    "stars": 8517,
+    "forks": 1380,
+    "created_at": "2026-12-24T12:09:19Z",
+    "url": "https://github.com/yetone/alma",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "21ar/open-ui",
+    "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+    "language": "Python",
+    "stars": 6961,
+    "forks": 768,
+    "created_at": "2026-12-21T06:15:06Z",
+    "url": "https://github.com/21ar/open-ui",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "context-dot-dev/blood-browser",
+    "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+    "language": "JavaScript",
+    "stars": 6012,
+    "forks": 489,
+    "created_at": "2026-12-25T22:36:33Z",
+    "url": "https://github.com/context-dot-dev/blood-browser",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "zhinea/tinydroid",
+    "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "language": "Rust",
+    "stars": 4656,
+    "forks": 494,
+    "created_at": "2026-12-28T04:20:34Z",
+    "url": "https://github.com/zhinea/tinydroid",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "everettjf/PocketNT",
+    "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+    "language": "C++",
+    "stars": 4640,
+    "forks": 343,
+    "created_at": "2026-12-26T01:02:34Z",
+    "url": "https://github.com/everettjf/PocketNT",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "DeadInternetStudios/wet-pixels",
+    "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+    "language": "Python",
+    "stars": 4320,
+    "forks": 235,
+    "created_at": "2026-12-30T17:21:59Z",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "LiteLoaderCC/LiteloaderCC",
+    "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+    "language": "JavaScript",
+    "stars": 3571,
+    "forks": 340,
+    "created_at": "2026-12-23T04:35:10Z",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "PycKamil/skyfall",
+    "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+    "language": "Swift",
+    "stars": 3445,
+    "forks": 283,
+    "created_at": "2026-12-19T22:45:06Z",
+    "url": "https://github.com/PycKamil/skyfall",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "NarYuki/Droidmony",
+    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+    "language": "Kotlin",
+    "stars": 3419,
+    "forks": 318,
+    "created_at": "2026-12-28T08:05:24Z",
+    "url": "https://github.com/NarYuki/Droidmony",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "constantterm/gln",
+    "description": "",
+    "language": "Lean",
+    "stars": 3043,
+    "forks": 627,
+    "created_at": "2026-12-29T06:10:22Z",
+    "url": "https://github.com/constantterm/gln",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "khanhduytran0/3uFPSync",
+    "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+    "language": "Python",
+    "stars": 2282,
+    "forks": 381,
+    "created_at": "2026-12-19T10:07:18Z",
+    "url": "https://github.com/khanhduytran0/3uFPSync",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "rysana-os/ftlc",
+    "description": "FTLC is a C and C++ compiler",
+    "language": "C++",
+    "stars": 2279,
+    "forks": 159,
+    "created_at": "2026-12-25T16:00:50Z",
+    "url": "https://github.com/rysana-os/ftlc",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "pingdotgg/t3os",
+    "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+    "language": "Python",
+    "stars": 2212,
+    "forks": 179,
+    "created_at": "2026-12-21T09:14:37Z",
+    "url": "https://github.com/pingdotgg/t3os",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "thom-heinrich/piratecontextprotocol",
+    "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
+    "language": "Python",
+    "stars": 2192,
+    "forks": 153,
+    "created_at": "2026-12-20T12:23:43Z",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "andrew-babo/gflow4ai",
+    "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+    "language": "TypeScript",
+    "stars": 2164,
+    "forks": 68,
+    "created_at": "2026-12-29T09:47:29Z",
+    "url": "https://github.com/andrew-babo/gflow4ai",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "superdesk-one/superdesk",
+    "description": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents.",
+    "language": "",
+    "stars": 2046,
+    "forks": 2,
+    "created_at": "2026-12-20T10:29:22Z",
+    "url": "https://github.com/superdesk-one/superdesk",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "vunokfertoas/codex-jailbreak",
+    "description": "codex 破甲 — 给本机 AI 编程客户端一键注入破甲指令：Codex / Claude / Cursor / DSH / OpenCode / WorkBuddy / 豆包；Electron 界面 + 一键脚本。",
+    "language": "PowerShell",
+    "stars": 1995,
+    "forks": 251,
+    "created_at": "2026-12-21T22:18:06Z",
+    "url": "https://github.com/vunokfertoas/codex-jailbreak",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "canaone-ca/canada-one",
+    "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+    "language": "JavaScript",
+    "stars": 1954,
+    "forks": 6,
+    "created_at": "2026-12-24T10:10:00Z",
+    "url": "https://github.com/canaone-ca/canada-one",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "RitOnchain/opentick",
+    "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+    "language": "HTML",
+    "stars": 1858,
+    "forks": 250,
+    "created_at": "2026-12-19T18:23:00Z",
+    "url": "https://github.com/RitOnchain/opentick",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "brocketdesign/cat-cursor",
+    "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+    "language": "Swift",
+    "stars": 1852,
+    "forks": 331,
+    "created_at": "2026-12-25T02:53:11Z",
+    "url": "https://github.com/brocketdesign/cat-cursor",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "Sudhendra/pretrain-index",
+    "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+    "language": "TypeScript",
+    "stars": 1844,
+    "forks": 481,
+    "created_at": "2026-12-19T21:14:14Z",
+    "url": "https://github.com/Sudhendra/pretrain-index",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "mino-minomushi/NatuPy",
+    "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+    "language": "Python",
+    "stars": 1831,
+    "forks": 177,
+    "created_at": "2026-12-29T07:20:14Z",
+    "url": "https://github.com/mino-minomushi/NatuPy",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "cihataykas/talktofit-3d-exercises",
+    "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+    "language": "Python",
+    "stars": 1801,
+    "forks": 325,
+    "created_at": "2026-12-23T12:08:43Z",
+    "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "BreadJS/elnino",
+    "description": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
+    "language": "JavaScript",
+    "stars": 1585,
+    "forks": 225,
+    "created_at": "2026-12-19T22:02:52Z",
+    "url": "https://github.com/BreadJS/elnino",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "colombo-77/Trapman",
+    "description": "Endless honeypot maze for AI attack agents",
+    "language": "JavaScript",
+    "stars": 1555,
+    "forks": 213,
+    "created_at": "2026-12-28T20:59:58Z",
+    "url": "https://github.com/colombo-77/Trapman",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "AgentlyLabs/OpenFactory",
+    "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+    "language": "JavaScript",
+    "stars": 1532,
+    "forks": 201,
+    "created_at": "2026-12-24T15:28:49Z",
+    "url": "https://github.com/AgentlyLabs/OpenFactory",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "AliSharjeell/BUADive",
+    "description": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+    "language": "Rust",
+    "stars": 1491,
+    "forks": 232,
+    "created_at": "2026-12-25T15:26:17Z",
+    "url": "https://github.com/AliSharjeell/BUADive",
+    "date": "2027-01-01"
+  }
+]

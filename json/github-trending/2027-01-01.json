@@ -1,0 +1,112 @@
+[
+  {
+    "repo": "0x0funky/agent-sprite-forge",
+    "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "language": "Python",
+    "stars": 16221,
+    "forks": 1316,
+    "today_stars": 1260,
+    "url": "https://github.com/0x0funky/agent-sprite-forge",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "mattpocock/skills",
+    "description": "Skills for Real Engineers. Straight from my .agents directory.",
+    "language": "Shell",
+    "stars": 363872,
+    "forks": 30775,
+    "today_stars": 1489,
+    "url": "https://github.com/mattpocock/skills",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "KeygraphHQ/shannon",
+    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "language": "TypeScript",
+    "stars": 56119,
+    "forks": 6625,
+    "today_stars": 207,
+    "url": "https://github.com/KeygraphHQ/shannon",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "opendatalab/MinerU",
+    "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "language": "Python",
+    "stars": 90785,
+    "forks": 7286,
+    "today_stars": 968,
+    "url": "https://github.com/opendatalab/MinerU",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "soxoj/maigret",
+    "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "language": "Python",
+    "stars": 43154,
+    "forks": 3588,
+    "today_stars": 152,
+    "url": "https://github.com/soxoj/maigret",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "firecrawl/firecrawl",
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "language": "TypeScript",
+    "stars": 227616,
+    "forks": 11874,
+    "today_stars": 1189,
+    "url": "https://github.com/firecrawl/firecrawl",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "shinyobjectz/raea",
+    "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "language": "TypeScript",
+    "stars": 9889,
+    "forks": 704,
+    "today_stars": 318,
+    "url": "https://github.com/shinyobjectz/raea",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "hatchet-dev/hatchet",
+    "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "language": "Go",
+    "stars": 8851,
+    "forks": 603,
+    "today_stars": 35,
+    "url": "https://github.com/hatchet-dev/hatchet",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "bytedance/deer-flow",
+    "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+    "language": "Python",
+    "stars": 88430,
+    "forks": 12668,
+    "today_stars": 376,
+    "url": "https://github.com/bytedance/deer-flow",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "physicsdolphin/nv-uefi-unlocker",
+    "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "language": "Rust",
+    "stars": 8142,
+    "forks": 569,
+    "today_stars": 1774,
+    "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "date": "2027-01-01"
+  },
+  {
+    "repo": "OpenBMB/MiniCPM-o",
+    "description": "See, listen, and speak while thinking and acting.",
+    "language": "Python",
+    "stars": 28146,
+    "forks": 2215,
+    "today_stars": 213,
+    "url": "https://github.com/OpenBMB/MiniCPM-o",
+    "date": "2027-01-01"
+  }
+]
