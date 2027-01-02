@@ -1,0 +1,212 @@
+[
+  {
+    "title": "MetaEnv: Learning to Build an Agent-Native World",
+    "authors": "Zihao Li, Sirui Chen, Xuying Ning, Tianxin Wei, Xiyuan Yang...",
+    "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be a",
+    "upvotes": 47,
+    "url": "https://huggingface.co/papers/2612.39189",
+    "paper_url": "https://arxiv.org/abs/2612.39189",
+    "published_at": "2026-12-23",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+    "authors": "Junyu Zhang, Mingtong Zhang, Runpei Dong, Xialin He, Edison Zhu...",
+    "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for genera",
+    "upvotes": 38,
+    "url": "https://huggingface.co/papers/2612.51192",
+    "paper_url": "https://arxiv.org/abs/2612.51192",
+    "published_at": "2026-12-31",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+    "authors": "Yingbo Xiao, Zhenyu Li, Bin Hu, Liujia Ma, Zhengwentai Sun...",
+    "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail close",
+    "upvotes": 35,
+    "url": "https://huggingface.co/papers/2612.48539",
+    "paper_url": "https://arxiv.org/abs/2612.48539",
+    "published_at": "2026-12-30",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+    "authors": "Cai Xu, Zheyuan Yang, Yilun Zhao",
+    "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes onl",
+    "upvotes": 28,
+    "url": "https://huggingface.co/papers/2612.49973",
+    "paper_url": "https://arxiv.org/abs/2612.49973",
+    "published_at": "2026-12-31",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+    "authors": "Xuanwang Zhang, Yuteng Han, Xinyu Liu, Junze Zhu, Kaiyuan Peng...",
+    "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an o",
+    "upvotes": 24,
+    "url": "https://huggingface.co/papers/2612.44359",
+    "paper_url": "https://arxiv.org/abs/2612.44359",
+    "published_at": "2026-12-29",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+    "authors": "Weifeng Lin, Xuecheng Wu, Ruiqi Yan, Chaojun Ni, Haotian Hou...",
+    "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costl",
+    "upvotes": 13,
+    "url": "https://huggingface.co/papers/2612.47935",
+    "paper_url": "https://arxiv.org/abs/2612.47935",
+    "published_at": "2026-12-30",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+    "authors": "Zanwei Zhou, Yizhen Zhang, Xijun Wang, Xiaobo Shu, Ziheng Chen...",
+    "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent model",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.49296",
+    "paper_url": "https://arxiv.org/abs/2612.49296",
+    "published_at": "2026-12-30",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+    "authors": "Yanlin Li, Hongzhan Lin, Meng Luo, Mong-Li Lee, Wynne Hsu",
+    "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generati",
+    "upvotes": 9,
+    "url": "https://huggingface.co/papers/2612.48314",
+    "paper_url": "https://arxiv.org/abs/2612.48314",
+    "published_at": "2026-12-30",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+    "authors": "Zengyi Wo, Yukang Cao, Shiyu Zhang, Zeyu Lou, Chengjing Yuan...",
+    "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two p",
+    "upvotes": 6,
+    "url": "https://huggingface.co/papers/2612.51119",
+    "paper_url": "https://arxiv.org/abs/2612.51119",
+    "published_at": "2026-12-31",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+    "authors": "Yan Jiang, Yanran Tang, Ruihong Qiu, Zi Huang",
+    "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jo",
+    "upvotes": 5,
+    "url": "https://huggingface.co/papers/2612.47860",
+    "paper_url": "https://arxiv.org/abs/2612.47860",
+    "published_at": "2026-12-30",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "In Search of Lost Consistency in Dataset Distillation",
+    "authors": "Dingcheng Duan, Haoyang Liu, Weichen Zhou, Kaijie Zhu, Yilin Xia...",
+    "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neu",
+    "upvotes": 4,
+    "url": "https://huggingface.co/papers/2612.43762",
+    "paper_url": "https://arxiv.org/abs/2612.43762",
+    "published_at": "2026-12-24",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+    "authors": "Yuen Chen, Hari Sundaram, Han Zhao",
+    "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these source",
+    "upvotes": 3,
+    "url": "https://huggingface.co/papers/2612.47348",
+    "paper_url": "https://arxiv.org/abs/2612.47348",
+    "published_at": "2026-12-29",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+    "authors": "Eyüpcan Çelik, Mehmet Kemal Güllü",
+    "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the dis",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.51060",
+    "paper_url": "https://arxiv.org/abs/2612.51060",
+    "published_at": "2026-12-31",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+    "authors": "Dejan Čugalj",
+    "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. Th",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.49429",
+    "paper_url": "https://arxiv.org/abs/2612.49429",
+    "published_at": "2026-12-30",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+    "authors": "Qing Xu, Zhen Chen",
+    "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2612.50249",
+    "paper_url": "https://arxiv.org/abs/2612.50249",
+    "published_at": "2026-12-31",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+    "authors": "Bowen Yuan, Danny Wang, Ruihong Qiu, Zijian Wang, Zi Huang",
+    "summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribu",
+    "upvotes": 2,
+    "url": "https://huggingface.co/papers/2609.37656",
+    "paper_url": "https://arxiv.org/abs/2609.37656",
+    "published_at": "2026-12-30",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+    "authors": "Chong Zeng, Xuanda Yang, Lvmin Zhang, Miloš Hašan, Maneesh Agrawala",
+    "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging p",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.49288",
+    "paper_url": "https://arxiv.org/abs/2612.49288",
+    "published_at": "2026-12-30",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+    "authors": "Arya Fayyazi, Saeid Shokoufa, Seyedarmin Azizi, Erfan Baghaei Portaghloo, Mehdi Kamal...",
+    "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.48018",
+    "paper_url": "https://arxiv.org/abs/2612.48018",
+    "published_at": "2026-12-30",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+    "authors": "Yiming Ma, Vicky Goh, Sebastien Ourselin, Michela Antonelli",
+    "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which e",
+    "upvotes": 1,
+    "url": "https://huggingface.co/papers/2612.49350",
+    "paper_url": "https://arxiv.org/abs/2612.49350",
+    "published_at": "2026-12-30",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+    "authors": "Jie Zhang",
+    "summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations a",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.36489",
+    "paper_url": "https://arxiv.org/abs/2612.36489",
+    "published_at": "2026-12-22",
+    "date": "2027-01-01"
+  },
+  {
+    "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+    "authors": "Xu Wang, Haojie Chen, Lingzhuo Liu, Qiudan Zhang, Yun Zhang",
+    "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidt",
+    "upvotes": 0,
+    "url": "https://huggingface.co/papers/2612.41929",
+    "paper_url": "https://arxiv.org/abs/2612.41929",
+    "published_at": "2026-12-25",
+    "date": "2027-01-01"
+  }
+]
